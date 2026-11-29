@@ -387,201 +387,182 @@ body{margin:0;background:var(--page,#fff)}
   .tb-float-p{font-size:14px;margin-bottom:6px}.tb-float-p b{font-size:18px}
   .tb-cta-float{margin-top:0!important}
 }
-.cl-opts{padding:22px 0;border-bottom:1px solid var(--line)}
-.cl-opts h2,.cl-rel h2{font-size:22px;font-weight:800;margin:0 0 14px!important}
-.cl-opt-grid{display:grid;gap:12px}.cl-opt-grid.n2{grid-template-columns:1fr 1fr}.cl-opt-grid.n3{grid-template-columns:repeat(3,1fr)}
-.cl-opt{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--card);color:var(--ink)!important;text-decoration:none;cursor:pointer;transition:border-color .15s,box-shadow .15s}
-.cl-opt:hover{border-color:var(--cta);box-shadow:0 6px 18px rgba(0,0,0,.06)}
-.cl-opt-n{display:flex;flex-direction:column;gap:3px;min-width:0}.cl-opt-n b{font-size:16px}.cl-opt-n small{font-size:13px;color:var(--muted);line-height:1.4}
-.cl-opt-n em{font-style:normal;font-size:12px;font-weight:700}.cl-opt-n em.ok{color:#067a35}.cl-opt-n em.no{color:#b42318}
-.cl-opt-p{display:flex;flex-direction:column;align-items:flex-end;white-space:nowrap}.cl-opt-p b{font-size:18px;font-weight:800;color:var(--cta)}.cl-opt-p small{font-size:12px;color:var(--muted)}
-.cl-opt-list{display:grid;gap:8px;margin:14px 0 0}.cl-opt.sm{padding:10px 12px}.cl-opt.sm .cl-opt-n b{font-size:14px}.cl-opt.sm .cl-opt-p b{font-size:15px}
-.cl-rel{padding:28px 0 6px}
-.cl-rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.cl-rel-c{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card);color:var(--ink)!important;text-decoration:none}
-.cl-rel-c img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
-.cl-rel-c span{display:flex;flex-direction:column;gap:3px;padding:12px 14px}.cl-rel-c small{font-size:12px;font-weight:700;color:var(--cta);text-transform:uppercase;letter-spacing:.06em}.cl-rel-c b{font-size:15px;line-height:1.35}.cl-rel-c em{font-style:normal;font-size:13px;color:var(--muted)}
-@media (max-width:900px){.cl-opt-grid.n2,.cl-opt-grid.n3,.cl-rel-grid{grid-template-columns:1fr}.cl-opts,.cl-rel{margin:0 16px!important}}
-.tb-page.cl{max-width:1180px;padding:24px 24px 56px}
-.cl-head h1{font-size:34px;line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:0 0 8px!important}
-.cl-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 0;font-size:14px;color:var(--muted)}
-.cl-meta{gap:6px 18px!important}
-.cl-loc{display:inline-flex;align-items:center;gap:4px}.cl-loc .ic{color:var(--muted)}
-.cl-rate{display:inline-flex;align-items:center;gap:6px;color:var(--ink)!important;text-decoration:none}
-.cl-rate u{font-weight:600}
-.cl-badges{margin-top:10px}
-.cl-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:0 36px;align-items:start;margin-top:18px}
-.cl-main{min-width:0}
-.cl-rail{align-self:stretch}
-.cl-sticky{position:sticky;top:16px}
-.cl-gal .tb-gallery{height:400px;margin-bottom:18px}
-.cl-gal{position:relative}
-.cl-glass{position:absolute;top:16px;left:16px;width:300px;z-index:3;border-radius:var(--r);padding:16px 16px 12px;color:var(--ink);background:rgba(255,255,255,.58);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(255,255,255,.6);box-shadow:0 10px 30px rgba(16,24,40,.18)}
-.cl-g-top{display:flex;gap:12px;align-items:center}
-.cl-g-n{flex:0 0 52px;height:52px;display:grid;place-items:center;border-radius:calc(var(--r) * .7);background:var(--cta);color:var(--cta-text);font-size:22px;font-weight:800}
-.cl-g-top>span:last-child{display:flex;flex-direction:column;line-height:1.3}
-.cl-g-top b{font-size:17px}
-.cl-g-top a{color:var(--link)!important;font-weight:600;font-size:14px;text-decoration:none}
-.cl-g-top small{font-size:12px;color:var(--muted)}
-.cl-g-q{margin-top:12px;padding-top:12px;border-top:1px solid rgba(26,43,73,.14)}
-.cl-g-h{display:block;font-size:15px;margin-bottom:8px}
-.cl-g-qs{display:grid}
-.cl-g-qs figure{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transition:opacity .45s}
-.cl-g-qs figure.on{opacity:1;visibility:visible}
-.cl-g-qs figcaption{display:flex;align-items:center;gap:8px;font-size:14px}
-.cl-g-qs .cl-av{width:26px;height:26px;font-size:13px}
-.cl-g-qs p{margin:8px 0 0!important;font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:61px}
-.cl-g-nav{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
-.cl-g-nav button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center}
-.cl-g-nav button:hover{background:rgba(255,255,255,.7)}
-.cl-g-nav button[data-d="-1"] .ic{transform:rotate(90deg)}.cl-g-nav button[data-d="1"] .ic{transform:rotate(-90deg)}
-.cl-g-dots{display:flex;gap:6px;align-items:center}
-.cl-g-dots i{width:7px;height:7px;border-radius:50%;background:rgba(26,43,73,.3);transition:all .25s}
-.cl-g-dots i.on{width:9px;height:9px;background:var(--cta)}
-#overview.cl-top{scroll-margin-top:58px}
-.cl-tabs{margin:0 0 18px}
-.cl-tabs .tb-tabs{justify-content:space-between;gap:18px;margin:0;font-size:14.5px;border-bottom:1px solid var(--line)}
-.cl-tabs .tb-tabs a{color:var(--muted)!important;padding:14px 0 11px;border-bottom:3px solid transparent;transition:color .15s}
-.cl-tabs .tb-tabs a:hover{color:var(--ink)!important}
-.cl-tabs .tb-tabs a.on{color:var(--cta)!important;border-bottom-color:var(--cta)}
-.cl .tb-mapcard{border-color:color-mix(in srgb,var(--cta) 22%,var(--line))}
-.cl .tb-mc-h{background:var(--strip)}
-.cl .tb-it.open{background:var(--strip);border-color:color-mix(in srgb,var(--cta) 18%,var(--line))}
-.cl-bar{display:none}
-.cl-sum{font-size:16px;line-height:1.55;margin:0 0 20px!important;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.cl-kf{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;padding:4px 0 22px;border-bottom:1px solid var(--line)}
-.cl-kf>div{display:flex;gap:12px;align-items:flex-start;font-size:13px;color:var(--muted);line-height:1.4}
-.cl-kf .ic{flex:0 0 38px;width:38px;height:38px;padding:9px;border-radius:var(--r);background:var(--perk);color:var(--cta)}
-.cl-kf b{display:block;color:var(--ink);font-size:15px;margin-bottom:1px}
-.cl-card{position:relative;border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:20px 18px 18px;box-shadow:0 6px 22px rgba(26,43,73,.10)}
-.cl-sell{position:absolute;top:-11px;left:16px;background:#fde8ef;color:var(--recommend);font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px}
-.cl-from{font-size:14px;color:var(--muted)}
-.cl-from s{margin-left:3px}
-.cl-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin-bottom:2px}
-.cl-price b{font-size:26px;font-weight:800;letter-spacing:-.01em}
-.cl-price span{font-size:14px;color:var(--muted)}
-.cl-price em{font-style:normal;font-size:12px;font-weight:800;color:var(--card);background:var(--recommend);border-radius:4px;padding:1px 6px}
-.cl-child{font-size:13px;color:var(--muted)}
-.tb-cta.cl-cta{display:flex;justify-content:center;align-items:center;width:100%;padding:14px 18px;margin:16px 0 14px;font-size:16px;font-weight:700;background:var(--cta);border-radius:calc(var(--r) * .7)!important;color:var(--cta-text)!important;transition:filter .15s}
-.tb-cta.cl-cta:hover{filter:brightness(.92)}
-.cl-pol{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:var(--r);background:var(--soft);font-size:13px;color:var(--muted);line-height:1.4;margin-top:8px}
-.cl-pol .ic{flex:0 0 26px;width:26px;height:26px;color:#0a8a3e}
-.cl-pol b{display:block;color:var(--ink);font-size:14px}
-.cl-perks{list-style:none;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:10px}
-.cl-perks li{display:flex;gap:9px;font-size:13px;color:var(--muted);line-height:1.4}
-.cl-perks .ic{flex:0 0 18px;width:18px;height:18px;padding:3px;border-radius:50%;background:#0a8a3e;color:#fff;stroke-width:3}
-.cl-perks b{display:block;color:var(--ink);font-size:14px}
-.cl-powered{display:flex;align-items:center;gap:6px;justify-content:center;font-size:12px;color:var(--muted);margin-top:12px}
-.cl-card .tb-questions,.cl-card .tb-market{margin-top:14px}
-.cl-mcard{display:none}
-.cl-ahead{display:flex;gap:8px;align-items:center;margin-top:18px;padding:10px 14px;border-radius:var(--r);background:var(--strip);font-size:14px}
-.cl-ahead .ic{color:var(--cta)}
-.cl-loved{padding:26px 0 22px;border-bottom:1px solid var(--line)}
-.cl-loved h2,.cl-row>h2{font-size:22px;font-weight:800;margin:0 0 14px!important;letter-spacing:-.01em}
-.cl-lv{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.cl-lv article{border:1px solid var(--line);border-radius:calc(var(--r) * 1.5);padding:16px}
-.cl-lv-s{display:flex;align-items:center;gap:6px;font-size:13px}
-.cl-lv-u{display:flex;gap:10px;align-items:center;margin:10px 0 8px}
-.cl-lv-u b{display:block;font-size:14px}.cl-lv-u small{color:var(--muted);font-size:12px}
-.cl-av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--cta);color:var(--card);font-weight:800}
-.cl-lv p{font-size:14px;line-height:1.5;margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.cl-more{display:block;text-align:right;margin-top:12px;font-weight:700;color:var(--ink)!important}
-.cl-row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:0 24px;padding:24px 0!important;border-bottom:1px solid var(--line);margin:0!important;scroll-margin-top:58px}
-.cl-row>h2{font-size:18px!important;margin:0!important}
-.cl-rb{font-size:15px;line-height:1.6;min-width:0}
-.cl-list{margin:0;padding-left:20px}.cl-list li+li{margin-top:6px}
-.cl-h3{font-size:15px;font-weight:800;margin:0 0 8px}
-.cl-see summary{cursor:pointer;font-weight:700;text-decoration:underline;margin-top:10px;list-style:none}
-.cl-see summary::-webkit-details-marker{display:none}
-.cl-see[open] summary{display:none}
-.cl-see ul{margin-top:6px}
-.cl-inc{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.cl-inc li{display:flex;gap:10px}
-.cl-inc .ic{flex:0 0 18px;margin-top:3px}
-.cl-inc .y .ic{color:#0a8a3e}.cl-inc .n .ic{color:var(--recommend)}
-.cl-faq details{border-bottom:1px solid var(--line)}
-.cl-faq details:last-child{border-bottom:0}
-.cl-faq summary{display:flex;justify-content:space-between;gap:12px;padding:10px 0;font-weight:700;cursor:pointer;list-style:none}
-.cl-faq summary::-webkit-details-marker{display:none}
-.cl-faq details[open] summary .ic{transform:rotate(180deg)}
-.cl-faq p{margin:0 0 12px;color:var(--muted)}
-.cl-cancel{display:flex;gap:12px;padding:14px 16px;border-radius:var(--r);background:var(--soft)}
-.cl-cancel .ic{color:#0a8a3e;flex:0 0 24px}
-.cl-cancel p{margin:4px 0 0;color:var(--muted)}
-.cl-itin{border-bottom:1px solid var(--line)}
-.cl-itin .tb-itin{padding-top:24px}
-.cl .tb-reviews{margin-top:28px}
-.cl #cancellation{border-bottom:0}
-.cl-main>.cl-row:last-of-type{border-bottom:0}
-.cl .sp-stars{display:inline-flex;gap:1px;vertical-align:middle}
-.cl .sp-star{position:relative;display:inline-block}
-.cl .sp-star svg{width:100%;height:100%;fill:var(--line);display:block}
-.cl .sp-star i{position:absolute;inset:0;overflow:hidden;display:block}
-.cl .sp-star i svg{fill:var(--rating);width:auto;height:100%;aspect-ratio:1}
-@media (max-width:1100px){.cl-row{grid-template-columns:1fr}.cl-row>h2{margin-bottom:10px!important}}
+.tb-page.sg{max-width:1200px;padding:20px 24px 48px}
+.sg-grid{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:0 34px;align-items:start}
+.sg-hero{grid-column:1;grid-row:1;min-width:0}
+.sg-rail{grid-column:2;grid-row:1 / span 2;align-self:stretch}
+.sg-sticky{position:sticky;top:16px;display:flex;flex-direction:column;gap:12px}
+.sg-rest{grid-column:1;grid-row:2;min-width:0}
+.sg-gal .tb-gallery{height:390px;margin-bottom:16px}
+.sg-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:14px;font-weight:700;color:var(--muted)}
+.sg-meta>span+span::before,.sg-meta>a+span::before{content:"·";margin-right:14px;color:var(--line)}
+.sg-rate{display:inline-flex;align-items:center;gap:6px;color:var(--ink)!important;text-decoration:none}
+.sg-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.sg-chip{display:inline-flex;align-items:center;gap:5px;border:1.5px solid var(--ink);border-radius:6px;padding:3px 9px;font-size:13px;font-weight:700}
+.sg-chip.best{background:var(--ink);color:var(--card)}
+.sg-chip.deal{border-color:var(--recommend);color:var(--recommend)}
+.sg-chip .ic{width:15px;height:15px}
+.sg-hero h1{font-size:44px;line-height:1.06;font-weight:800;letter-spacing:-.03em;margin:10px 0 10px!important}
+.sg-sub{font-size:17px;color:var(--muted);max-width:760px}
+.sg-strip{display:grid;border:1px solid var(--line);border-radius:var(--r);margin:20px 0 0;background:var(--card)}
+.sg-strip.n5{grid-template-columns:repeat(5,1fr)}.sg-strip.n4{grid-template-columns:repeat(4,1fr)}.sg-strip.n3{grid-template-columns:repeat(3,1fr)}.sg-strip.n2{grid-template-columns:repeat(2,1fr)}.sg-strip.n1{grid-template-columns:1fr}
+.sg-strip>div{display:flex;gap:10px;align-items:flex-start;padding:14px 12px;font-size:12.5px;color:var(--muted);line-height:1.35}
+.sg-strip>div+div{border-left:1px solid var(--line)}
+.sg-strip .ic{color:var(--link);flex:0 0 20px}
+.sg-strip b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+.sg-proof{display:grid;grid-template-columns:auto auto 1fr auto;gap:16px;align-items:center;border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin:20px 0 6px;background:var(--soft)}
+.sg-proof-n{font-size:36px;font-weight:800;letter-spacing:-.02em}
+.sg-proof-l{display:flex;flex-direction:column;gap:2px;font-size:13px}
+.sg-proof-l span{color:var(--muted);font-size:12px}
+.sg-proof-q{font-size:14px;color:var(--muted)}
+.sg-proof-a{font-weight:800;font-size:14px;color:var(--link)!important;text-decoration:none;white-space:nowrap}
+.sg-card{border:1px solid var(--line);border-radius:calc(var(--r) * 1.1);background:var(--card);padding:18px;box-shadow:0 14px 36px rgba(16,47,65,.09)}
+.sg-trust{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+.sg-trust>div{display:flex;gap:8px;align-items:flex-start;border-radius:12px;padding:10px;font-size:11.5px;line-height:1.3;color:var(--muted);background:var(--soft)}
+.sg-trust .ic{flex:0 0 26px;width:26px;height:26px;padding:5px;border-radius:8px;background:var(--cta);color:var(--cta-text)}
+.sg-trust b{display:block;color:var(--ink);font-size:12.5px}
+.sg-from{font-size:13px;color:var(--muted);font-weight:700}
+.sg-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px}
+.sg-price b{font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.sg-price span{font-size:17px;font-weight:700;color:var(--muted)}
+.sg-price s{font-size:16px;color:var(--muted)}
+.sg-price em{font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--recommend);border-radius:6px;padding:3px 8px}
+.sg-child{display:inline-block;margin-top:6px;border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:13px;font-weight:700;color:var(--muted)}
+.sg-perks{display:grid;gap:8px;margin-top:14px}
+.sg-perks.n3{grid-template-columns:repeat(3,1fr)}.sg-perks.n2{grid-template-columns:repeat(2,1fr)}
+.sg-perks>div{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;background:var(--perk);border-radius:10px;padding:9px 6px;font-size:12px;font-weight:700;line-height:1.25}
+.sg-perks .ic{color:var(--rating)}
+.sg-cta{border-radius:12px!important;padding:15px!important;font-size:17px!important;margin-top:14px;box-shadow:0 10px 24px color-mix(in srgb,var(--cta) 32%,transparent)}
+.sg-cta::after{content:"→";margin-left:8px}
+.sg-hint{display:flex;gap:7px;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--muted);margin-top:10px}
+.sg-hint i{width:8px;height:8px;border-radius:50%;background:var(--rating);box-shadow:0 0 0 4px color-mix(in srgb,var(--rating) 18%,transparent)}
+.sg-card .tb-market,.sg-card .tb-questions{margin-top:14px;border:1px solid var(--line)}
+.sg-powered{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);display:flex;gap:6px;justify-content:center;align-items:center}
+.sg-mcard{display:none}
+.sg-tabs{margin-top:22px}
+.sg-sec{padding:30px 0}
+.sg-eyebrow{font-size:12px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--link);margin-bottom:6px}
+.sg-sec h2{font-size:30px!important;line-height:1.12;letter-spacing:-.02em;margin-bottom:16px!important}
+.sg-h3{font-size:18px;font-weight:800;margin:26px 0 10px!important}
+.sg-ov{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:24px;align-items:start}
+.sg-high{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:9px;font-weight:700;font-size:15px}
+.sg-high li{display:flex;gap:10px}.sg-high .ic{color:var(--rating);margin-top:3px}
+.sg-about{border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;background:var(--soft)}
+.sg-about h3{font-size:17px;font-weight:800;margin:0 0 6px!important}
+.sg-about>div{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.sg-about>div:first-of-type{border-top:0}
+.sg-about .ic{flex:0 0 30px;width:30px;height:30px;padding:6px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--link)}
+.sg-about b{display:block;color:var(--ink);font-size:14px}
+.sg-inc{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sg-inc>div{border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.sg-inc .ok{background:color-mix(in srgb,var(--rating) 7%,var(--card));border-color:color-mix(in srgb,var(--rating) 28%,var(--line))}
+.sg-inc .no{background:#fff7f6;border-color:#f4d6d2}
+.sg-inc h3{font-size:17px;font-weight:800;margin:0 0 10px!important}
+.sg-inc ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:14.5px}
+.sg-inc li{display:flex;gap:9px}.sg-inc .ic{margin-top:3px;flex:0 0 16px}
+.sg-inc .ok .ic{color:var(--rating)}.sg-inc .no .ic{color:#d92d20}
+.sg-access{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.sg-access span{display:inline-flex;gap:6px;align-items:center;background:var(--soft);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.sg-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.sg-cards>div{border:1px solid var(--line);border-radius:var(--r);padding:15px;background:var(--card);font-size:14px;color:var(--muted)}
+.sg-cards .ic{color:var(--link);margin-bottom:6px}
+.sg-more{margin-top:10px;border:1px solid var(--line);border-radius:var(--r);padding:0 16px}
+.sg-more summary{list-style:none;cursor:pointer;padding:12px 0;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.sg-more summary::-webkit-details-marker{display:none}
+.sg-more ul{margin:0 0 14px;padding-left:20px;display:grid;gap:8px;font-size:14.5px;color:var(--muted)}
+.sg-faq{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.sg-faq details{border-top:1px solid var(--line)}
+.sg-faq summary{list-style:none;cursor:pointer;padding:13px 0 13px 22px;font-weight:700;position:relative}
+.sg-faq summary::-webkit-details-marker{display:none}
+.sg-faq summary::before{content:"▸";position:absolute;left:2px;transition:transform .2s;color:var(--link)}
+.sg-faq details[open] summary::before{transform:rotate(90deg)}
+.sg-faq p{padding:0 0 14px 22px;font-size:14.5px;color:var(--muted)}
+.sg-cancel{display:flex;gap:12px;align-items:flex-start;background:color-mix(in srgb,var(--link) 6%,var(--card));border:1px solid color-mix(in srgb,var(--link) 22%,var(--line));border-radius:var(--r);padding:16px 18px}
+.sg-cancel>.ic{color:var(--link);margin-top:2px}
+.sg-cancel b{display:block;margin-bottom:4px}
+.sg-cancel p{color:var(--muted);font-size:15px}
+.sg .tb-itin h2{font-size:30px!important;letter-spacing:-.02em}
+.sg .tb-eyebrow{color:var(--link)}
+.sg .tb-reviews h2{font-size:30px!important;letter-spacing:-.02em}
+@media (max-width:1100px){.sg-strip.n5{grid-template-columns:repeat(3,1fr)}.sg-strip.n5>div:nth-child(4){border-left:0}.sg-strip>div:nth-child(n+4){border-top:1px solid var(--line)}}
 @media (max-width:900px){
-  .tb-page.cl{padding:0 0 104px}
-  .cl-tabs{margin:0 0 16px}
-  .cl-tabs .tb-tabs{gap:22px;font-size:14px;padding:0 16px}
-  .cl-main>.cl-tabs{margin-left:0!important;margin-right:0!important}
-  .cl-bar{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:1200;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(16,24,40,.08);transition:transform .3s ease}
-  .cl-bar.away{transform:translateY(110%)}
-  .cl-bar-p{display:flex;flex-direction:column;line-height:1.2;min-width:0}
-  .cl-bar-p small{font-size:12px;color:var(--muted)}
-  .cl-bar-p b{font-size:20px;font-weight:800}
-  .cl-bar-p span{display:flex;align-items:center;gap:4px;font-size:12px;color:#067a35;font-weight:600}
-  .tb-cta.cl-bar-cta{margin:0!important;width:auto;flex:1;padding:13px 14px}
-  .cl-head{padding:16px 16px 0}
-  .cl-head h1{font-size:24px}
-  .cl-grid{display:block;margin-top:12px}
-  .cl-rail{display:none}
-  .cl-gal .tb-gallery{display:none}
-  .cl .tb-mgal{margin:0}
-  .cl .tb-mgal-count{top:12px;bottom:auto}
-  .cl-glass{position:relative;top:auto;left:auto;width:auto;margin:-64px 16px 18px!important}
-  .cl-main>*:not(.cl-gal){margin-left:16px;margin-right:16px}
-  .cl-kf{grid-template-columns:1fr;gap:14px}
-  .cl-mcard{display:block;margin-top:20px}
-  .cl-lv{grid-template-columns:1fr}
-  .cl-row{padding:20px 0!important;margin:0 16px!important}
+  .tb-page.sg{padding:0 16px 150px}
+  .sg-grid{grid-template-columns:minmax(0,1fr)}
+  .sg-rail{display:none}
+  .sg-hero,.sg-rest{grid-column:1}
+  .sg-rest{grid-row:auto}
+  .sg-gal .tb-mgal{margin-bottom:14px}
+  .sg-hero h1{font-size:28px}
+  .sg-sub{font-size:15.5px}
+  .sg-strip{grid-template-columns:1fr 1fr!important}
+  .sg-strip>div{border-left:0!important;border-top:1px solid var(--line)}
+  .sg-strip>div:nth-child(-n+2){border-top:0}
+  .sg-strip>div:nth-child(even){border-left:1px solid var(--line)!important}
+  .sg-proof{grid-template-columns:auto 1fr;gap:10px 14px}
+  .sg-proof-q{grid-column:1/3}
+  .sg-proof-a{grid-column:1/3}
+  .sg-mcard{display:block;margin-top:18px}
+  .sg-tabs{display:none}
+  .sg-sec h2,.sg .tb-itin h2,.sg .tb-reviews h2{font-size:24px!important}
+  .sg-ov,.sg-inc,.sg-cards,.sg-faq{grid-template-columns:1fr}
+  .sg-cancel{padding:14px}
+  .sg .tb-sec,.sg .tb-reviews{scroll-margin-top:16px}
 }
-
-.br{--head:var(--font);--acc:var(--cta);--acc2:var(--deal)}
-.br .cl-head h1,.br h2,.br h3,.br .cl-row>h2,.br .tb-itin h2,.br .tb-reviews h2,.br .cl-price b,.br .cl-bar-p b,.br .tb-score-n{font-family:var(--head)}
-.br .cl-head h1{font-size:38px;line-height:1.16;font-weight:700;letter-spacing:-.02em;max-width:980px}
-.br .rm-eyebrow{font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--acc2);margin-bottom:10px}
-.br .rm-rule{height:2px;background:var(--line);margin:18px 0 4px;position:relative}.br .rm-rule i{display:block;width:84px;height:3px;background:var(--acc)}
-.br .cl-card{border-top:4px solid var(--acc);box-shadow:0 12px 32px rgba(0,0,0,.08);padding:24px}
-.br .tb-cta.cl-cta{font-weight:700;min-height:48px}
-.br .cl-kf .ic{background:var(--strip);color:var(--acc2);border-radius:10px}
-.br .cl-g-n{background:var(--acc2);color:#fff}
-.br .cl-tabs .tb-tabs a.on{color:var(--ink)!important;border-bottom-color:var(--acc)!important}
-.br .cl-row>h2{font-weight:700;letter-spacing:-.015em}.br .cl-sum{line-height:1.65}
-.br .tb-itin-list .tb-it:not(:last-child)::after{border-left:3px solid var(--acc);left:25px}
-.br .tb-it.open{background:var(--strip);border-color:var(--line)}.br .tb-it.open .tb-it-mk{background:var(--acc2);border-color:var(--acc2);color:#fff}
-.br .tb-mc-h,.br .cl-cancel{background:var(--strip)}.br .cl-cancel{border-left:4px solid var(--acc)}
-.br .cl-g-dots i.on{background:var(--acc2)}.br .cl-bar{border-top:2px solid var(--acc)}
-.br .tb-itin .tb-eyebrow{color:var(--acc2)}
-@media(max-width:900px){.br .cl-head h1{font-size:27px}.br .cl-card{padding:18px}}
-.mv{--acc:#043353;--acc2:#043353}
-.mv .cl-head h1{font-weight:700;letter-spacing:-.02em}
-.mv .tb-cta.cl-cta{border-radius:0!important}
-.mv .cl-kf .ic{background:#e9f0f5;color:#043353;border-radius:50%}
-.mv .cl-card{border-top:4px solid #043353}</style>
+.sp-dock{display:none}
+@media (max-width:900px){
+  .sp-dock{display:block;position:fixed;left:10px;right:10px;bottom:10px;z-index:1200}
+  .sp-dock{transition:transform .3s ease,opacity .3s}
+  .sp-dock.away{transform:translateY(140%);opacity:0;pointer-events:none}
+  .sp-dock-bar{position:relative;background:var(--float);color:var(--float-text);border-radius:20px;padding:4px 10px 10px;box-shadow:0 14px 40px rgba(10,5,25,.35);overflow:hidden}
+  .sp-prog{position:absolute;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--cta);display:block}
+  .sp-roll{display:flex!important;align-items:center;gap:9px;width:100%;padding:8px 2px 9px!important;border-bottom:1px solid color-mix(in srgb,var(--float-text) 14%,transparent)!important;margin-bottom:8px;color:var(--float-text)!important;font-size:13.5px;font-weight:700;text-align:left;touch-action:none;user-select:none}
+  .sp-roll-ic{display:flex;flex-direction:column;gap:3px;flex:0 0 14px}
+  .sp-roll-ic b{display:block;height:2px;border-radius:2px;background:currentColor;opacity:.85}
+  .sp-roll-win{position:relative;flex:1;height:20px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent)}
+  .sp-roll-list{position:absolute;left:0;right:0;top:0;will-change:transform}
+  .sp-roll-list span{display:block;height:20px;line-height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sp-roll-n{font-size:12px;font-weight:600;opacity:.65;font-variant-numeric:tabular-nums}
+  .sp-roll-step{display:flex;flex-direction:column;opacity:.6;line-height:0}
+  .sp-roll-step .ic{width:12px;height:12px;margin:-2px 0}
+  .sp-roll-step .up{transform:rotate(180deg)}
+  .sp-roll.bump .sp-roll-win{animation:spbump .3s ease}
+  @keyframes spbump{40%{transform:scale(1.04)}}
+  .sp-dock-row{display:flex;align-items:center;gap:10px}
+  .sp-dock-price{flex:1;min-width:0}
+  .sp-dock .sp-price{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:8px}
+  .sp-dock .sp-from{grid-column:1/3;color:color-mix(in srgb,var(--float-text) 70%,transparent);font-size:11.5px}
+  .sp-dock .sp-from s{margin-left:4px}
+  .sp-dock .sp-now{display:inline-flex;align-items:center;gap:8px}
+  .sp-dock .sp-now b{font-size:19px;font-weight:800}
+  .sp-dock .sp-deal{font-style:normal;background:var(--deal);color:#fff;font-size:11px;font-weight:800;padding:3px 8px 3px 10px;border-radius:4px;clip-path:polygon(8px 0,100% 0,100% 100%,8px 100%,0 50%)}
+  .sp-urg{display:flex;gap:4px;align-items:center;font-size:11.5px;color:color-mix(in srgb,var(--float-text) 80%,transparent);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sp-urg .ic{width:13px;height:13px}
+  .sp-cta-dock{width:auto!important;margin:0!important;padding:13px 16px!important;font-size:15px!important;border-radius:14px!important;white-space:nowrap;flex:0 0 auto}
+  .sp-toc{position:absolute;left:0;right:0;bottom:calc(100% + 8px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 48px rgba(10,5,25,.28);overflow:hidden;transform-origin:50% 100%;animation:sptoc .22s ease}
+  .sp-toc[hidden]{display:none}
+  @keyframes sptoc{from{opacity:0;transform:translateY(8px) scale(.98)}}
+  .sp-toc-h{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px}
+  .sp-toc-h b{font-weight:800;letter-spacing:.02em}
+  .sp-toc-h span{color:var(--muted);font-variant-numeric:tabular-nums;font-weight:700}
+  .sp-toc-list{list-style:none;margin:0;padding:6px;max-height:min(46vh,360px);overflow:auto;overscroll-behavior:contain}
+  .sp-toc-list button{display:grid!important;grid-template-columns:28px 1fr 46px;align-items:center;gap:8px;width:100%;text-align:left;padding:10px 10px!important;border-radius:10px!important;font-size:15px;color:var(--muted)!important}
+  .sp-toc-list .n{font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;opacity:.7}
+  .sp-toc-list .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sp-toc-list .bar{height:4px;border-radius:4px;background:var(--line);overflow:hidden}
+  .sp-toc-list .bar i{display:block;height:100%;width:0;background:var(--cta);border-radius:4px}
+  .sp-toc-list .done{color:var(--ink)!important}
+  .sp-toc-list .done .bar i{width:100%;background:color-mix(in srgb,var(--cta) 45%,var(--line))}
+  .sp-toc-list .cur{background:var(--soft)!important;color:var(--ink)!important}
+  .sp-toc-list .cur .t{font-weight:800}
+  .sp-toc-list .cur .n{color:var(--cta);opacity:1}
+}</style>
 </head><body>
-<div class="tb-page cl br mv" id="tb-top">
-  <header class="cl-head">
-    <div class="rm-eyebrow">Small-group tour · Banff, Canada</div>
-    <h1>Moraine Lake, Lake Louise, Peyto &amp; Bow Lake Small-Group Tour</h1>
-    <div class="cl-meta"><span class="cl-loc"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Banff, Canada</span></div>
-    
-    <div class="rm-rule" aria-hidden="true"><i></i></div>
-  </header>
-  <div class="cl-grid">
-    <main class="cl-main">
-      <div class="cl-gal"><div class="tb-gallery tb-g-compact" data-count="6">
+<div class="tb-page sg" id="tb-top">
+  <div class="sg-grid">
+    <div class="sg-hero">
+      <div class="sg-gal"><div class="tb-gallery tb-g-wide" data-count="6">
       <button type="button" class="tb-g-main" data-tb-photo="0"><img src="https://imgcdn.bokun.tools/6415ed65-9c42-4001-845d-7e8eb1c8748e.jpg?w=800&q=62" srcset="https://imgcdn.bokun.tools/6415ed65-9c42-4001-845d-7e8eb1c8748e.jpg?w=480&q=62 480w, https://imgcdn.bokun.tools/6415ed65-9c42-4001-845d-7e8eb1c8748e.jpg?w=640&q=62 640w, https://imgcdn.bokun.tools/6415ed65-9c42-4001-845d-7e8eb1c8748e.jpg?w=800&q=62 800w, https://imgcdn.bokun.tools/6415ed65-9c42-4001-845d-7e8eb1c8748e.jpg?w=1200&q=70 1200w, https://imgcdn.bokun.tools/6415ed65-9c42-4001-845d-7e8eb1c8748e.jpg?w=1600&q=70 1600w" sizes="(max-width:900px) 82vw, 760px" fetchpriority="high" decoding="async" alt="Moraine Lake, Lake Louise, Peyto &amp; Bow Lake – Banff" fetchpriority="high"></button>
-      <button type="button" class="tb-g-side" data-tb-photo="1"><img src="https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=800&q=62" srcset="https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=480&q=62 480w, https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=640&q=62 640w, https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=800&q=62 800w, https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=1200&q=70 1200w, https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=1600&q=70 1600w" sizes="(max-width:900px) 100vw, 420px" alt="Moraine Lake, Lake Louise, Peyto &amp; Bow Lake – Moraine Lake" loading="lazy"></button><button type="button" class="tb-g-side" data-tb-photo="2"><img src="https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=800&q=62" srcset="https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=480&q=62 480w, https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=640&q=62 640w, https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=800&q=62 800w, https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=1200&q=70 1200w, https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=1600&q=70 1600w" sizes="(max-width:900px) 100vw, 420px" alt="Moraine Lake, Lake Louise, Peyto &amp; Bow Lake – Lake Louise" loading="lazy"></button>
+      <button type="button" class="tb-g-side" data-tb-photo="1"><img src="https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=800&q=62" srcset="https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=480&q=62 480w, https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=640&q=62 640w, https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=800&q=62 800w, https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=1200&q=70 1200w, https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=1600&q=70 1600w" sizes="(max-width:900px) 100vw, 420px" alt="Moraine Lake, Lake Louise, Peyto &amp; Bow Lake – Moraine Lake" loading="lazy"></button><button type="button" class="tb-g-side" data-tb-photo="2"><img src="https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=800&q=62" srcset="https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=480&q=62 480w, https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=640&q=62 640w, https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=800&q=62 800w, https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=1200&q=70 1200w, https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=1600&q=70 1600w" sizes="(max-width:900px) 100vw, 420px" alt="Moraine Lake, Lake Louise, Peyto &amp; Bow Lake – Lake Louise" loading="lazy"></button><button type="button" class="tb-g-side" data-tb-photo="3"><img src="https://imgcdn.bokun.tools/a4280024-6471-40d4-8712-e0ce89caaae6.jpg?w=800&q=62" srcset="https://imgcdn.bokun.tools/a4280024-6471-40d4-8712-e0ce89caaae6.jpg?w=480&q=62 480w, https://imgcdn.bokun.tools/a4280024-6471-40d4-8712-e0ce89caaae6.jpg?w=640&q=62 640w, https://imgcdn.bokun.tools/a4280024-6471-40d4-8712-e0ce89caaae6.jpg?w=800&q=62 800w, https://imgcdn.bokun.tools/a4280024-6471-40d4-8712-e0ce89caaae6.jpg?w=1200&q=70 1200w, https://imgcdn.bokun.tools/a4280024-6471-40d4-8712-e0ce89caaae6.jpg?w=1600&q=70 1600w" sizes="(max-width:900px) 100vw, 420px" alt="Moraine Lake, Lake Louise, Peyto &amp; Bow Lake – Bow Lake" loading="lazy"></button><button type="button" class="tb-g-side" data-tb-photo="4"><img src="https://imgcdn.bokun.tools/9239158c-2bc5-41c5-aa4a-eff7d5b45452.jpg?w=800&q=62" srcset="https://imgcdn.bokun.tools/9239158c-2bc5-41c5-aa4a-eff7d5b45452.jpg?w=480&q=62 480w, https://imgcdn.bokun.tools/9239158c-2bc5-41c5-aa4a-eff7d5b45452.jpg?w=640&q=62 640w, https://imgcdn.bokun.tools/9239158c-2bc5-41c5-aa4a-eff7d5b45452.jpg?w=800&q=62 800w, https://imgcdn.bokun.tools/9239158c-2bc5-41c5-aa4a-eff7d5b45452.jpg?w=1200&q=70 1200w, https://imgcdn.bokun.tools/9239158c-2bc5-41c5-aa4a-eff7d5b45452.jpg?w=1600&q=70 1600w" sizes="(max-width:900px) 100vw, 420px" alt="Moraine Lake, Lake Louise, Peyto &amp; Bow Lake – Peyto Lake" loading="lazy"></button>
       <button type="button" class="tb-g-count" data-tb-photo="0"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg> 6</button>
     </div>
     <div class="tb-mgal">
@@ -590,30 +571,52 @@ body{margin:0;background:var(--page,#fff)}
       <button type="button" class="tb-mgal-nav next" aria-label="Next photo"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <span class="tb-mgal-count"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span><b>1</b>/6</span></span>
     </div></div>
-      <div class="tb-tabs-wrap cl-tabs"><nav class="tb-tabs" aria-label="Sections"><a href="#overview" class="on">Overview</a><a href="#included" class="">What&#39;s Included</a><a href="#itinerary" class="">Meeting Point &amp; Itinerary</a><a href="#info" class="">Additional Info</a><a href="#cancellation" class="">Cancellation Policy</a></nav></div>
-      <div id="overview" class="cl-top">
-        <p class="cl-sum">A small-group day in the Rockies: Moraine Lake, Lake Louise, Crowfoot Glacier, Bow Lake and Peyto Lake on the Icefields Parkway, with park fees and access included.</p>
-        <div class="cl-kf"><div><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Duration 8 hours</b>7:30</span></div><div><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3.5"/><path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1"/><path d="M17 4h4v3l-2-1h-2z"/></svg><span><b>Live tour guide</b>English</span></div><div><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1"/><circle cx="9" cy="7" r="3.5"/><path d="M22 19v-1a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>Ages 3+</b>Ages</span></div><div><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>Pickup</b>Pickup from set points.</span></div></div>
-      </div>
+      <div class="sg-meta"><a href="#reviews" class="sg-rate"><span class="bubbles" role="img" aria-label="5 of 5 bubbles"><svg width="13" height="13" viewBox="0 0 20 20"><defs><clipPath id="bxhwcn8"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bxhwcn8)"/></svg><svg width="13" height="13" viewBox="0 0 20 20"><defs><clipPath id="bb7hcpo"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bb7hcpo)"/></svg><svg width="13" height="13" viewBox="0 0 20 20"><defs><clipPath id="b52rrrm"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b52rrrm)"/></svg><svg width="13" height="13" viewBox="0 0 20 20"><defs><clipPath id="bmyf8y7"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bmyf8y7)"/></svg><svg width="13" height="13" viewBox="0 0 20 20"><defs><clipPath id="bgk2sbf"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bgk2sbf)"/></svg></span> <b>5</b> · 69 reviews</a><span>Small-group tour</span><span>Banff, Canada</span></div>
       
-      <div class="cl-mcard" data-dock-hide><div class="cl-card cl-card-m">
-      
-      <div class="cl-from">From </div>
-      <div class="cl-price"><b>CA$149</b> <span>per person</span></div>
-      <div class="cl-child">Ages 3+</div>
-      
-      <a href="#book" data-tb-book role="button" aria-haspopup="dialog" aria-disabled="true" aria-busy="true" tabindex="-1" class="tb-cta cl-cta" data-ready-label="Check availability">Preparing availability…</a>
-      
+      <h1>Moraine Lake, Lake Louise, Peyto &amp; Bow Lake Small-Group Tour</h1>
+      <p class="sg-sub">A small-group day in the Rockies: Moraine Lake, Lake Louise, Crowfoot Glacier, Bow Lake and Peyto Lake on the Icefields Parkway, with park fees and access included.</p>
+      <div class="sg-strip n4"><div><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>8 hours</b>Duration</span></div><div><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1"/><circle cx="9" cy="7" r="3.5"/><path d="M22 19v-1a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>Ages 3+</b>Ages</span></div><div><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3.5"/><path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1"/><path d="M17 4h4v3l-2-1h-2z"/></svg><span><b>Live guide</b>English</span></div><div><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>Banff Train Station</b>Pickup from set points.</span></div></div>
+      <div class="sg-proof">
+      <div class="sg-proof-n">5</div>
+      <div class="sg-proof-l"><span class="bubbles" role="img" aria-label="5 of 5 bubbles"><svg width="13" height="13" viewBox="0 0 20 20"><defs><clipPath id="bme7tmu"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bme7tmu)"/></svg><svg width="13" height="13" viewBox="0 0 20 20"><defs><clipPath id="b0o4rr6"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b0o4rr6)"/></svg><svg width="13" height="13" viewBox="0 0 20 20"><defs><clipPath id="b7rr15y"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b7rr15y)"/></svg><svg width="13" height="13" viewBox="0 0 20 20"><defs><clipPath id="b8iw2js"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b8iw2js)"/></svg><svg width="13" height="13" viewBox="0 0 20 20"><defs><clipPath id="b9bbe3v"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b9bbe3v)"/></svg></span><b>Why travelers loved this</b><span>69 Google reviews</span></div>
+      <div class="sg-proof-q">“Vishal was our tour guide and he was incredible at his job. We had a wonderful day with beautiful scenery and …” — Julie Venturelli</div>
+      <a class="sg-proof-a" href="#reviews">See reviews ›</a>
+    </div>
+    </div>
+    <aside class="sg-rail"><div class="sg-sticky"><div class="sg-card">
+      <div class="sg-trust"><div><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>Direct from the operator</b>Best direct rate</span></div><div><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span><b>Secure checkout</b>Protected payment</span></div></div>
+      <div class="sg-from">From</div>
+      <div class="sg-price"><b>CA$149</b><span>/ person</span></div>
+      <div class="sg-child">Ages 3+</div>
+      <div class="sg-perks n1"><div><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>8 hours</span></div></div>
+      <a href="#book" data-tb-book role="button" aria-haspopup="dialog" aria-disabled="true" aria-busy="true" tabindex="-1" class="tb-cta sg-cta" data-ready-label="Check availability">Preparing availability…</a>
+      <div class="sg-hint"><i></i> Choose your date and participants</div>
       
       <div class="tb-questions"><div class="tb-q-title">Questions? Call us <svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg></div><div class="tb-q-row"><a class="tb-q-link" href="tel:+14037073211"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>+1 403-707-3211</span></a></div></div>
+      <div class="sg-powered"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg> Secure booking powered by Bókun</div>
+    </div></div></aside>
+    <main class="sg-rest">
+      <div class="sg-mcard" data-dock-hide><div class="sg-card sg-card-m">
+      <div class="sg-trust"><div><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>Direct from the operator</b>Best direct rate</span></div><div><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span><b>Secure checkout</b>Protected payment</span></div></div>
+      <div class="sg-from">From</div>
+      <div class="sg-price"><b>CA$149</b><span>/ person</span></div>
+      <div class="sg-child">Ages 3+</div>
+      <div class="sg-perks n1"><div><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>8 hours</span></div></div>
+      <a href="#book" data-tb-book role="button" aria-haspopup="dialog" aria-disabled="true" aria-busy="true" tabindex="-1" class="tb-cta sg-cta" data-ready-label="Check availability">Preparing availability…</a>
+      <div class="sg-hint"><i></i> Choose your date and participants</div>
       
-      <div class="cl-powered"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg> Secure booking powered by Bókun</div>
+      <div class="tb-questions"><div class="tb-q-title">Questions? Call us <svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg></div><div class="tb-q-row"><a class="tb-q-link" href="tel:+14037073211"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>+1 403-707-3211</span></a></div></div>
+      <div class="sg-powered"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg> Secure booking powered by Bókun</div>
     </div></div>
-      
-      <section  class="tb-sec cl-row "><h2>Highlights</h2><div class="cl-rb"><ul class="cl-list"><li>Moraine Lake and Lake Louise</li><li>Peyto Lake and Bow Lake on the Icefields Parkway</li><li>Crowfoot Glacier viewpoint</li><li>Parks Canada fees and Moraine Lake access included</li><li>Small group in a comfortable vehicle</li></ul></div></section>
-      <section  class="tb-sec cl-row "><h2>Full description</h2><div class="cl-rb"><div class="tb-about-wrap" data-tb-about><div class="tb-about"><p>Discover the Canadian Rockies with Monarc VIP Tours, where comfort, personalized service, and unforgettable scenery come together. Your small-group experience is designed to maximize your time at each destination while avoiding the rushed feeling of larger coach tours.</p><p>Travel in a modern, comfortable vehicle with friendly local guides who know the Rockies inside and out, making your journey as memorable as the destinations themselves. From the turquoise waters of Moraine Lake and Lake Louise to the spectacular viewpoints along the Icefields Parkway, every stop has been carefully selected to showcase the very best of Banff National Park.</p></div><button type="button" class="tb-readmore" data-tb-readmore>…<u>See more</u></button></div></div></section>
-      <section id="included" class="tb-sec cl-row "><h2>Includes</h2><div class="cl-rb"><ul class="cl-inc"><li class="y"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Parks Canada admission fees</span></li><li class="y"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Moraine Lake access</span></li><li class="y"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Air-conditioned vehicle</span></li><li class="y"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Bottled water</span></li><li class="y"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Fuel surcharge</span></li><li class="n"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Gratuities</span></li><li class="n"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Food and drinks</span></li></ul></div></section>
-      <div class="cl-itin"><section id="itinerary" class="tb-sec tb-itin">
+      <div class="tb-tabs-wrap sg-tabs"><nav class="tb-tabs" aria-label="Sections"><a href="#overview" class="on">Overview</a><a href="#included" class="">What&#39;s Included</a><a href="#itinerary" class="">Meeting Point &amp; Itinerary</a><a href="#info" class="">Additional Info</a><a href="#cancellation" class="">Cancellation Policy</a><a href="#reviews" class="">Reviews</a></nav></div>
+      <section id="overview" class="tb-sec sg-sec "><div class="sg-eyebrow">Overview</div><h2>About this tour</h2><div class="sg-ov">
+      <div><div class="tb-about-wrap" data-tb-about><div class="tb-about"><p>Discover the Canadian Rockies with Monarc VIP Tours, where comfort, personalized service, and unforgettable scenery come together. Your small-group experience is designed to maximize your time at each destination while avoiding the rushed feeling of larger coach tours.</p><p>Travel in a modern, comfortable vehicle with friendly local guides who know the Rockies inside and out, making your journey as memorable as the destinations themselves. From the turquoise waters of Moraine Lake and Lake Louise to the spectacular viewpoints along the Icefields Parkway, every stop has been carefully selected to showcase the very best of Banff National Park.</p></div><button type="button" class="tb-readmore" data-tb-readmore>…<u>Read more</u></button></div>
+      <ul class="sg-high"><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Moraine Lake and Lake Louise</span></li><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Peyto Lake and Bow Lake on the Icefields Parkway</span></li><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Crowfoot Glacier viewpoint</span></li><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Parks Canada fees and Moraine Lake access included</span></li><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Small group in a comfortable vehicle</span></li></ul></div>
+      <aside class="sg-about"><h3>About this activity</h3><div><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>8 hours</b>Duration</span></div><div><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3.5"/><path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1"/><path d="M17 4h4v3l-2-1h-2z"/></svg><span><b>Live guide</b>English</span></div><div><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5h4"/></svg><span><b>Start times</b>7:30</span></div><div><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>Banff Train Station</b>327 Railway Ave, Banff</span></div></aside>
+    </div></section><section id="included" class="tb-sec sg-sec "><div class="sg-eyebrow">What&#39;s included</div><h2>Everything you need for the day.</h2><div class="sg-inc">
+      <div class="ok"><h3>Included</h3><ul><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Parks Canada admission fees</span></li><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Moraine Lake access</span></li><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Air-conditioned vehicle</span></li><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Bottled water</span></li><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Fuel surcharge</span></li></ul></div>
+      <div class="no"><h3>Not included</h3><ul><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Gratuities</span></li><li><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Food and drinks</span></li></ul></div>
+    </div></section><section id="itinerary" class="tb-sec tb-itin">
       <div class="tb-eyebrow">Meeting point &amp; itinerary</div>
       <h2>Meet at Banff Train Station.</h2>
       <div class="tb-itin-sub"><span>Choose a stop to follow the route.</span><a href="https://www.google.com/maps/search/?api=1&amp;query=51.18184,-115.57584" target="_blank" rel="noopener" class="tb-link">Open meeting point in Google Maps ↗</a></div>
@@ -642,29 +645,80 @@ body{margin:0;background:var(--page,#fff)}
         </div></div>
       </div>
       
-    </section></div>
-      
-      <section id="info" class="tb-sec cl-row "><h2>Important information</h2><div class="cl-rb"><h3 class="cl-h3">Know before you go</h3><ul class="cl-list"><li>Bring layers; it&#39;s colder at the lakes.</li><li>Emerald Lake and Natural Bridge replace some stops in winter.</li></ul></div></section>
-      <section id="faq" class="tb-sec cl-row "><h2>FAQ</h2><div class="cl-rb"><div class="cl-faq"><details><summary>Is Moraine Lake access included?<svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes, along with Parks Canada fees.</p></details><details><summary>Where&#39;s pickup?<svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Banff Train Station, Moose Hotel &amp; Suites or Safeway Canmore.</p></details><details><summary>How long is it?<svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>About 8 hours, starting at 07:30.</p></details><details><summary>Is food included?<svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Water is included; bring lunch or buy it on the way.</p></details></div></div></section>
-      <section id="cancellation" class="tb-sec cl-row "><h2>Cancellation policy</h2><div class="cl-rb"><div class="cl-cancel"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4"/><path d="M9.5 12.5l2 2 3.5-4"/></svg><div><b>Cancellation</b><p>See the full cancellation policy at checkout.</p></div></div></div></section>
-      
-      
+    </section><section id="info" class="tb-sec sg-sec "><div class="sg-eyebrow">Additional info</div><h2>Good to know before you go.</h2><div class="sg-cards"><div><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p>Bring layers; it&#39;s colder at the lakes.</p></div><div><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg><p>Emerald Lake and Natural Bridge replace some stops in winter.</p></div></div>
+      <h3 class="sg-h3">Frequently asked questions</h3><div class="sg-faq"><details><summary>Is Moraine Lake access included?</summary><p>Yes, along with Parks Canada fees.</p></details><details><summary>Where&#39;s pickup?</summary><p>Banff Train Station, Moose Hotel &amp; Suites or Safeway Canmore.</p></details><details><summary>How long is it?</summary><p>About 8 hours, starting at 07:30.</p></details><details><summary>Is food included?</summary><p>Water is included; bring lunch or buy it on the way.</p></details></div></section><section id="cancellation" class="tb-sec sg-sec "><div class="sg-eyebrow">Cancellation policy</div><h2>Clear before checkout.</h2><div class="sg-cancel"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><b>Cancel up to 72 hours before</b><p>Cancel at least 72 hours before the tour for a refund minus a 5% fee. Cancellations made within 72 hours of the start aren&#39;t refunded.</p></div></div></section>
+      <section id="reviews" class="tb-reviews">
+      <div class="tb-rv-head"><h2>Reviews</h2><div><a class="tb-link" href="https://www.google.com/maps/place/Monarc+VIP+Tours/@51.867872,-115.9821408,8z/data=!4m8!3m7!1s0x8e9809c037b2f369:0xc5c86b34e75498dc!8m2!3d51.867872!4d-115.9821408!9m1!1b1!16s%2Fg%2F11msx5vjd6" target="_blank" rel="noopener">All reviews (69) on Google ↗</a></div></div>
+      <div class="tb-rv-box">
+        <div class="tb-rv-summary">
+          <div class="tb-score"><div class="tb-score-n">5</div><div class="tb-score-l">Excellent</div><div><span class="bubbles" role="img" aria-label="5 of 5 bubbles"><svg width="16" height="16" viewBox="0 0 20 20"><defs><clipPath id="bz29lia"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bz29lia)"/></svg><svg width="16" height="16" viewBox="0 0 20 20"><defs><clipPath id="b9xnwig"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b9xnwig)"/></svg><svg width="16" height="16" viewBox="0 0 20 20"><defs><clipPath id="bs5b55x"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bs5b55x)"/></svg><svg width="16" height="16" viewBox="0 0 20 20"><defs><clipPath id="b1ixkii"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b1ixkii)"/></svg><svg width="16" height="16" viewBox="0 0 20 20"><defs><clipPath id="bf12vjx"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bf12vjx)"/></svg></span> <span class="tb-mut">(69)</span></div></div>
+          <div class="tb-rv-stats">
+            <div class="tb-dist"><div class="tb-dist-row"><span>Excellent</span><i><b style="width:100%"></b></i><span class="n">69</span></div><div class="tb-dist-row"><span>Good</span><i><b style="width:3%"></b></i><span class="n">0</span></div><div class="tb-dist-row"><span>Average</span><i><b style="width:3%"></b></i><span class="n">0</span></div><div class="tb-dist-row"><span>Poor</span><i><b style="width:3%"></b></i><span class="n">0</span></div><div class="tb-dist-row"><span>Terrible</span><i><b style="width:3%"></b></i><span class="n">0</span></div></div>
+            
+            
+          </div>
+        </div>
+      </div>
+      <div class="tb-rev-list"><article class="tb-rev" id="tb-rev-0">
+    <div class="tb-rev-who"><span class="tb-avatar">J</span><div><b>Julie Venturelli</b><div class="tb-mut">wrote a review a month ago</div><div class="tb-mut">Google review</div></div></div>
+    
+    <span class="bubbles" role="img" aria-label="5 of 5 bubbles"><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bk28hn6"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bk28hn6)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bubo0qu"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bubo0qu)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bxxyzfu"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bxxyzfu)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bz4zhvr"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bz4zhvr)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="brsroho"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#brsroho)"/></svg></span>
+    
+    <div class="tb-clampbox" data-tb-clampbox><p>Vishal was our tour guide and he was incredible at his job. We had a wonderful day with beautiful scenery and it was very informative. I would highly recommend this tour!! And you would be lucky to have Vishal as your tour guide!</p><button type="button" class="tb-readmore" data-tb-toggle>…<u>Read more</u></button></div>
+  </article><article class="tb-rev" id="tb-rev-1">
+    <div class="tb-rev-who"><span class="tb-avatar">S</span><div><b>Steven Mena</b><div class="tb-mut">wrote a review 2 weeks ago</div><div class="tb-mut">Google review</div></div></div>
+    
+    <span class="bubbles" role="img" aria-label="5 of 5 bubbles"><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bs09uvz"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bs09uvz)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bbjheut"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bbjheut)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bu45vcz"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bu45vcz)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="b6a1tpw"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b6a1tpw)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bdsxj66"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bdsxj66)"/></svg></span>
+    
+    <div class="tb-clampbox" data-tb-clampbox><p>It was my first time in Canada and the Canadian Rockies, and my first time hiking, and Vishal made the day comfortable with breaks and was super encouraging. The views were unbelievable, and I’d definitely recommend Monarc VIP tour.</p><button type="button" class="tb-readmore" data-tb-toggle>…<u>Read more</u></button></div>
+  </article><article class="tb-rev" id="tb-rev-2">
+    <div class="tb-rev-who"><span class="tb-avatar">C</span><div><b>Chanh Da Kim</b><div class="tb-mut">wrote a review a month ago</div><div class="tb-mut">Google review</div></div></div>
+    
+    <span class="bubbles" role="img" aria-label="5 of 5 bubbles"><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bosvjyf"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bosvjyf)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bc8a35i"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bc8a35i)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bs9oxtl"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bs9oxtl)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="b1b5t71"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b1b5t71)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="b5ki6ve"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b5ki6ve)"/></svg></span>
+    
+    <div class="tb-clampbox" data-tb-clampbox><p>Very professional and fun vibe. Recommend 💯 . Vishal tour was the best part of my trip. He take us to all the best spots. He helping us with taking nice pictures. So sweet can’t recommend enough 😊😊</p><button type="button" class="tb-readmore" data-tb-toggle>…<u>Read more</u></button></div>
+  </article><article class="tb-rev" id="tb-rev-3">
+    <div class="tb-rev-who"><span class="tb-avatar">Y</span><div><b>Yogeshwar</b><div class="tb-mut">wrote a review 2 months ago</div><div class="tb-mut">Google review</div></div></div>
+    
+    <span class="bubbles" role="img" aria-label="5 of 5 bubbles"><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="be6x4e5"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#be6x4e5)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="b1tp2ac"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b1tp2ac)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bjqyrna"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bjqyrna)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="btaoic1"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#btaoic1)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bt240wh"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bt240wh)"/></svg></span>
+    
+    <div class="tb-clampbox" data-tb-clampbox><p>We had a fantastic experience with Monarc VIP Tours! Everything was well organized, comfortable, and the scenery was absolutely breathtaking. The guides were friendly, helpful, and made the whole trip enjoyable. Highly recommend Monarc VIP Tours to anyone visiting the Rockies!</p><button type="button" class="tb-readmore" data-tb-toggle>…<u>Read more</u></button></div>
+  </article><article class="tb-rev" id="tb-rev-4">
+    <div class="tb-rev-who"><span class="tb-avatar">V</span><div><b>vaishnavi bhardwaj</b><div class="tb-mut">wrote a review 4 months ago</div><div class="tb-mut">Google review</div></div></div>
+    
+    <span class="bubbles" role="img" aria-label="5 of 5 bubbles"><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bh1psms"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bh1psms)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bsvqxco"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bsvqxco)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="b24jzwq"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b24jzwq)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bn1c60y"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bn1c60y)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bm8s5td"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bm8s5td)"/></svg></span>
+    
+    <div class="tb-clampbox" data-tb-clampbox><p>The experience was amazing! Vishal was the sweetest tour guide. Not only he showed us the hidden spots, but he made sure to tell us all the great facts about Banff.  We appreciate his patience with us. He was a motivator for use throughout difficult hikes.  Comfortable, and all included. Must go and worth the money spent.</p><button type="button" class="tb-readmore" data-tb-toggle>…<u>Read more</u></button></div>
+  </article><article class="tb-rev" id="tb-rev-5">
+    <div class="tb-rev-who"><span class="tb-avatar">S</span><div><b>S B</b><div class="tb-mut">wrote a review 2 months ago</div><div class="tb-mut">Google review</div></div></div>
+    
+    <span class="bubbles" role="img" aria-label="5 of 5 bubbles"><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="beggkxr"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#beggkxr)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="b8kr34x"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#b8kr34x)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bz634nc"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bz634nc)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bm38roe"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bm38roe)"/></svg><svg width="18" height="18" viewBox="0 0 20 20"><defs><clipPath id="bi4vuyi"><rect x="0" y="0" width="20" height="20"/></clipPath></defs><circle cx="10" cy="10" r="8.6" fill="none" stroke="var(--rating)" stroke-width="1.8"/><circle cx="10" cy="10" r="8.6" fill="var(--rating)" clip-path="url(#bi4vuyi)"/></svg></span>
+    
+    <div class="tb-clampbox" data-tb-clampbox><p>We had ann unforgettable experience with Monarc! The tour was comfortable, planned very well, and everything went according to plan, nice and smooth. We enjoyed every stop, and our guide was very well informed about the ins and outs of the experience. We’ll definitely be back to book again.</p><button type="button" class="tb-readmore" data-tb-toggle>…<u>Read more</u></button></div>
+  </article></div>
+      <a class="tb-outline" href="https://www.google.com/maps/place/Monarc+VIP+Tours/@51.867872,-115.9821408,8z/data=!4m8!3m7!1s0x8e9809c037b2f369:0xc5c86b34e75498dc!8m2!3d51.867872!4d-115.9821408!9m1!1b1!16s%2Fg%2F11msx5vjd6" target="_blank" rel="noopener">See all 69 reviews on Google ↗</a>
+    </section>
     </main>
-    <aside class="cl-rail"><div class="cl-sticky"><div class="cl-card">
-      
-      <div class="cl-from">From </div>
-      <div class="cl-price"><b>CA$149</b> <span>per person</span></div>
-      <div class="cl-child">Ages 3+</div>
-      
-      <a href="#book" data-tb-book role="button" aria-haspopup="dialog" aria-disabled="true" aria-busy="true" tabindex="-1" class="tb-cta cl-cta" data-ready-label="Check availability">Preparing availability…</a>
-      
-      
-      <div class="tb-questions"><div class="tb-q-title">Questions? Call us <svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg></div><div class="tb-q-row"><a class="tb-q-link" href="tel:+14037073211"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>+1 403-707-3211</span></a></div></div>
-      
-      <div class="cl-powered"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg> Secure booking powered by Bókun</div>
-    </div></div></aside>
   </div>
-  <div class="cl-bar" data-cl-bar><div class="cl-bar-p"><small>From </small><b>CA$149</b></div><a href="#book" data-tb-book role="button" aria-haspopup="dialog" aria-disabled="true" aria-busy="true" tabindex="-1" class="tb-cta cl-cta cl-bar-cta" data-ready-label="Check availability">Preparing availability…</a></div>
+  <div class="sp-dock" data-sp-dock>
+    <div class="sp-toc" data-sp-toc hidden role="dialog" aria-label="On this page">
+      <div class="sp-toc-h"><b>On this page</b><span data-sp-pct>0%</span></div>
+      <ol class="sp-toc-list"><li><button type="button" data-k="0" data-id="overview"><span class="n">01</span><span class="t">Overview</span><span class="bar"><i></i></span></button></li><li><button type="button" data-k="1" data-id="included"><span class="n">02</span><span class="t">What&#39;s Included</span><span class="bar"><i></i></span></button></li><li><button type="button" data-k="2" data-id="itinerary"><span class="n">03</span><span class="t">Meeting Point</span><span class="bar"><i></i></span></button></li><li><button type="button" data-k="3" data-id="info"><span class="n">04</span><span class="t">Additional Info</span><span class="bar"><i></i></span></button></li><li><button type="button" data-k="4" data-id="cancellation"><span class="n">05</span><span class="t">Cancellation Policy</span><span class="bar"><i></i></span></button></li><li><button type="button" data-k="5" data-id="reviews"><span class="n">06</span><span class="t">Reviews</span><span class="bar"><i></i></span></button></li></ol>
+    </div>
+    <div class="sp-dock-bar">
+      <i class="sp-prog" data-sp-prog></i>
+      <button type="button" class="sp-roll" data-sp-roll aria-label="Sections — swipe up or down, or tap for the list" aria-expanded="false">
+        <span class="sp-roll-ic"><b></b><b></b><b></b></span>
+        <span class="sp-roll-win"><span class="sp-roll-list" data-sp-roll-list><span>Overview</span><span>What&#39;s Included</span><span>Meeting Point</span><span>Additional Info</span><span>Cancellation Policy</span><span>Reviews</span></span></span>
+        <span class="sp-roll-n" data-sp-roll-n>1/6</span>
+        <span class="sp-roll-step" aria-hidden="true"><svg class="ic sm up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+      </button>
+      <div class="sp-dock-row">
+        <div class="sp-dock-price"><div class="sp-price"><span class="sp-from">from </span><span class="sp-now"><b>CA$149</b></span></div></div>
+        <a href="#book" data-tb-book role="button" aria-haspopup="dialog" aria-disabled="true" aria-busy="true" tabindex="-1" class="tb-cta sp-cta sp-cta-dock" data-ready-label="Check availability">Preparing availability…</a>
+      </div>
+    </div>
+  </div>
   <div class="tb-viewer" id="tb-viewer" hidden role="dialog" aria-modal="true" aria-label="Photo gallery">
     <div class="tb-v-top"><span class="tb-v-count"><b>1</b> / 6</span><span class="tb-v-title">Moraine Lake, Lake Louise, Peyto &amp; Bow Lake</span><button type="button" class="tb-v-close" data-tb-vclose aria-label="Close"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="tb-v-stage">
@@ -677,7 +731,7 @@ body{margin:0;background:var(--page,#fff)}
   </div>
   
 </div>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Moraine Lake, Lake Louise, Peyto & Bow Lake Small-Group Tour","description":"A small-group day in the Rockies: Moraine Lake, Lake Louise, Crowfoot Glacier, Bow Lake and Peyto Lake on the Icefields Parkway, with park fees and access included.","image":["https://imgcdn.bokun.tools/6415ed65-9c42-4001-845d-7e8eb1c8748e.jpg?w=1600&q=70","https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=1600&q=70","https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=1600&q=70","https://imgcdn.bokun.tools/a4280024-6471-40d4-8712-e0ce89caaae6.jpg?w=1600&q=70","https://imgcdn.bokun.tools/9239158c-2bc5-41c5-aa4a-eff7d5b45452.jpg?w=1600&q=70","https://imgcdn.bokun.tools/19e75ea9-4ee4-4524-a07e-067524d970c4.jpg?w=1600&q=70"],"brand":{"@type":"Brand","name":"Monarc VIP Tours"},"offers":{"@type":"Offer","price":149,"priceCurrency":"CAD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Moraine Lake, Lake Louise, Peyto & Bow Lake Small-Group Tour","description":"A small-group day in the Rockies: Moraine Lake, Lake Louise, Crowfoot Glacier, Bow Lake and Peyto Lake on the Icefields Parkway, with park fees and access included.","image":["https://imgcdn.bokun.tools/6415ed65-9c42-4001-845d-7e8eb1c8748e.jpg?w=1600&q=70","https://imgcdn.bokun.tools/5dca3a42-035a-4b79-8855-c2c0fe4a9372.jpg?w=1600&q=70","https://imgcdn.bokun.tools/cdbd730a-3471-4b21-a346-97ca86a713bc.jpg?w=1600&q=70","https://imgcdn.bokun.tools/a4280024-6471-40d4-8712-e0ce89caaae6.jpg?w=1600&q=70","https://imgcdn.bokun.tools/9239158c-2bc5-41c5-aa4a-eff7d5b45452.jpg?w=1600&q=70","https://imgcdn.bokun.tools/19e75ea9-4ee4-4524-a07e-067524d970c4.jpg?w=1600&q=70"],"brand":{"@type":"Brand","name":"Monarc VIP Tours"},"offers":{"@type":"Offer","price":149,"priceCurrency":"CAD","availability":"https://schema.org/InStock"},"aggregateRating":{"@type":"AggregateRating","ratingValue":5,"reviewCount":69}}</script>
 <script>(function(){
 var d=document,root=d.querySelector('.tb-page');if(!root)return;
 // read more toggles
@@ -819,14 +873,33 @@ function tryMap(){if(window.L){initMap();return;}if(!window.__tbLeaflet){window.
 if(card){var first=root.querySelector('.tb-it.open');placeMap(MOB()?first:null);var lastMob=MOB();window.addEventListener('resize',function(){if(MOB()!==lastMob){lastMob=MOB();placeMap(MOB()?root.querySelector('.tb-it.open'):null);}});}
 if(mapEl){if('IntersectionObserver' in window){var mo=new IntersectionObserver(function(es){if(es[0].isIntersecting){tryMap();mo.disconnect();}},{rootMargin:'400px'});mo.observe(root.querySelector('#itinerary'));}else tryMap();}
 })();</script>
-<script>(function(){var bar=document.querySelector('[data-cl-bar]'),mc=document.querySelector('.cl-mcard');if(bar&&mc&&'IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){bar.classList.toggle('away',e.isIntersecting)})}).observe(mc)}})();
-(function(){var g=document.querySelector('[data-cl-glass]');if(!g)return;var f=[].slice.call(g.querySelectorAll('.cl-g-qs figure')),d=[].slice.call(g.querySelectorAll('.cl-g-dots i'));if(f.length<2)return;var i=0,tm=null,hold=false;
-function show(n){i=(n+f.length)%f.length;f.forEach(function(x,k){x.classList.toggle('on',k===i)});d.forEach(function(x,k){x.classList.toggle('on',k===i)})}
-function run(){clearInterval(tm);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;tm=setInterval(function(){if(!hold)show(i+1)},6000)}
-g.querySelectorAll('.cl-g-nav button').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();show(i+ +b.dataset.d);run()})});
-g.addEventListener('mouseenter',function(){hold=true});g.addEventListener('mouseleave',function(){hold=false});
-var x0=null;g.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;hold=true},{passive:true});g.addEventListener('touchend',function(e){if(x0!=null){var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(i+(dx<0?1:-1));run()}}x0=null;hold=false},{passive:true});
-var go=function(){['scroll','pointermove','touchstart','keydown'].forEach(function(t){removeEventListener(t,go)});run()};['scroll','pointermove','touchstart','keydown'].forEach(function(t){addEventListener(t,go,{once:true,passive:true})})})();</script>
+<script>(function(){
+var d=document,dock=d.querySelector('[data-sp-dock]');if(!dock)return;
+var roll=dock.querySelector('[data-sp-roll]'),rlist=dock.querySelector('[data-sp-roll-list]'),rn=dock.querySelector('[data-sp-roll-n]'),prog=dock.querySelector('[data-sp-prog]');
+var toc=dock.querySelector('[data-sp-toc]'),pct=dock.querySelector('[data-sp-pct]'),btns=[].slice.call(dock.querySelectorAll('.sp-toc-list button'));
+var ids=btns.map(function(b){return b.getAttribute('data-id');}),els=ids.map(function(id){return d.getElementById(id);});
+var RH=20,LINE=16,n=ids.length;
+function tops(){return els.map(function(e){return e?e.getBoundingClientRect().top+window.pageYOffset:0;});}
+function frac(){var T=tops(),y=window.pageYOffset+LINE;if(y<=T[0])return 0;for(var i=0;i<n-1;i++){if(y<T[i+1])return i+(y-T[i])/Math.max(1,T[i+1]-T[i]);}var end=d.documentElement.scrollHeight-window.innerHeight+LINE;return Math.min(n-1,(n-1)+(y-T[n-1])/Math.max(1,end-T[n-1]));}
+function paint(){var f=frac(),k=Math.min(n-1,Math.floor(f+1e-6)),max=d.documentElement.scrollHeight-window.innerHeight,pg=max>0?Math.min(1,window.pageYOffset/max):0;
+  if(rlist)rlist.style.transform='translateY('+(-f*RH)+'px)';if(rn)rn.textContent=(Math.min(n,Math.round(f)+1))+'/'+n;if(prog)prog.style.transform='scaleX('+pg+')';
+  if(!toc.hidden){if(pct)pct.textContent=Math.round(pg*100)+'%';btns.forEach(function(b,i){b.classList.toggle('done',i<k);b.classList.toggle('cur',i===k);var bar=b.querySelector('.bar i');if(bar)bar.style.width=(i<k?100:i===k?Math.round((f-k)*100):0)+'%';});}}
+var tick=false;window.addEventListener('scroll',function(){if(tick)return;tick=true;requestAnimationFrame(function(){tick=false;paint();});},{passive:true});window.addEventListener('resize',paint);setTimeout(paint,80);
+function go(k){k=Math.max(0,Math.min(n-1,k));var el=els[k];if(!el)return;if(el.tagName==='DETAILS'&&!el.open)el.open=true;el.scrollIntoView({behavior:'smooth',block:'start'});}
+function openT(){toc.hidden=false;roll.setAttribute('aria-expanded','true');paint();var c=toc.querySelector('.cur');if(c)c.scrollIntoView({block:'nearest'});}
+function closeT(){toc.hidden=true;roll.setAttribute('aria-expanded','false');}
+btns.forEach(function(b,k){b.addEventListener('click',function(e){e.stopPropagation();closeT();go(k);});});
+// swipe the label up/down to step one section; tap for the list
+var sy=null,moved=false;
+roll.addEventListener('pointerdown',function(e){sy=e.clientY;moved=false;try{roll.setPointerCapture(e.pointerId);}catch(x){}});
+roll.addEventListener('pointermove',function(e){if(sy===null)return;var dy=e.clientY-sy;if(Math.abs(dy)>26){moved=true;var k=Math.round(frac());go(dy<0?k+1:k-1);sy=e.clientY;roll.classList.remove('bump');void roll.offsetWidth;roll.classList.add('bump');}});
+roll.addEventListener('pointerup',function(){var was=moved;sy=null;if(!was){if(toc.hidden)openT();else closeT();}});
+roll.addEventListener('pointercancel',function(){sy=null;});
+roll.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){e.preventDefault();go(Math.round(frac())+1);}else if(e.key==='ArrowUp'){e.preventDefault();go(Math.round(frac())-1);}else if(e.key==='Enter'||e.key===' '){e.preventDefault();if(toc.hidden)openT();else closeT();}});
+d.addEventListener('click',function(e){if(!toc.hidden&&!e.target.closest('[data-sp-dock]'))closeT();});
+d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!toc.hidden)closeT();});
+var hide=d.querySelector('[data-dock-hide]');if(hide&&'IntersectionObserver' in window){new IntersectionObserver(function(es){var on=es[0].isIntersecting&&es[0].intersectionRatio>0.25;dock.classList.toggle('away',on);if(on)closeT();},{threshold:[0,0.25,0.5]}).observe(hide);}
+})();</script>
 
 <style>
 [data-tb-book].tb-loading{cursor:progress;opacity:.9}[data-tb-book].tb-loading::after{content:"";display:inline-block;width:15px;height:15px;margin-left:10px;vertical-align:-2px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:tbSpin .7s linear infinite}@keyframes tbSpin{to{transform:rotate(360deg)}}
