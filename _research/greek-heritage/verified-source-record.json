@@ -1,0 +1,27 @@
+{
+  "operator": "Greek Heritage",
+  "product_id": 923428,
+  "channel": "66a2d24a-c64d-4542-850e-d12d99331aff",
+  "reference": "athens-classic-tour/index.html at 5cc40f5",
+  "booking_reference": "wild-atlantic/index.html at 5cc40f5",
+  "verified": "2026-12-03",
+  "sources": {
+    "official": "https://greekheritagetransfers.com/",
+    "product": "https://widgets.bokun.io/online-sales/66a2d24a-c64d-4542-850e-d12d99331aff/experience/923428",
+    "calendar": "https://widgets.bokun.io/online-sales/66a2d24a-c64d-4542-850e-d12d99331aff/experience-calendar/923428",
+    "product_data": "https://widgets.bokun.io/widgets/66a2d24a-c64d-4542-850e-d12d99331aff/activity/923428?availabilityRequired=1"
+  },
+  "live_test": {
+    "date": "2026-12-04",
+    "participants": 2,
+    "base_total": 220,
+    "base_per_person": 110,
+    "extended_total": 240,
+    "base_duration_hours": 4,
+    "extension_duration_hours": 5,
+    "currency": "EUR",
+    "max_participants": 7
+  },
+  "review_note": "Product aggregate 5.0/158 comes from Bókun Tripadvisor metadata; four short excerpts are operator-wide reviews on the official homepage. No invented review dates or star breakdown.",
+  "map_note": "Only operator-supplied coordinates are mapped. Lycabettus Hill has no coordinates and keeps a location link. No fixed route line is drawn."
+}
