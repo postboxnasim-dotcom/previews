@@ -1,0 +1,367 @@
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(./inter-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root{--paper:#fcfaf6;--ink:#202824;--muted:#535b55;--accent:#f47b16;--line:#d8dcd3;--tint:#f0f2e9;--serif:'Source Serif 4',Georgia,serif;--sans:Inter,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7}a{color:inherit;text-underline-offset:5px}button{font:inherit}img{max-width:100%;display:block;object-fit:cover}figure,p,h1,h2,h3{margin:0}p+p{margin-top:18px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #924013;outline-offset:5px}.wrap{width:min(1280px,calc(100% - 96px));margin-inline:auto}.review-note{text-align:center;font-size:10px;letter-spacing:1.3px;padding:5px 16px;background:#f0eee7;color:var(--muted)}.review-note span{letter-spacing:.2px;margin-left:16px}.header{display:flex;justify-content:space-between;align-items:center;padding-block:12px}.brand img{width:100px;height:100px;object-fit:contain}.header nav{display:flex;align-items:center;gap:30px}.header nav>a{text-decoration:none;font-size:16px;font-weight:500}.header nav>a:not(.button):hover{color:#99400d}.button{display:inline-flex;align-items:center;justify-content:space-between;gap:38px;background:var(--accent);color:var(--ink);border:1px solid transparent;border-radius:99px;padding:15px 25px;min-height:54px;text-decoration:none;font-size:16px;font-weight:600;transition:background .2s,transform .2s}.button:hover{background:#f9a05a;transform:translateY(-2px)}.button span{font-size:23px;line-height:1}.button.small{padding:13px 23px;gap:25px}.menu-toggle{display:none}.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:27px 60px;align-items:center;padding-block:49px 65px}.hero-copy{align-self:end}.eyebrow{font-size:11px;font-weight:600;letter-spacing:1.5px;line-height:1.6}.little-line{display:none}h1,h2,h3{font-family:var(--sans);font-weight:600;line-height:1.08;letter-spacing:-1.8px}h1{font-size:clamp(52px,4.9vw,72px);margin:18px 0 23px;line-height:1.04;letter-spacing:-3px}.intro{font-size:17px;color:var(--muted);max-width:460px;line-height:1.7}.hero-photo{grid-column:2;grid-row:1/3;align-self:center}.hero-photo img{width:100%;height:auto;aspect-ratio:1.5;object-fit:contain}.hero-action{align-self:start;justify-self:start}.section{padding-block:80px}#rides{padding-top:25px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:34px}h2{font-size:48px;line-height:1.1}.section-heading h2{margin-top:12px}.section-heading>p{max-width:390px;color:var(--muted);font-size:16px}.tour-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.tour-card{background:#fff}.card-photo{display:block;position:relative;overflow:hidden}.card-photo img{width:100%;height:auto;aspect-ratio:1.65;transition:transform .4s}.card-photo:hover img,.card-photo:focus-visible img{transform:scale(1.035)}#private-riding .card-photo img{object-position:center top}.photo-label{position:absolute;top:19px;left:19px;border-radius:99px;padding:8px 13px;background:var(--paper);font-size:10px;letter-spacing:.7px;font-weight:500}.round-arrow{position:absolute;bottom:20px;right:20px;display:grid;place-items:center;background:var(--accent);border-radius:50%;width:47px;height:47px;font-size:25px}.card-content{padding:28px 28px 30px}.card-content .eyebrow{font-size:11px;color:var(--muted);letter-spacing:1px}.card-content h3{font-size:31px;letter-spacing:-1.2px;margin:13px 0 17px;max-width:430px}.card-content>p:not(.eyebrow){font-size:15px;color:var(--muted);max-width:480px}.text-link{display:inline-flex;align-items:center;gap:24px;font-size:15px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:5px;min-height:35px}.text-link:hover{color:#98400c;border-color:#98400c}.card-content .text-link{margin-top:22px}.ride-details{margin-top:28px;border-block:1px solid var(--line)}summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;font-weight:500}summary::-webkit-details-marker{display:none}summary>span{font-size:25px;line-height:1;font-weight:400}details[open]>summary>span{transform:rotate(45deg)}.ride-details summary{padding-block:20px;font-size:15px}.ride-details>div{padding-bottom:24px;max-width:900px;color:var(--muted);font-size:15px}.reviews{background:var(--tint)}.review-inner{display:grid;grid-template-columns:1fr 1fr;gap:50px;padding-block:50px;align-items:center}.review-inner h2{font-size:40px;margin-top:12px}.rating{padding-left:65px;border-left:1px solid #cbd1c2}.stars{font-size:25px;letter-spacing:4px;color:#9b450e}.rating-copy{font-size:18px;line-height:1.5;margin:8px 0 16px}.snapshot{font-size:11px;margin-top:12px;color:var(--muted)}.about{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;padding-block:100px}.about figure img{width:100%;height:auto;aspect-ratio:1.25}.about h2{font-size:48px;margin:17px 0 24px}.about p:not(.eyebrow){color:var(--muted);font-size:16px}.about .text-link{margin-top:28px}.faq-section{background:#f3f1ea}.faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px}.faq-layout h2{margin:16px 0 24px}.faq-layout>div>p:not(.eyebrow){color:var(--muted)}.faq-list{border-top:1px solid #cbd0c4}.faq-list details{border-bottom:1px solid #cbd0c4}.faq-list summary{padding-block:23px;font-size:16px}.faq-list details p{padding:0 25px 23px 0;color:var(--muted);font-size:15px}.contact{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center;padding-block:100px}.contact h2{margin:16px 0 24px}.contact>div>p:not(.eyebrow){max-width:490px;color:var(--muted);font-size:16px}.contact .button{margin-top:28px}.contact-panel{padding:38px 40px;background:#f0f2e9}.contact-panel h3{font-size:29px;margin:17px 0 22px;letter-spacing:-1px}.contact-panel a{text-decoration:none}.contact-panel a:hover{text-decoration:underline}.arrival{border-top:1px solid #ccd1c4;padding-top:22px;margin-top:25px;display:flex;gap:18px;align-items:center}.arrival>span{font-size:32px}.arrival p{font-size:14px;color:var(--muted)}footer{background:#eae7dd}.footer-invitation{display:flex;justify-content:space-between;gap:30px;align-items:center;padding-block:55px;border-bottom:1px solid #c7cbbf}.footer-invitation h2{font-size:50px;margin-top:10px}.footer-top{display:grid;grid-template-columns:1.3fr .8fr 1.2fr .7fr;gap:60px;padding-block:55px 65px;align-items:start}.footer-brand img{width:150px;height:150px;object-fit:contain}.footer-brand p{font:24px/1.3 var(--serif);margin-top:20px;letter-spacing:-.5px}.footer-top h3{font-size:16px;letter-spacing:0;margin-bottom:21px}.footer-top nav{display:flex;flex-direction:column;gap:11px}.footer-top nav h3{margin-bottom:10px}.footer-top a:not(.text-link){font-size:15px;text-decoration:none}.footer-top a:hover{text-decoration:underline}.footer-contact{display:flex;flex-direction:column;align-items:start;gap:10px}.footer-contact h3{margin-bottom:9px}.footer-contact p{font-size:15px;margin-bottom:4px}.footer-contact .text-link{margin-top:5px}.footer-licence img{width:130px;height:auto;object-fit:contain}.footer-bottom{border-top:1px solid #c7cbbf;display:flex;justify-content:space-between;gap:22px;padding-block:22px;font-size:11px;color:var(--muted)}.skip{position:fixed;top:-90px;left:15px;padding:12px;background:var(--paper);z-index:20}.skip:focus{top:10px}
+@media(max-width:1050px){.wrap{width:calc(100% - 56px)}.header nav{gap:20px}.header nav>a{font-size:14px}.hero{gap:25px 35px}.hero h1{font-size:53px;letter-spacing:-2.5px}.footer-top{gap:32px}.about,.contact{gap:50px}.faq-layout{gap:50px}.about h2,h2{font-size:42px}}
+@media(max-width:760px){.wrap{width:calc(100% - 40px)}.review-note{font-size:8px;padding-block:4px;letter-spacing:1px}.review-note span{font-size:8px;margin-left:10px}.header{padding-block:5px;flex-wrap:wrap}.brand img{width:74px;height:74px}.menu-toggle{display:flex;align-items:center;gap:10px;padding:9px 13px;border:1px solid #c6cbbf;border-radius:99px;background:transparent;font-size:13px}.menu-toggle span{font-size:18px}.header nav{display:none;width:100%;padding-block:12px;gap:0;align-items:stretch}.header nav.is-open{display:flex;flex-direction:column}.header nav>a{font-size:16px;padding:12px 4px;border-top:1px solid var(--line)}.header nav>.button{margin-top:10px;padding:13px 20px}.hero{grid-template-columns:1fr;gap:18px;padding-block:19px 39px}.hero-copy{align-self:auto}.hero .eyebrow{display:none}.hero h1{font-size:40px;line-height:1.05;letter-spacing:-1.9px;margin:0 0 14px;max-width:360px}.intro{font-size:15px;line-height:1.6;max-width:350px}.hero-photo{grid-column:1;grid-row:2;align-self:auto}.hero-photo img{aspect-ratio:1.5}.hero-action{grid-row:3;justify-self:stretch}.button{font-size:15px;min-height:52px;padding:13px 22px}.section{padding-block:52px}#rides{padding-top:12px}.section-heading{display:block;margin-bottom:26px}.eyebrow{font-size:10px;letter-spacing:1.4px}h2{font-size:36px;letter-spacing:-1.5px}.section-heading h2{margin-top:10px}.section-heading>p{font-size:15px;margin-top:16px}.tour-grid{grid-template-columns:1fr;gap:30px}.card-photo img{aspect-ratio:1.5}.photo-label{top:13px;left:13px;padding:6px 10px;font-size:9px}.round-arrow{width:42px;height:42px;right:13px;bottom:13px}.card-content{padding:24px 22px 26px}.card-content h3{font-size:28px;letter-spacing:-1px}.card-content .eyebrow{font-size:10px}.card-content>p:not(.eyebrow){font-size:15px}.text-link{font-size:14px}.ride-details summary{font-size:14px;padding-block:20px}.ride-details>div{font-size:14px}.review-inner{grid-template-columns:1fr;gap:25px;padding-block:38px}.review-inner h2{font-size:35px}.rating{border-left:0;border-top:1px solid #cbd1c2;padding:24px 0 0}.rating-copy{font-size:18px}.about{grid-template-columns:1fr;gap:30px;padding-block:60px}.about figure img{aspect-ratio:1.4}.about h2{font-size:36px;margin-top:14px}.about p:not(.eyebrow){font-size:15px}.faq-layout{grid-template-columns:1fr;gap:30px}.faq-layout h2{margin:14px 0 20px}.faq-layout>div>p:not(.eyebrow){font-size:15px}.faq-list summary{font-size:15px;padding-block:22px}.faq-list details p{font-size:14px}.contact{grid-template-columns:1fr;gap:32px;padding-block:60px}.contact h2{font-size:36px}.contact>div>p:not(.eyebrow){font-size:15px}.contact-panel{padding:28px}.footer-invitation{display:block;padding-block:38px}.footer-invitation h2{font-size:37px}.footer-invitation .button{margin-top:24px;width:100%}.footer-top{grid-template-columns:1fr 1fr;gap:35px 24px;padding-block:34px 40px}.footer-brand{grid-column:1/-1;display:flex;align-items:center;gap:22px}.footer-brand img{width:116px;height:116px;flex-shrink:0}.footer-brand p{font-size:21px;margin-top:0;letter-spacing:-.5px}.footer-top h3{font-size:15px}.footer-top a:not(.text-link){font-size:14px}.footer-contact p{font-size:14px}.footer-contact .text-link{font-size:13px;gap:5px}.footer-licence{grid-column:1/-1;display:flex;align-items:center;gap:30px;border-top:1px solid #c7cbbf;padding-top:28px}.footer-licence h3{margin:0}.footer-licence img{width:115px}.footer-bottom{flex-direction:column;gap:10px;font-size:10px;padding-block:22px}.footer-bottom a{padding-block:5px;align-self:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+#private-riding .photo-label{top:auto;bottom:20px}
+@media(max-width:760px){#private-riding .photo-label{bottom:13px}}
+
+/* Dark Home study: warm mineral surfaces, illuminated photography, sage proof. */
+:root{--paper:#25221f;--ink:#f6f1e7;--muted:#cec6b9;--line:#514a41;--tint:#302c27;--accent:#f47b16}
+body{background:var(--paper)}
+.review-note{background:#1e1c19;color:#c7bdad}
+.header{padding-block:16px;border-bottom:1px solid #443e36}
+.brand,.footer-brand>a{display:inline-block;background:#fcfaf6;padding:7px;border-radius:3px}
+.brand img,.footer-brand img{filter:none;mix-blend-mode:normal}
+.header nav>a:not(.button):hover{color:#ffac6b}
+.button,.round-arrow{color:#202824}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#ffc38e}
+.hero{padding-block:58px 72px}
+.hero .eyebrow{color:#fbb77e}
+.hero h1{color:#fff8ed}
+.hero-photo img{filter:none}
+#rides{padding-bottom:85px}
+.section-heading .eyebrow{color:#fbb77e}
+.tour-card{background:#302c27;border:1px solid #494239}
+.photo-label{background:#fcfaf6;color:#282b24}
+.card-content{padding:30px}
+.card-content h3{color:#fff8ed}
+.text-link{border-color:#a99a85}
+.text-link:hover{color:#ffc38e;border-color:#ffc38e}
+.reviews{background:#211f1c;border-block:1px solid #403a32}
+.review-inner{display:block;padding-block:64px}
+.review-heading{display:flex;align-items:end;gap:50px;flex-wrap:wrap;margin-bottom:32px}
+.review-heading .eyebrow{width:100%;color:#fbb77e;margin-bottom:-38px}
+.review-heading h2{font-size:44px;margin-top:13px}
+.review-heading>p:last-child{font-size:15px;color:var(--muted);max-width:300px;margin:0 0 5px auto}
+.review-cards{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.review-card{padding:32px 35px;display:flex;flex-direction:column;align-items:start;border-radius:4px}
+.review-platform{font-size:16px;font-weight:600;letter-spacing:-.3px;margin-bottom:20px}
+.tripadvisor-card{background:#b7c3ac;color:#243126;border:1px solid #c6cfbd}
+.tripadvisor-card .stars{color:#5c3b1e;line-height:1.3;margin-top:0}
+.tripadvisor-card .rating-copy{font-size:21px;line-height:1.5;margin:12px 0 20px}
+.tripadvisor-card .text-link{color:#243126;border-color:#52654d}
+.tripadvisor-card .text-link:hover{color:#18251a;border-color:#18251a}
+.tripadvisor-card .snapshot{color:#394c38;font-size:11px;margin-top:15px}
+.tripadvisor-card a:focus-visible{outline-color:#243126}
+.google-card{background:#302d28;border:1px solid #62594d}
+.google-card h3{font-size:29px;letter-spacing:-1px;line-height:1.18;margin-bottom:16px}
+.google-copy{font-size:15px;color:var(--muted);max-width:370px;margin-bottom:22px}
+.google-card .text-link{margin-top:auto}
+.about{padding-block:110px}
+.about .eyebrow,.contact .eyebrow{color:#fbb77e}
+.faq-section{background:#302c27;border-block:1px solid #474036}
+.faq-list,.faq-list details{border-color:#5c5245}
+.faq-list summary>span{color:#fbb77e}
+.contact-panel{background:#343129;border:1px solid #554e41}
+.contact-panel .eyebrow{color:#ded6c5}
+.arrival{border-color:#625a4b}
+footer{background:#1b1a17;border-top:1px solid #514838}
+.footer-invitation{border-color:#514838;padding-block:62px}
+.footer-invitation .eyebrow{color:#fbb77e}
+.footer-top{padding-block:55px 65px}
+.footer-top h3{color:#f3bd8d}
+.footer-brand>a{padding:9px;flex-shrink:0}
+.footer-brand p{color:#e4dac8}
+.footer-licence img{background:#fcfaf6;border-radius:3px}
+.footer-bottom{border-color:#514838;color:#bcb2a1}
+.skip{background:#fcfaf6;color:#202824}
+/* Compact header: equal side tracks keep the navigation truly centered. */
+.header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;padding-block:8px}
+.header .brand{justify-self:start;padding:4px;line-height:0}
+.header .brand img{width:64px;height:64px}
+.header nav{display:contents}
+.nav-links{display:flex;align-items:center;justify-content:center;gap:32px}
+.nav-links>a{font-size:16px;font-weight:500;text-decoration:none}
+.nav-links>a:hover{color:#ffac6b}
+.header nav>.button{justify-self:end;min-height:46px;padding:10px 20px;font-size:15px;gap:26px}
+/* Matching card rows keep titles, actions and card edges aligned. */
+.review-card{display:grid;grid-template-rows:auto 1fr auto 30px;align-items:start;justify-items:start;row-gap:0;border-top-width:4px}
+.review-platform{display:flex;align-items:center;gap:12px;line-height:24px}
+.review-body{align-self:start;margin-bottom:22px}
+.review-card>.text-link{margin-top:0;align-self:start}
+.tripadvisor-card{border-top-color:#34e0a1}
+.tripadvisor-card .review-platform,.tripadvisor-card .stars{color:#00513b}
+.tripadvisor-card .text-link{color:#00513b;border-color:#00513b}
+.tripadvisor-card .text-link:hover{color:#003c2c;border-color:#003c2c}
+.tripadvisor-card .rating-copy{margin-bottom:0}
+.tripadvisor-card .snapshot{margin-top:12px}
+.google-card{border-top-color:#62594d}
+.google-card .review-platform:before{content:'';display:block;width:44px;height:5px;border-radius:1px;background:linear-gradient(to right,#4285f4 0% 25%,#ea4335 25% 50%,#fbbc05 50% 75%,#34a853 75% 100%)}
+.google-copy{margin-bottom:0}
+.whatsapp-contact{display:flex;align-items:center;justify-content:space-between;gap:45px;border-top:1px solid var(--line);padding-block:45px 58px}
+.whatsapp-contact .eyebrow{color:#fbb77e;margin-bottom:15px}
+.whatsapp-contact h2{font-size:38px;letter-spacing:-1.5px}
+.whatsapp-action{width:280px;flex-shrink:0}
+.whatsapp-button{width:100%;display:flex;align-items:center;gap:13px;min-height:56px;padding:16px 20px;border:0;border-radius:12px;background:#25d366;color:#102b1a;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(37,211,102,.12);cursor:pointer;text-decoration:none;transition:background .2s,box-shadow .2s}
+.whatsapp-button>span:last-child{margin-left:auto;font-size:20px}
+.whatsapp-note{font-size:10px;color:var(--muted);margin-top:10px;text-align:center}
+/* Frosted, floating navigation inspired by the supplied Gardi reference. */
+html{scroll-padding-top:126px}
+.header{position:sticky;top:12px;z-index:10;margin-top:10px;padding-inline:14px;border:1px solid rgba(241,231,209,.2);border-radius:12px;background:rgba(38,38,38,.2);box-shadow:none;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.header .brand{border-radius:3px}
+.menu-icon{display:block;width:19px;height:16px;position:relative}
+.menu-icon i{position:absolute;left:0;width:19px;height:1.5px;background:currentColor;border-radius:2px;transition:transform .18s,opacity .18s;top:0}
+.menu-icon i:nth-child(2){top:7px}
+.menu-icon i:nth-child(3){top:14px}
+.menu-toggle[aria-expanded=true] .menu-icon i:first-child{transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded=true] .menu-icon i:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded=true] .menu-icon i:last-child{transform:translateY(-7px) rotate(-45deg)}
+@supports not (backdrop-filter:blur(1px)){.header{background:#302c27}}
+@media(max-width:1050px){.review-card{padding:28px}.review-heading>p:last-child{max-width:270px}}
+@media(min-width:761px) and (max-width:1050px){.header{gap:15px}.nav-links{gap:22px}.nav-links>a{font-size:14px}.header nav>.button{font-size:14px;padding:10px 16px;gap:16px}}
+@media(max-width:760px){
+ html{scroll-padding-top:104px}
+ .header{grid-template-columns:1fr auto;gap:0;padding-block:6px}
+ .header{top:8px;margin-top:6px;padding-inline:9px;background:rgba(38,38,38,.2);border-radius:12px}
+ .whatsapp-contact{display:block;padding-block:34px 42px}
+ .whatsapp-contact h2{font-size:32px}
+ .whatsapp-action{width:100%;margin-top:24px}
+ .header .brand{padding:3px}
+ .header .brand img{width:54px;height:54px}
+ .header .menu-toggle{justify-self:end;display:grid;place-items:center;width:44px;height:44px;min-height:44px;padding:0;border-color:rgba(241,231,209,.3);border-radius:50%}
+ .header nav{display:none;grid-column:1/-1}
+ .header nav.is-open{display:flex;flex-direction:column;gap:12px;padding:16px 0 12px}
+ .nav-links{display:flex;flex-direction:column;gap:0;align-items:stretch}
+ .nav-links>a{font-size:16px;padding:11px 2px;border-top:1px solid var(--line)}
+ .header nav>.button{align-self:stretch;justify-self:stretch;min-height:48px;margin:0;padding:12px 20px}
+ .menu-toggle{color:var(--ink);border-color:#786b59}
+ .header nav.is-open{padding-top:18px}
+ .hero{padding-block:22px 40px}
+ .hero h1{color:#fff8ed}
+ .card-content{padding:24px 22px 28px}
+ #rides{padding-bottom:52px}
+ .review-inner{padding-block:43px}
+ .review-heading{display:block;margin-bottom:25px}
+ .review-heading .eyebrow{margin-bottom:0}
+ .review-heading h2{font-size:35px;margin:13px 0 18px}
+ .review-heading>p:last-child{font-size:15px;max-width:310px;margin:0}
+ .review-cards{grid-template-columns:1fr;gap:20px}
+ .review-card{padding:26px 24px;min-height:340px}
+ .review-platform{margin-bottom:18px;font-size:16px}
+ .tripadvisor-card .rating-copy{font-size:20px;margin-bottom:20px}
+ .tripadvisor-card .text-link{font-size:13px;gap:12px}
+ .tripadvisor-card .snapshot{font-size:10px}
+ .google-card h3{font-size:29px}
+ .google-copy{margin-bottom:24px}
+ .about{padding-block:60px}
+ .footer-invitation{padding-block:40px}
+ .footer-top{padding-block:35px 42px}
+ .footer-brand{gap:18px}
+ .footer-brand img{width:100px;height:100px}
+ .footer-brand p{font-size:20px}
+ .footer-licence{border-color:#514838}
+}
+
+
+
+/* Exact public reference treatment: Gardi inner header and Taj .ct-wa. */
+.header{border-color:#404040}
+.whatsapp-button{position:relative;overflow:hidden;min-width:245px;min-height:58px;padding:0 19px;border-radius:13px;background:#25d366;color:#0b2f18;gap:12px;font-weight:900;box-shadow:0 10px 28px rgba(37,211,102,.16);transition:none}
+.whatsapp-button svg{width:23px;height:23px;flex-shrink:0}
+.whatsapp-button span{color:#0b2f18;letter-spacing:0;font-size:13px}
+.whatsapp-button b{margin-left:auto}
+.whatsapp-button:after{content:"";position:absolute;inset:-30% auto -30% -45%;width:32%;transform:skewX(-18deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.26),transparent);transition:left .55s ease;pointer-events:none}
+.whatsapp-button:hover:after{left:118%}
+.footer-invitation>.whatsapp-button{width:280px;flex-shrink:0}
+@media(max-width:760px){.footer-invitation>.whatsapp-button{width:100%;margin-top:24px}}
+@media(max-width:760px){.header nav.is-open{background:#262626;border-radius:16px;box-shadow:inset 0 0 2px rgba(255,255,255,.68);padding:8px;margin-block:10px 2px}.whatsapp-button{min-width:0;width:100%}}
+
+/* Narrow navigation; retain the observed Gardi fill, blur and border. */
+.header{padding-block:5px}
+.header .brand{padding:3px}
+.header .brand img{width:48px;height:48px}
+.header nav>.button{min-height:42px;padding:8px 19px;font-size:14px}
+html{scroll-padding-top:108px}
+
+/* Reference green sampled from the supplied image: RGB 0,235,91. */
+.reviews{position:relative;isolation:isolate;background:radial-gradient(ellipse at 14% 90%,rgba(0,235,91,.13),transparent 50%),radial-gradient(ellipse at 86% 95%,rgba(66,133,244,.11),transparent 45%),#211f1c}
+.review-cards{gap:28px;align-items:stretch}
+.review-card{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.32);border-radius:20px;min-height:350px;padding:34px 36px;backdrop-filter:blur(24px) saturate(135%);-webkit-backdrop-filter:blur(24px) saturate(135%);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 18px 44px rgba(0,0,0,.16)}
+.review-card:before{content:'';position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(130deg,rgba(255,255,255,.2),transparent 45%)}
+.review-card>*{position:relative}
+.tripadvisor-card{background:linear-gradient(125deg,rgba(0,235,91,.88),rgba(0,235,91,.64));border-color:rgba(103,255,164,.65);color:#052c17}
+.tripadvisor-card .review-platform,.tripadvisor-card .stars,.tripadvisor-card .text-link{color:#052c17}
+.tripadvisor-card .stars{font-size:27px;letter-spacing:5px}
+.tripadvisor-card .rating-copy{font-size:23px}
+.tripadvisor-card .text-link{border-color:rgba(5,44,23,.55)}
+.tripadvisor-card .text-link:hover{color:#001e0e;border-color:#001e0e}
+.tripadvisor-card .snapshot{color:#052c17}
+.google-card{background:linear-gradient(125deg,rgba(255,255,255,.96),rgba(241,245,250,.86));border-color:rgba(255,255,255,.75);color:#202124}
+.google-card .review-platform{color:#3c4043}
+.google-card .review-platform:before{width:48px;height:5px;border-radius:2px}
+.google-card h3{font-weight:500;color:#202124}
+.google-card .google-copy{color:#3c4043}
+.google-card .text-link{color:#174ea6;border-color:rgba(23,78,166,.45)}
+.google-card .text-link:hover{color:#103878;border-color:#103878}
+.google-card a:focus-visible{outline-color:#174ea6}
+.review-card>.text-link{align-self:start}
+/* Photo behind frosted green glass, using the selected riding-group still. */
+.review-inner h2{font-size:48px}
+.review-card{min-height:410px;padding:34px 36px;grid-template-rows:auto 1fr auto 32px}
+.review-platform{font-size:20px;line-height:1.4}
+.tripadvisor-card{background:linear-gradient(130deg,rgba(0,44,23,.88),rgba(0,93,43,.72)),url('./hero.jpg') center 62%/cover;color:#f4fff6;border-color:rgba(171,255,195,.56);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 20px 50px rgba(0,20,9,.25)}
+.tripadvisor-card:before{background:radial-gradient(ellipse at 88% 5%,rgba(0,235,91,.3),transparent 65%),linear-gradient(130deg,rgba(255,255,255,.13),rgba(0,235,91,.05));backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.tripadvisor-card .review-platform,.tripadvisor-card .stars,.tripadvisor-card .text-link{color:#e4ffeb}
+.tripadvisor-card .stars{font-size:28px;color:#8affb1;margin-top:0}
+.tripadvisor-card .rating-copy{display:flex;align-items:center;gap:22px;font-size:21px;line-height:1.5;margin:17px 0 0}
+.rating-score{font-size:72px;font-weight:600;line-height:1;letter-spacing:-4px}
+.tripadvisor-card .rating-copy>span{display:block}
+.tripadvisor-card .text-link{font-size:16px;border-color:rgba(210,255,224,.6)}
+.tripadvisor-card .text-link:hover{color:#fff;border-color:#fff}
+.tripadvisor-card .snapshot{font-size:12px;color:#d7f6df}
+.tripadvisor-card a:focus-visible{outline-color:#c4ffd4}
+.google-card h3{font-size:34px;letter-spacing:-1.3px}
+.google-card .google-copy{font-size:17px;max-width:410px}
+.google-card .text-link{font-size:16px}
+
+/* A single, spacious closing invitation and a clearer footer hierarchy. */
+footer{position:relative;background:radial-gradient(ellipse at 10% 5%,rgba(185,115,51,.1),transparent 58%),#191916;border-top:1px solid #62503c}
+.footer-invitation{padding-block:30px;align-items:center;border-color:rgba(222,202,171,.2)}
+.footer-invitation h2{font-size:48px;line-height:1.04;letter-spacing:-2px;margin-top:10px;max-width:700px}
+.footer-invitation-copy{font-size:16px;color:#c8bfae;margin-top:14px}
+.footer-invitation>.whatsapp-button{width:265px}
+.footer-top{grid-template-columns:1.15fr 1fr 1.15fr .7fr;gap:50px;padding-block:48px 54px}
+.footer-brand{display:block}
+.footer-brand>a{padding:5px;background:#fcfaf6;border-radius:4px;line-height:0}
+.footer-brand img{width:90px;height:90px}
+.footer-brand p{font-family:var(--sans);font-size:19px;font-weight:400;line-height:1.5;letter-spacing:-.4px;margin-top:21px;color:#ece4d5}
+.footer-top h3{font-size:11px;text-transform:uppercase;letter-spacing:1.7px;color:#d4ad83;margin-bottom:23px;font-weight:500}
+.footer-top nav{gap:12px}
+.footer-top nav h3{margin-bottom:9px}
+.footer-top a:not(.text-link){font-size:14px}
+.footer-contact{gap:11px}
+.footer-contact h3{margin-bottom:9px}
+.footer-contact p{font-size:14px;color:#c8bfae;line-height:1.8}
+.footer-contact a[href^='mailto:']{font-size:19px;letter-spacing:-.4px}
+.footer-contact .text-link{font-size:13px;margin-top:8px}
+.footer-licence img{width:110px;padding:3px}
+.footer-bottom{padding-block:23px;border-color:rgba(222,202,171,.2)}
+@media(max-width:1050px){.footer-top{gap:30px}.footer-invitation h2{font-size:44px}}
+@media(max-width:760px){
+ html{scroll-padding-top:92px}
+ .header{padding-block:4px}
+ .header .brand{padding:2px}
+ .header .brand img{width:42px;height:42px}
+ .header .menu-toggle{width:44px;height:44px;min-height:44px;border-radius:12px}
+ .header nav>.button{min-height:46px;padding:10px 18px}
+ .review-card{border-radius:17px;padding:27px 24px;min-height:390px}
+ .review-inner h2{font-size:38px}
+ .review-platform{font-size:18px}
+ .tripadvisor-card .rating-copy{font-size:18px;gap:18px;margin-bottom:0}
+ .rating-score{font-size:60px;letter-spacing:-3px}
+ .tripadvisor-card .text-link{font-size:14px}
+ .tripadvisor-card .snapshot{font-size:11px}
+ .google-card h3{font-size:32px}
+ .google-card .google-copy{font-size:16px}
+ .google-copy{margin-bottom:0}
+ .footer-invitation{padding-block:25px}
+ .footer-invitation h2{font-size:34px;line-height:1.08;letter-spacing:-1.4px;margin-top:10px}
+ .footer-invitation-copy{font-size:14px;margin-top:12px;max-width:280px}
+ .footer-invitation>.whatsapp-button{width:100%;margin-top:18px}
+ .footer-top{grid-template-columns:1fr 1fr;gap:35px 22px;padding-block:34px 38px}
+ .footer-brand{grid-column:1/-1;display:flex;gap:23px;align-items:center}
+ .footer-brand img{width:82px;height:82px}
+ .footer-brand p{font-size:18px;margin-top:0}
+ .footer-top h3{font-size:10px;letter-spacing:1.2px}
+ .footer-top a:not(.text-link){font-size:13px}
+ .footer-contact a[href^='mailto:']{font-size:17px}
+ .footer-contact p{font-size:13px}
+ .footer-licence{grid-column:1/-1;display:flex;gap:25px;align-items:center;padding-top:24px;border-color:rgba(222,202,171,.2)}
+ .footer-licence h3{margin:0}
+ .footer-licence img{width:100px}
+}
+
+.tripadvisor-card .rating-copy,.tripadvisor-card .review-platform,.tripadvisor-card .text-link,.tripadvisor-card .snapshot{color:#f8fff9}
+.riding-gallery{padding:0 0 48px;overflow:hidden}
+.gallery-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:25px}
+.gallery-heading .eyebrow{color:#d4ad83;margin-bottom:10px}
+.gallery-heading h2{font-size:30px;letter-spacing:-1px}
+.gallery-toggle{display:flex;align-items:center;gap:16px;padding:10px 16px;min-height:44px;color:var(--ink);background:transparent;border:1px solid #665b4a;border-radius:99px;font-size:12px;cursor:pointer;white-space:nowrap}
+.gallery-window{overflow:hidden;padding-block:12px;outline-offset:-4px}
+.gallery-track{display:flex;width:max-content;will-change:transform}
+.gallery-group{display:flex;gap:12px;padding-right:12px}
+.gallery-photo{width:clamp(220px,21vw,290px);flex-shrink:0}
+.gallery-photo img{width:100%;height:360px;object-fit:cover;border-radius:3px}
+.gallery-photo:nth-child(even){transform:translateY(8px)}
+.gallery-static .gallery-window{overflow-x:auto}
+.gallery-static .gallery-track{transform:none;will-change:auto}
+.gallery-static .gallery-copy{display:none}
+.gallery-toggle[hidden]{display:none}
+@media(max-width:760px){.riding-gallery{padding-bottom:32px}.gallery-heading{align-items:center;gap:15px;margin-bottom:18px}.gallery-heading h2{font-size:24px}.gallery-heading .eyebrow{font-size:8px;letter-spacing:1px}.gallery-toggle{padding:9px 12px;font-size:10px;gap:9px}.gallery-photo{width:210px}.gallery-photo img{height:280px}.gallery-group{gap:10px;padding-right:10px}}
+@media(prefers-reduced-motion:reduce){.gallery-window{overflow-x:auto}.gallery-copy{display:none}.gallery-track{transform:none!important;will-change:auto}}
+.cinema-section{padding:4px 0 70px}
+.cinema-heading{margin-bottom:27px}
+.cinema-heading .eyebrow{color:#d4ad83;margin-bottom:12px}
+.cinema-heading h2{font-size:38px}
+.cinema-stage{position:relative;aspect-ratio:1920/1076;max-height:760px;overflow:hidden;background:#1b211a}
+.riding-video{display:block;width:100%;height:100%;object-fit:cover}
+.video-toggle{position:absolute;right:30px;bottom:25px;display:flex;align-items:center;gap:16px;min-height:44px;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:10px 18px;background:rgba(21,23,18,.8);color:#fff;font:500 13px var(--sans);cursor:pointer}
+.video-toggle span{font-size:18px}
+.cinema-stage:has(video[data-failed]) .video-toggle{display:none}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.tour-card{transition:border-color .3s,box-shadow .3s}.tour-card:hover{border-color:#8e7455;box-shadow:0 12px 34px rgba(0,0,0,.15)}.tour-card:hover .round-arrow{background:#ff9c4c;transform:rotate(0deg)}.round-arrow{transition:background .25s,transform .25s;transform:rotate(0deg)}}
+.tour-card:focus-within{border-color:#d4ad83}
+@media(max-width:760px){.cinema-section{padding-bottom:45px}.cinema-heading h2{font-size:30px}.cinema-heading{margin-bottom:20px}.cinema-stage{aspect-ratio:4/3}.riding-video{object-position:center}.video-toggle{right:16px;bottom:15px;padding:9px 14px;font-size:12px}}
+.card-meta{position:absolute;left:18px;right:80px;bottom:20px;z-index:1;color:#fff;font-size:12px;line-height:1.6;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s;text-shadow:0 1px 8px #000}
+.card-photo:after{content:'';position:absolute;inset:45% 0 0;pointer-events:none;background:linear-gradient(transparent,rgba(0,0,0,.65));opacity:0;transition:opacity .25s}
+.card-photo .round-arrow{z-index:2;background:rgba(40,42,36,.75);color:#fff;transition:background .25s,transform .25s}
+.tour-card:hover .card-photo:after,.tour-card:focus-within .card-photo:after,.tour-card:hover .card-meta,.tour-card:focus-within .card-meta{opacity:1}
+.tour-card:hover .card-meta,.tour-card:focus-within .card-meta{transform:translateY(0)}
+.tour-card:hover .round-arrow,.tour-card:focus-within .round-arrow{background:#f47b16;color:#202824;transform:rotate(-45deg)}
+.tour-card:hover .photo-label,.tour-card:focus-within .photo-label{opacity:0}
+.photo-label{transition:opacity .2s}
+@media(hover:none){.card-photo:after,.card-photo .card-meta{opacity:1}.card-photo .card-meta{transform:none;font-size:11px}.card-photo .photo-label{display:none}.card-photo .round-arrow{background:#f47b16;color:#202824}}
+.review-float{padding:42px 0 50px;background:#211f1c;overflow:hidden}
+.review-float .gallery-heading h2{font-size:30px}
+.review-float .gallery-group{align-items:stretch}
+.guest-review{width:360px;padding:28px;flex-shrink:0;border:1px solid #544c40;background:#302d27;display:flex;flex-direction:column;min-height:330px;border-radius:6px}
+.guest-source{display:flex;gap:10px;align-items:center;font-size:11px;color:#d8cfc0}
+.google-rule{display:inline-block;width:30px;height:4px;background:linear-gradient(to right,#4285f4 0 25%,#ea4335 25% 50%,#fbbc05 50% 75%,#34a853 75% 100%);border-radius:2px}
+.guest-stars{color:#e6ba6a;font-size:18px;letter-spacing:3px;margin-top:18px}
+.guest-review blockquote{font:500 25px/1.25 var(--sans);letter-spacing:-.5px;margin:17px 0 28px;max-width:300px;flex:1}
+.guest-author{display:flex;align-items:center;gap:12px}
+.guest-author img{width:36px;height:36px;object-fit:cover;border-radius:50%}
+.guest-author p{font-size:13px;font-weight:500}
+.guest-author span{font-size:10px;color:#c6bdad}
+.guest-review>a{font-size:11px;align-self:start;margin-top:18px;text-decoration:none;border-bottom:1px solid #968774;padding-bottom:4px}
+@media(max-width:760px){.review-float{padding-block:34px 40px}.review-float .gallery-heading h2{font-size:26px}.guest-review{width:300px;padding:24px;min-height:320px}.guest-review blockquote{font-size:23px}}
+.trip-source{color:#9ff4bf}
+.guest-initials{width:36px;height:36px;flex-shrink:0;display:grid;place-items:center;background:#bde9ca;color:#143a21;border-radius:50%;font-size:12px;font-weight:600}
+.guest-review-date{font-size:11px;color:#c6bdad;margin-top:22px}
+.guest-review blockquote{font-size:21px;line-height:1.35}
+.guest-author .guest-initials{color:#143a21;font-size:12px;font-weight:600}
+.gallery-track{will-change:auto}
+.is-moving .gallery-track{will-change:transform}
+.reviews{content-visibility:auto;contain-intrinsic-size:auto 700px}
+.review-float{content-visibility:auto;contain-intrinsic-size:auto 560px}
+.riding-gallery{content-visibility:auto;contain-intrinsic-size:auto 520px}
+.cinema-section{content-visibility:auto;contain-intrinsic-size:auto 780px}
+.about,.faq-section,.contact{content-visibility:auto;contain-intrinsic-size:auto 620px}
+@media(max-width:760px){.review-float{contain-intrinsic-size:auto 560px}.riding-gallery{contain-intrinsic-size:auto 420px}.cinema-section{contain-intrinsic-size:auto 450px}.about,.contact{contain-intrinsic-size:auto 850px}.faq-section{contain-intrinsic-size:auto 650px}}
+
+/* Brand-led study: 2025 Tripadvisor partner palette, not an official widget. */
+.tripadvisor-card{background:#00eb5b;color:#002b11;border:0;border-radius:18px;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;padding:34px 36px}
+.tripadvisor-card:before,.tripadvisor-card:after{display:none}
+.tripadvisor-card .review-platform{font-size:24px;font-weight:600;letter-spacing:-.9px;margin-bottom:25px;color:#002b11}
+.tripadvisor-card .rating-copy,.tripadvisor-card .text-link,.tripadvisor-card .snapshot{color:#002b11;text-shadow:none}
+.tripadvisor-card .rating-bubbles{display:flex;gap:5px;align-items:center;margin:0 0 18px;line-height:1}
+.rating-bubbles i{display:block;width:20px;height:20px;background:#002b11;border-radius:50%}
+.tripadvisor-card .rating-copy{margin-top:0;gap:20px}
+.tripadvisor-card .rating-score{font-size:76px;letter-spacing:-4px;font-weight:600}
+.tripadvisor-card .rating-copy>span{font-size:19px;line-height:1.5}
+.tripadvisor-card>.text-link{display:flex;justify-content:space-between;gap:25px;min-height:48px;border:0;border-radius:99px;background:#002b11;color:#fff;padding:11px 21px;font-size:14px;text-decoration:none}
+.tripadvisor-card>.text-link:hover{background:#00421b;color:#fff;border:0}
+.tripadvisor-card .snapshot{font-size:11px;margin-top:14px}
+.tripadvisor-card a:focus-visible{outline-color:#002b11}
+@media(max-width:760px){.tripadvisor-card{padding:27px 24px}.tripadvisor-card .rating-score{font-size:64px}.tripadvisor-card .rating-copy>span{font-size:16px}.tripadvisor-card>.text-link{font-size:12px;gap:18px;padding:11px 17px}}
+
+.header{width:100%;max-width:none;margin:0;top:0;border-radius:0;border-inline:0;padding-inline:max(24px,calc((100vw - 1280px)/2));z-index:20}.header .brand img{width:46px;height:46px}.header .brand{padding:2px}.header .menu-toggle{border-radius:10px}.header nav.is-open{box-shadow:none;border:0}.header .nav-links>a{transition:color .2s,background .2s}@media(max-width:760px){.header{width:100%;top:0;margin:0;padding:5px 20px;border-radius:0}.header .brand img{width:40px;height:40px}.header nav.is-open{padding:16px 0 20px;margin:0;background:transparent;border-radius:0;gap:18px}.header .nav-links{gap:4px}.header .nav-links>a{padding:13px 15px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);border-radius:9px;font-size:17px}.header .nav-links>a:hover{background:rgba(255,255,255,.08)}.header:has(nav.is-open){background:rgba(31,30,27,.97)}.header nav>.button{min-height:50px}.header nav.is-open{animation:menu-enter .2s ease-out}@keyframes menu-enter{from{opacity:.5;transform:translateY(-7px)}to{opacity:1;transform:none}}}
