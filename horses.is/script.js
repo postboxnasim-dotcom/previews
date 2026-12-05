@@ -74,7 +74,7 @@ document.querySelectorAll('.riding-gallery,.review-float').forEach(gallery => {
   setup();
 });
 
-const ridingVideo = document.querySelector('.riding-video');
+const ridingVideo = document.querySelector('video.riding-video');
 if (ridingVideo) {
   const control = document.querySelector('.video-toggle');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
