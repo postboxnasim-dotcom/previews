@@ -34,20 +34,24 @@ if(theme==='mist'){
 if(hero.firstChild)page.prepend(hero);
 if(theme==='trail'){const f=document.querySelector('video.sv-hero-film');if(f){Object.defineProperty(f,'src',{configurable:true,get(){return ''},set(){}});f.play=()=>Promise.resolve();f.preload='none';f.querySelectorAll('source').forEach(s=>s.remove())}}
 {const mapEl=document.getElementById('tb-map');const need=[M+'e04acc464fe3c8.js',M+'vl-map.js'];let done=false;
- const load=()=>{if(done)return;done=true;const add=i=>{if(i>=need.length)return;const sc=document.createElement('script');sc.src=need[i];sc.onload=()=>add(i+1);document.body.append(sc)};add(0)};
+ let ready;const load=()=>{if(done)return ready;done=true;ready=new Promise(res=>{const add=i=>{if(i>=need.length)return res();const sc=document.createElement('script');sc.src=need[i];sc.onload=()=>add(i+1);sc.onerror=()=>res();document.body.append(sc)};add(0)});return ready};window.vltMap=load;
  if(mapEl&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();load()}},{rootMargin:'900px 0px'});io.observe(mapEl.closest('#itinerary')||mapEl)}else load()}
 
 
 if(theme==='trail'){
  /* The ride in four stages, built from the verified itinerary; each card opens its stop on the map */
  const steps=[...document.querySelectorAll('#itinerary .tb-it')];
+ const pre=main.querySelector('.vlt-stages');
+ if(pre){pre.querySelectorAll('ol>li>button').forEach((btn,i)=>{const s=steps[i];if(s)btn.addEventListener('click',()=>{document.getElementById('itinerary').scrollIntoView({behavior:'smooth',block:'start'});Promise.resolve(window.vltMap&&window.vltMap()).then(()=>{const b=s.querySelector('.tb-it-h');if(!s.classList.contains('open'))b.click()})})})}
+ else{
  const strip=document.createElement('section');strip.className='vlt-stages';strip.setAttribute('aria-label','The ride in four stages');
  strip.innerHTML='<div class="vlt-stages-h"><span class="tb-eyebrow">The ride, stage by stage</span><h2>From the stables into the lava, and back.</h2></div><ol></ol>';
  const ol=strip.querySelector('ol');
  steps.forEach((s,i)=>{const k=s.querySelector('.tb-it-t small')?.textContent||'',t=s.querySelector('.tb-it-t b')?.textContent||'',d=s.querySelector('.tb-it-b p')?.textContent||'';
   const li=document.createElement('li');li.innerHTML=`<button type="button"><img src="${M}vlt-stage-${i+1}.webp" alt="" loading="lazy" decoding="async"><span class="vlt-n">${i+1}</span><small>${k}</small><b>${t}</b><span class="vlt-d">${d}</span></button>`;
-  li.querySelector('button').addEventListener('click',()=>{const b=s.querySelector('.tb-it-h');if(!s.classList.contains('open'))b.click();document.getElementById('itinerary').scrollIntoView({behavior:'smooth',block:'start'})});ol.append(li)});
+  li.querySelector('button').addEventListener('click',()=>{document.getElementById('itinerary').scrollIntoView({behavior:'smooth',block:'start'});Promise.resolve(window.vltMap&&window.vltMap()).then(()=>{const b=s.querySelector('.tb-it-h');if(!s.classList.contains('open'))b.click()})});ol.append(li)});
  const tabs=main.querySelector('.cl-tabs');(tabs||main.firstElementChild).before(strip);
+ }
  /* Itinerary straight after the overview */
  
 }
