@@ -46,6 +46,15 @@ document.querySelectorAll('.riding-gallery,.review-float').forEach(gallery => {
       if (template) track.append(template.content.cloneNode(true));
     }
     const distance = track.firstElementChild.getBoundingClientRect().width;
+    if (!distance) return;
+    const requiredCopies = Math.ceil(viewport.clientWidth / distance) + 1;
+    while (track.querySelectorAll('.gallery-copy').length < requiredCopies) {
+      const copy = track.firstElementChild.cloneNode(true);
+      copy.classList.add('gallery-copy');
+      copy.setAttribute('aria-hidden', 'true');
+      copy.inert = true;
+      track.append(copy);
+    }
     animation = track.animate([
       { transform: `translateX(${-distance}px)` },
       { transform: 'translateX(0px)' }
