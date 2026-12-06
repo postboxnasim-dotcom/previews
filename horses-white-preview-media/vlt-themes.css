@@ -134,3 +134,5 @@ html[data-vl-theme=trail] .vlt-hero.vlt-vid-on video{opacity:1}
 /* no layout shift: keep the page hidden until the template layout is in place (max 1.5s) */
 html[data-vl-theme]:not(.vlt-ready) .tour-surface{visibility:hidden;animation:vlt-show 0s 1.5s forwards}
 @keyframes vlt-show{to{visibility:visible}}
+/* mobile: the review card under the gallery already shows 5.0 / 1,650 reviews, so keep only the location under the title */
+@media(max-width:900px){html[data-vl-theme] .cl-head .sv-mobile-meta>div:first-child{display:none!important}}
