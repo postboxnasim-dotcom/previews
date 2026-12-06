@@ -4,7 +4,7 @@
 const theme=document.documentElement.dataset.vlTheme;if(!theme)return;
 const page=document.querySelector('.tb-page'),head=page&&page.querySelector('.cl-head'),main=page&&page.querySelector('.cl-main');if(!page||!head||!main)return;
 const M='/horses-white-preview-media/';
-const narrow=matchMedia('(max-width:900px)').matches;
+const nq=matchMedia('(max-width:900px)'),narrow=nq.matches;if(theme==='trail')nq.addEventListener('change',()=>location.reload());
 const pauseBtn=v=>{const b=document.createElement('button');b.type='button';b.className='vlt-pause';
  const set=()=>{const on=!v.paused;b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+(on?'<path d="M8 5h3v14H8zM14 5h3v14h-3z"/>':'<path d="M8 5v14l11-7z"/>')+'</svg>';b.setAttribute('aria-label',on?'Pause video':'Play video')};
  b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();v.paused?v.play():v.pause()});
@@ -31,7 +31,7 @@ if(theme==='trail'&&narrow){
  const track=document.querySelector('.tb-mgal-track');
  if(track){const sl=document.createElement('div');sl.className='tb-mgal-slide vlt-vslide';
   sl.innerHTML='<video class="vlt-vid" muted loop playsinline autoplay preload="metadata" poster="'+M+'vlt-trail-poster-m.webp" aria-label="Riders on Icelandic horses in the lava landscape"><source src="'+M+'vlt-trail-hero-m.mp4" type="video/mp4"></video>';
-  sl.append(pauseBtn(sl.querySelector('video')));track.prepend(sl);
+  sl.append(pauseBtn(sl.querySelector('video')));track.style.overflowAnchor='none';track.prepend(sl);const z=()=>{track.scrollLeft=0};z();requestAnimationFrame(z);addEventListener('load',z,{once:true});
   const tot=document.querySelector('.tb-mgal-count span');if(tot)tot.innerHTML='<b>1</b>/'+track.children.length;}
 }
 
@@ -51,6 +51,7 @@ if(theme==='trail'){
 if(theme==='basalt'){
  main.querySelectorAll(':scope>section.tb-sec, :scope>.cl-itin, :scope>section.tb-reviews').forEach((s,i)=>s.dataset.vltN=String(i+1).padStart(2,'0'));
 }
+{const rows=[...main.querySelectorAll(':scope>section')];const hl=rows.find(r=>/^\s*Highlights/.test(r.querySelector('h2,h3')?.textContent||'')),fd=rows.find(r=>/^\s*Full description/.test(r.querySelector('h2,h3')?.textContent||''));if(hl&&fd)hl.before(fd)}
 const list=document.querySelector('#itinerary .tb-itin-list');
 if(list){const line=document.createElement('span');line.className='vlt-iline';line.setAttribute('aria-hidden','true');list.prepend(line);
  const draw=()=>{const mk=[...list.querySelectorAll(':scope>.tb-it .tb-it-mk')];if(mk.length<2)return;const L=list.getBoundingClientRect(),a=mk[0].getBoundingClientRect(),z=mk[mk.length-1].getBoundingClientRect();

@@ -118,3 +118,7 @@ html[data-vl-theme=trail] .vlt-vslide{position:relative;overflow:hidden}
 html[data-vl-theme=trail] .vlt-vslide video{width:100%;height:100%;object-fit:cover;display:block}
 html[data-vl-theme=trail] .vlt-vslide .vlt-pause{left:14px;right:auto;bottom:auto;top:14px;width:40px;height:40px}
 html[data-vl-theme=trail] .tb-gallery video.sv-hero-film,html[data-vl-theme=trail] .tb-mgal video.sv-hero-film{display:none!important}
+
+/* revised logo */
+html[data-vl-theme] .wordmark img[data-asset=logo]{width:auto!important;height:52px!important;object-fit:contain;background:none!important;border-radius:0!important}
+@media(max-width:900px){html[data-vl-theme] .wordmark img[data-asset=logo]{height:44px!important}}
