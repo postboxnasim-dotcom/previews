@@ -19,7 +19,7 @@ function openPanel(){if(!pending||dlg.open)return;clearTimeout(openTimer);opener
 document.addEventListener('click',e=>{const a=e.target.closest(selector);if(!a)return;e.preventDefault();if(dlg.open||pending)return;pending=a;if(ready||bookingFailed){openPanel();return}openTimer=setTimeout(openPanel,4600)});
 window.addEventListener('hashchange',()=>{if(pending){clearTimeout(openTimer);pending=null}syncBookingLabels()});
 close.onclick=()=>dlg.close();dlg.addEventListener('click',e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)dlg.close()}});dlg.addEventListener('close',()=>{document.documentElement.classList.remove('sv-cal-lock');opener?.focus({preventScroll:true})});
-{let go=false;const kick=()=>{if(go)return;go=true;evs.forEach(e=>removeEventListener(e,kick,true));start()};const evs=['pointerdown','touchstart','keydown','scroll','mousemove','focusin'];evs.forEach(e=>addEventListener(e,kick,{capture:true,passive:true}));document.addEventListener('click',e=>{if(e.target.closest(selector))kick()},true)}
+{let go=false;const kick=e=>{if(go)return;if(e&&e.type==='scroll'&&(e.target!==document||scrollY<60))return;if(e&&e.isTrusted===false)return;go=true;evs.forEach(n=>removeEventListener(n,kick,true));start()};const evs=['pointerdown','touchstart','keydown','scroll','mousemove'];evs.forEach(n=>addEventListener(n,kick,{capture:true,passive:true}));document.addEventListener('click',e=>{if(e.target.closest(selector))kick()},true)}
 
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
  const cards=[...document.querySelectorAll('.tour-review-grid .tour-rating,.sv-review-list li')],queue=[];let busy=false;

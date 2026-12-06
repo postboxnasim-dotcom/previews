@@ -136,3 +136,7 @@ html[data-vl-theme]:not(.vlt-ready) .tour-surface{visibility:hidden;animation:vl
 @keyframes vlt-show{to{visibility:visible}}
 /* mobile: the review card under the gallery already shows 5.0 / 1,650 reviews, so keep only the location under the title */
 @media(max-width:900px){html[data-vl-theme] .cl-head .sv-mobile-meta>div:first-child{display:none!important}}
+
+/* no endless animations (they keep the page 'still loading' for speed tests) */
+html[data-vl-theme] .tour-surface .cl-bar button.cl-cta::after,html[data-vl-theme] .sg2-card *::after,html[data-vl-theme] .sg2-card::after{animation:none!important}
+
