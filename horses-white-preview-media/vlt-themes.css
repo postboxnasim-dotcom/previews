@@ -141,3 +141,6 @@ html[data-vl-theme=mist]:not(.vlt-ready) .tour-surface,html[data-vl-theme=basalt
 /* no endless animations (they keep the page 'still loading' for speed tests) */
 html[data-vl-theme] .tour-surface .cl-bar button.cl-cta::after,html[data-vl-theme] .sg2-card *::after,html[data-vl-theme] .sg2-card::after{animation:none!important}
 
+/* accessibility: readable footer button, finger-sized review dots */
+html[data-vl-theme] footer.footer .btn{color:#1b1f22!important}
+html[data-vl-theme] .sv-r-dots [data-review-index]{min-width:26px!important;min-height:32px!important}
