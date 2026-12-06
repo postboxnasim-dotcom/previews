@@ -4,6 +4,13 @@
 const theme=document.documentElement.dataset.vlTheme;if(!theme)return;
 const page=document.querySelector('.tb-page'),head=page&&page.querySelector('.cl-head'),main=page&&page.querySelector('.cl-main');if(!page||!head||!main)return;
 const M='/horses-white-preview-media/';
+const narrow=matchMedia('(max-width:900px)').matches;
+const pauseBtn=v=>{const b=document.createElement('button');b.type='button';b.className='vlt-pause';
+ const set=()=>{const on=!v.paused;b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+(on?'<path d="M8 5h3v14H8zM14 5h3v14h-3z"/>':'<path d="M8 5v14l11-7z"/>')+'</svg>';b.setAttribute('aria-label',on?'Pause video':'Play video')};
+ b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();v.paused?v.play():v.pause()});
+ v.addEventListener('play',set);v.addEventListener('pause',set);
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause()}
+ set();return b};
 const pic=(name,alt)=>`<picture><source media="(max-width:900px)" srcset="${M}${name}-m.webp"><img src="${M}${name}.webp" alt="${alt}" fetchpriority="high" decoding="async"></picture>`;
 const hero=document.createElement('section');hero.className='vlt-hero';
 if(theme==='mist'){
@@ -14,11 +21,19 @@ if(theme==='mist'){
  const inner=hero.querySelector('.vlt-hero-in');inner.append(head);
  const sum=main.querySelector('.cl-sum');if(sum){const s=document.createElement('p');s.className='vlt-b-sum';s.textContent=sum.textContent;inner.append(s)}
  const facts=document.createElement('ul');facts.className='vlt-b-facts';facts.innerHTML='<li><b>About 2 hours</b><span>incl. riding introduction</span></li><li><b>Small group</b><span>guided trail ride</span></li><li><b>Almannadalsgata 13</b><span>meet at the stables</span></li>';inner.append(facts);
-}else if(theme==='trail'){
- hero.innerHTML=pic('vlt-trail-hero','View between a white horse’s ears down a lupine-lined trail')+'<div class="vlt-shade" aria-hidden="true"></div><div class="vlt-hero-in"></div>';
+}else if(theme==='trail'&&!narrow){
+ hero.innerHTML='<video class="vlt-vid" muted loop playsinline autoplay preload="metadata" poster="'+M+'vlt-trail-poster.webp" aria-label="Riders on Icelandic horses in the lava landscape"><source src="'+M+'vlt-trail-hero.mp4" type="video/mp4"></video><div class="vlt-shade" aria-hidden="true"></div><div class="vlt-hero-in"></div>';
  hero.querySelector('.vlt-hero-in').append(head);
+ hero.append(pauseBtn(hero.querySelector('video')));
 }
-page.prepend(hero);
+if(hero.firstChild)page.prepend(hero);
+if(theme==='trail'&&narrow){
+ const track=document.querySelector('.tb-mgal-track');
+ if(track){const sl=document.createElement('div');sl.className='tb-mgal-slide vlt-vslide';
+  sl.innerHTML='<video class="vlt-vid" muted loop playsinline autoplay preload="metadata" poster="'+M+'vlt-trail-poster-m.webp" aria-label="Riders on Icelandic horses in the lava landscape"><source src="'+M+'vlt-trail-hero-m.mp4" type="video/mp4"></video>';
+  sl.append(pauseBtn(sl.querySelector('video')));track.prepend(sl);
+  const tot=document.querySelector('.tb-mgal-count span');if(tot)tot.innerHTML='<b>1</b>/'+track.children.length;}
+}
 
 if(theme==='trail'){
  /* The ride in four stages, built from the verified itinerary; each card opens its stop on the map */
@@ -31,10 +46,15 @@ if(theme==='trail'){
   li.querySelector('button').addEventListener('click',()=>{const b=s.querySelector('.tb-it-h');if(!s.classList.contains('open'))b.click();document.getElementById('itinerary').scrollIntoView({behavior:'smooth',block:'start'})});ol.append(li)});
  const tabs=main.querySelector('.cl-tabs');(tabs||main.firstElementChild).before(strip);
  /* Itinerary straight after the overview */
- const itin=main.querySelector('.cl-itin'),ov=main.querySelector('#overview');if(itin&&ov)ov.after(itin);
+ 
 }
 if(theme==='basalt'){
  main.querySelectorAll(':scope>section.tb-sec, :scope>.cl-itin, :scope>section.tb-reviews').forEach((s,i)=>s.dataset.vltN=String(i+1).padStart(2,'0'));
 }
+const list=document.querySelector('#itinerary .tb-itin-list');
+if(list){const line=document.createElement('span');line.className='vlt-iline';line.setAttribute('aria-hidden','true');list.prepend(line);
+ const draw=()=>{const mk=[...list.querySelectorAll(':scope>.tb-it .tb-it-mk')];if(mk.length<2)return;const L=list.getBoundingClientRect(),a=mk[0].getBoundingClientRect(),z=mk[mk.length-1].getBoundingClientRect();
+  line.style.left=(a.left-L.left+a.width/2-1)+'px';line.style.top=(a.top-L.top+a.height/2)+'px';line.style.height=Math.max(0,z.top-a.top)+'px'};
+ new ResizeObserver(draw).observe(list);list.addEventListener('transitionend',draw);addEventListener('resize',draw);setTimeout(draw,300)}
 document.documentElement.classList.add('vlt-ready');
 })();
