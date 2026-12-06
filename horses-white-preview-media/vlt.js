@@ -22,18 +22,21 @@ if(theme==='mist'){
  const sum=main.querySelector('.cl-sum');if(sum){const s=document.createElement('p');s.className='vlt-b-sum';s.textContent=sum.textContent;inner.append(s)}
  const facts=document.createElement('ul');facts.className='vlt-b-facts';facts.innerHTML='<li><b>About 2 hours</b><span>incl. riding introduction</span></li><li><b>Small group</b><span>guided trail ride</span></li><li><b>Almannadalsgata 13</b><span>meet at the stables</span></li>';inner.append(facts);
 }else if(theme==='trail'&&!narrow){
- hero.innerHTML='<video class="vlt-vid" muted loop playsinline autoplay preload="metadata" poster="'+M+'vlt-trail-poster.webp" aria-label="Riders on Icelandic horses in the lava landscape"><source src="'+M+'vlt-trail-hero.mp4" type="video/mp4"></video><div class="vlt-shade" aria-hidden="true"></div><div class="vlt-hero-in"></div>';
+ hero.innerHTML='<img class="vlt-poster" src="'+M+'vlt-trail-poster.webp" alt="" fetchpriority="high" decoding="async"><video class="vlt-vid" muted loop playsinline preload="none" poster="'+M+'vlt-trail-poster.webp" aria-label="Riders on Icelandic horses in the lava landscape"></video><div class="vlt-shade" aria-hidden="true"></div><div class="vlt-hero-in"></div>';
  hero.querySelector('.vlt-hero-in').append(head);
  hero.append(pauseBtn(hero.querySelector('video')));
+ {const hv=hero.querySelector('video');const startVid=()=>{if(hv.src)return;hv.src=M+'vlt-trail-hero.mp4';if(!matchMedia('(prefers-reduced-motion:reduce)').matches)hv.play().catch(()=>{})};
+  const later=()=>setTimeout(()=>('requestIdleCallback' in window?requestIdleCallback(startVid,{timeout:2000}):startVid()),3500);
+  if(document.readyState==='complete')later();else addEventListener('load',later,{once:true});
+  ['pointerdown','touchstart','keydown','scroll'].forEach(e=>addEventListener(e,startVid,{once:true,passive:true}));
+  hv.addEventListener('playing',()=>hero.classList.add('vlt-vid-on'),{once:true})}
 }
 if(hero.firstChild)page.prepend(hero);
-if(theme==='trail'&&narrow){
- const track=document.querySelector('.tb-mgal-track');
- if(track){const sl=document.createElement('div');sl.className='tb-mgal-slide vlt-vslide';
-  sl.innerHTML='<video class="vlt-vid" muted loop playsinline autoplay preload="metadata" poster="'+M+'vlt-trail-poster-m.webp" aria-label="Riders on Icelandic horses in the lava landscape"><source src="'+M+'vlt-trail-hero-m.mp4" type="video/mp4"></video>';
-  sl.append(pauseBtn(sl.querySelector('video')));track.style.overflowAnchor='none';track.prepend(sl);const z=()=>{track.scrollLeft=0};z();requestAnimationFrame(z);addEventListener('load',z,{once:true});
-  const tot=document.querySelector('.tb-mgal-count span');if(tot)tot.innerHTML='<b>1</b>/'+track.children.length;}
-}
+if(theme==='trail'){const f=document.querySelector('video.sv-hero-film');if(f){Object.defineProperty(f,'src',{configurable:true,get(){return ''},set(){}});f.play=()=>Promise.resolve();f.preload='none';f.querySelectorAll('source').forEach(s=>s.remove())}}
+{const mapEl=document.getElementById('tb-map');const need=[M+'e04acc464fe3c8.js',M+'vl-map.js'];let done=false;
+ const load=()=>{if(done)return;done=true;const add=i=>{if(i>=need.length)return;const sc=document.createElement('script');sc.src=need[i];sc.onload=()=>add(i+1);document.body.append(sc)};add(0)};
+ if(mapEl&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();load()}},{rootMargin:'900px 0px'});io.observe(mapEl.closest('#itinerary')||mapEl)}else load()}
+
 
 if(theme==='trail'){
  /* The ride in four stages, built from the verified itinerary; each card opens its stop on the map */
