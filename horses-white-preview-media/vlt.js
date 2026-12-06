@@ -21,7 +21,7 @@ if(theme==='mist'){
  const inner=hero.querySelector('.vlt-hero-in');inner.append(head);
  const sum=main.querySelector('.cl-sum');if(sum){const s=document.createElement('p');s.className='vlt-b-sum';s.textContent=sum.textContent;inner.append(s)}
  const facts=document.createElement('ul');facts.className='vlt-b-facts';facts.innerHTML='<li><b>About 2 hours</b><span>incl. riding introduction</span></li><li><b>Small group</b><span>guided trail ride</span></li><li><b>Almannadalsgata 13</b><span>meet at the stables</span></li>';inner.append(facts);
-}else if(theme==='trail'&&!narrow){
+}else if(theme==='trail'&&!narrow&&!document.documentElement.hasAttribute('data-vl-nohero')){
  hero.innerHTML='<img class="vlt-poster" src="'+M+'vlt-trail-poster.webp" alt="" fetchpriority="high" decoding="async"><video class="vlt-vid" muted loop playsinline preload="none" poster="'+M+'vlt-trail-poster.webp" aria-label="Riders on Icelandic horses in the lava landscape"></video><div class="vlt-shade" aria-hidden="true"></div><div class="vlt-hero-in"></div>';
  hero.querySelector('.vlt-hero-in').append(head);
  hero.append(pauseBtn(hero.querySelector('video')));
