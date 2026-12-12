@@ -843,7 +843,7 @@ body{zoom:var(--sv-zoom)}
           <div class="booking-kicker"><span class="mini-pill">★ Official booking</span><span class="mini-pill secure"><svg class="icon sm"><use href="#i-lock"/></svg>Secure checkout</span></div>
           <div class="price-row"><div class="price-copy"><small>From</small><div><strong>€27.41</strong> <span>/ adult</span></div></div><span class="kids">Child rates in calendar</span></div>
           <div class="decision-pills"><span>✓ Instant confirmation</span><span>✓ Free cancellation 24h</span><span>✓ Mobile ticket</span></div>
-          <button class="availability-btn" id="availabilityBtn" disabled>Preparing live availability…</button>
+          <button class="availability-btn" id="availabilityBtn">Check live availability</button>
           <div class="ready-state" id="readyState"><span class="ready-dot"></span><span>Loading live calendar in the background</span></div>
           <div class="help-box">
             <div class="help-title">Questions before you book?</div>
@@ -1093,9 +1093,9 @@ body{zoom:var(--sv-zoom)}
     document.addEventListener('click',close);
     document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
   })();
-  drawerBook.addEventListener('click',()=>{setMenu(false); if(window.SearchVeroBokun?.ready) openBooking(); else card.scrollIntoView({behavior:'smooth',block:'center'});});
+  drawerBook.addEventListener('click',()=>{setMenu(false); openBooking();});
   function openBooking(){
-    if(!window.SearchVeroBokun?.ready){ card.scrollIntoView({behavior:'smooth',block:'center'}); return; }
+    if(!window.SearchVeroBokun?.ready){ if(window.SearchVeroLoadBokun) window.SearchVeroLoadBokun(); if(!window.__svPendingOpen){ window.__svPendingOpen=1; btn.disabled=true; btn.textContent='Opening live calendar…'; document.addEventListener('searchvero:bokun-ready',()=>{ window.__svPendingOpen=0; openBooking(); },{once:true}); } card.scrollIntoView({behavior:'smooth',block:'center'}); return; }
     stage.classList.add('open'); panel.setAttribute('aria-hidden','false');
     document.dispatchEvent(new CustomEvent('searchvero:booking-opened'));
     document.body.classList.add('booking-open');
@@ -1107,9 +1107,9 @@ body{zoom:var(--sv-zoom)}
   document.getElementById('bokunBackdrop')?.addEventListener('click',closeBooking);
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&stage.classList.contains('open'))closeBooking()});
   btn.addEventListener('click',openBooking); close.addEventListener('click',closeBooking);
-  document.getElementById('footerBook')?.addEventListener('click',()=>{ if(window.SearchVeroBokun?.ready) openBooking(); else card.scrollIntoView({behavior:'smooth',block:'center'}); });
-  headerBook.addEventListener('click',()=>{ if(window.SearchVeroBokun?.ready) openBooking(); else card.scrollIntoView({behavior:'smooth',block:'center'}); });
-  mobileBook.addEventListener('click',()=>{ if(window.SearchVeroBokun?.ready) openBooking(); else card.scrollIntoView({behavior:'smooth',block:'center'}); });
+  document.getElementById('footerBook')?.addEventListener('click',()=>{ openBooking(); });
+  headerBook.addEventListener('click',()=>{ openBooking(); });
+  mobileBook.addEventListener('click',()=>{ openBooking(); });
   document.addEventListener('searchvero:bokun-ready',()=>{mobileBook.textContent='Check availability';});
 
   // Active section navigation: whichever section owns the read line under the sticky chrome.
