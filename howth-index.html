@@ -708,7 +708,7 @@ body{zoom:var(--sv-zoom)}
 
   var pl=document.createElement('link'); pl.rel='preload'; pl.as='script';
   pl.href='https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID='+S.bokun.channelUUID;
-  document.head.appendChild(pl);
+  if(S.bokun.eager) document.head.appendChild(pl);
 
   var r=document.documentElement.style;
   r.setProperty('--navy',S.brand.navy); r.setProperty('--blue',S.brand.blue);
@@ -1029,11 +1029,11 @@ body{zoom:var(--sv-zoom)}
   const observer=new MutationObserver(()=>{host.querySelectorAll('iframe').forEach(bindIframe)});
   observer.observe(host,{childList:true,subtree:true});
   host.querySelectorAll('iframe').forEach(bindIframe);
-  const script=document.createElement('script');
+  const loadBokun=()=>{ if(window.__svBokunLoading) return; window.__svBokunLoading=1; ['pointerdown','pointermove','touchstart','keydown','wheel'].forEach(e=>removeEventListener(e,loadBokun,true)); const script=document.createElement('script');
   script.src='https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID='+SV.bokun.channelUUID;
   script.async=true;
   script.onerror=()=>{state.querySelector('span:last-child').textContent='Live calendar is taking longer than expected';};
-  document.head.appendChild(script);
+  document.head.appendChild(script); }; window.SearchVeroLoadBokun=loadBokun; if(SV.bokun.eager) loadBokun(); else ['pointerdown','pointermove','touchstart','keydown','wheel'].forEach(e=>addEventListener(e,loadBokun,{capture:true,passive:true}));
 })();
 </script>
 <script>
