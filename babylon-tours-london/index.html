@@ -901,6 +901,6 @@ s.onload=s.onerror=function(){document.write=ow;var f=host.querySelector('iframe
 document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-tb-open="booking"]');if(!t)return;e.preventDefault();e.stopImmediatePropagation();start();
 host.scrollIntoView({behavior:'smooth',block:'center'});host.classList.remove('flash');void host.offsetWidth;host.classList.add('flash')},true);
 ['scroll','pointerdown','keydown','mousemove','touchstart'].forEach(function(n){addEventListener(n,start,{once:true,passive:true})});
-if(document.readyState==='complete')setTimeout(start,0);else addEventListener('load',function(){setTimeout(start,0)});})();</script>
+function io(){var c=pick();if(!c)return;if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){o.disconnect();start()}},{rootMargin:'300px'});o.observe(c)}else start()}if(document.readyState==='complete')io();else addEventListener('load',io);})();</script>
 
 </body></html>
