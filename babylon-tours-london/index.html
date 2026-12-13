@@ -575,7 +575,7 @@ html body .tb-page .tb-cta[aria-busy="true"],html body .tb-page .tb-cta[aria-bus
 .aw .cl-bar{border-top:2px solid #b71c1c}.aw .cl-rel-c{transition:box-shadow .2s}.aw .cl-rel-c:hover{box-shadow:0 6px 18px #21252915}
 @media(max-width:900px){.aw .cl-head h1{font-size:26px}.aw .cl-card{padding:18px}.aw .rm-rule{margin-top:12px}.aw .cl-bar .tb-cta{min-height:44px}}
 </style>
-<link rel="preload" as="font" type="font/woff2" href="poppins-h600.woff2" crossorigin><style>@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:optional;src:url(poppins-h600.woff2) format('woff2')}</style><style>.tb-page h1,.tb-page h2,.tb-page .hf{font-family:'Poppins',var(--font)!important}</style><style>.aw{--head:'Poppins',var(--font)}.aw .tb-eyebrow,.aw .rm-eyebrow{color:var(--link)!important}</style></head><body>
+<link rel="preload" as="font" type="font/woff2" href="poppins-h600.woff2" crossorigin><style>@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:optional;src:url(poppins-h600.woff2) format('woff2')}</style><style>.tb-page h1,.tb-page h2,.tb-page .hf{font-family:'Poppins',var(--font)!important}</style><style>.aw{--head:'Poppins',var(--font)}.aw .tb-eyebrow,.aw .rm-eyebrow{color:var(--link)!important}</style><link rel="preconnect" href="https://fareharbor.com" crossorigin><link rel="preconnect" href="https://static.fareharbor.com" crossorigin></head><body>
 <div class="tb-page cl aw" id="tb-top">
   <header class="cl-head">
     <div class="rm-eyebrow">Museum tour · London, UK</div>
@@ -881,20 +881,26 @@ var x0=null;g.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;
 var go=function(){['scroll','pointermove','touchstart','keydown'].forEach(function(t){removeEventListener(t,go)});run()};['scroll','pointermove','touchstart','keydown'].forEach(function(t){addEventListener(t,go,{once:true,passive:true})})})();</script>
 
 
-<style>.fh-cal{margin-top:12px;min-height:394px;position:relative}
-.fh-cal .fh-sk{position:absolute;inset:0;transition:opacity .3s}.fh-cal.ready .fh-sk{opacity:0;pointer-events:none}
-.fh-sk i{display:block;border-radius:8px;background:linear-gradient(90deg,var(--soft) 25%,#fff 50%,var(--soft) 75%);background-size:300% 100%;animation:fhs 1.3s linear infinite;margin-bottom:10px}
-.fh-sk .g{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.fh-sk .g i{aspect-ratio:1;margin:0}@keyframes fhs{to{background-position:-150% 0}}
+<style>.fh-cal{margin-top:4px;min-height:434px;position:relative}
+.fh-cal .fh-sk{position:absolute;inset:0;transition:opacity .3s;border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}.fh-cal.ready .fh-sk{opacity:0;pointer-events:none}
+.fh-sk .hd{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:15px;color:var(--ink);margin-bottom:12px}.fh-sk .hd span{font-size:12px;font-weight:600;color:var(--muted)}
+.fh-sk .g{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.fh-sk .g b{font-size:11px;color:var(--muted);text-align:center;font-weight:600}
+.fh-sk .g i{aspect-ratio:1;border-radius:8px;background:linear-gradient(90deg,#eef0f2 25%,#f8f9fa 50%,#eef0f2 75%);background-size:300% 100%;animation:fhs 1.3s linear infinite}
+.fh-sk .ft{margin-top:14px;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px}.fh-sk .ft:before{content:"";width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--link);border-radius:50%;animation:fhr .8s linear infinite}
+@keyframes fhs{to{background-position:-150% 0}}@keyframes fhr{to{transform:rotate(360deg)}}
 .fh-cal.flash{animation:fhf 1.2s ease}@keyframes fhf{0%,100%{box-shadow:none}30%{box-shadow:0 0 0 3px var(--cta);border-radius:10px}}
-@media (prefers-reduced-motion:reduce){.fh-sk i,.fh-cal.flash{animation:none}}</style>
+@media (prefers-reduced-motion:reduce){.fh-sk i,.fh-sk .ft:before,.fh-cal.flash{animation:none}}</style>
 <script>(function(){var SRC='https://fareharbor.com/embeds/script/calendar-small/babyloncitytours-london/items/83613/?fallback=simple&flow=no',started=0,host;
-var SK='<div class="fh-sk" aria-hidden="true"><i style="height:30px;width:55%"></i><i style="height:14px;width:40%"></i><div class="g">'+new Array(36).join('<i></i>')+'</div></div>';
-[].forEach.call(document.querySelectorAll('.cl-card .cl-cta[data-tb-open="booking"]'),function(b){var d=document.createElement('div');d.className='fh-cal';d.innerHTML=SK;b.insertAdjacentElement('afterend',d)});
+var M=new Date().toLocaleString('en-GB',{month:'long',year:'numeric'});
+var SK='<div class="fh-sk" aria-hidden="true"><div class="hd">Choose a date<span>'+M+'</span></div><div class="g"><b>Mo</b><b>Tu</b><b>We</b><b>Th</b><b>Fr</b><b>Sa</b><b>Su</b>'+new Array(36).join('<i></i>')+'</div><div class="ft">Loading live availability…</div></div>';
+[].forEach.call(document.querySelectorAll('.fh-cal'),function(d){d.innerHTML=SK});
 function pick(){var c=document.querySelectorAll('.fh-cal');for(var i=0;i<c.length;i++)if(c[i].offsetParent)return c[i];return c[0]}
 function start(){if(started)return;started=1;host=pick();[].forEach.call(document.querySelectorAll('.fh-cal'),function(c){if(c!==host)c.remove()});
 var ow=document.write;document.write=function(h){host.insertAdjacentHTML('beforeend',h)};var s=document.createElement('script');s.src=SRC;
-s.onload=s.onerror=function(){document.write=ow;var f=host.querySelector('iframe');if(f){f.title='British Museum Guided Tour availability calendar';f.addEventListener('load',function(){host.classList.add('ready')})}else host.classList.add('ready')};document.body.appendChild(s)}
+s.onload=s.onerror=function(){document.write=ow;var f=host.querySelector('iframe');if(f){f.title='British Museum Guided Tour availability calendar';f.addEventListener('load',function(){setTimeout(function(){host.classList.add('ready')},250)})}else host.classList.add('ready')};document.body.appendChild(s)}
 document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-tb-open="booking"]');if(!t)return;e.preventDefault();e.stopImmediatePropagation();start();
 host.scrollIntoView({behavior:'smooth',block:'center'});host.classList.remove('flash');void host.offsetWidth;host.classList.add('flash')},true);
-addEventListener('load',function(){setTimeout(start,3500)});})();</script>
+['scroll','pointerdown','keydown','mousemove','touchstart'].forEach(function(n){addEventListener(n,start,{once:true,passive:true})});
+if(document.readyState==='complete')setTimeout(start,0);else addEventListener('load',function(){setTimeout(start,0)});})();</script>
+
 </body></html>
