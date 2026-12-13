@@ -5282,5 +5282,21 @@ if(pack.template==='lava'){pack.client.booking.warmupDelayMs=2500;pack.client.bo
 if(typeof CLARITY_X!=='undefined'&&CLARITY_X[pack.template]&&pack.client.booking.readyGate==null){pack.client.booking.warmupDelayMs=6000;pack.client.booking.readyGate=true;}
 buildAll();
 </script>
+<div id="pubBox" style="position:fixed;left:12px;bottom:12px;z-index:99999;background:#fff;border:2px solid #1863dc;border-radius:8px;padding:8px;font:13px system-ui;max-width:520px;box-shadow:0 4px 18px #0003">
+<button id="pubShow" type="button" style="background:#1863dc;color:#fff;border:0;border-radius:6px;padding:8px 12px;font-weight:600;cursor:pointer">Show page HTML (for publishing)</button>
+<span id="pubInfo" style="margin-left:8px"></span>
+<pre id="pubHtml" style="display:none;white-space:pre-wrap;word-break:break-all;max-height:260px;overflow:auto;margin:8px 0 0;font:11px monospace;background:#f6f6f6;padding:6px"></pre>
+</div>
+<script>
+document.getElementById('pubShow').addEventListener('click',function(){
+  try{
+    var t=pack.tours[(typeof cur==='number'?cur:0)]||pack.tours[0];
+    var tpl=TEMPLATES[pack.template]||TEMPLATES.marketplace;
+    var h=tpl.render(t,pack.client,pack.theme,{});
+    var pre=document.getElementById('pubHtml');pre.textContent=h;pre.style.display='block';
+    document.getElementById('pubInfo').textContent='Template: '+pack.template+' · '+h.length+' characters · slug: '+((t.seo&&t.seo.slug)||'');
+  }catch(e){document.getElementById('pubInfo').textContent='Error: '+e.message;}
+});
+</script>
 </body>
 </html>
