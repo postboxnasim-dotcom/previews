@@ -881,7 +881,7 @@ var SK='<div class="fh-sk" aria-hidden="true"><div class="hd">Choose a date<span
 function pick(){var c=document.querySelectorAll('.fh-cal');for(var i=0;i<c.length;i++)if(c[i].offsetParent)return c[i];return c[0]}
 function start(){if(started)return;started=1;host=pick();[].forEach.call(document.querySelectorAll('.fh-cal'),function(c){if(c!==host)c.remove()});
 var ow=document.write;document.write=function(h){host.insertAdjacentHTML('beforeend',h)};var s=document.createElement('script');s.src=SRC;
-s.onload=s.onerror=function(){document.write=ow;var f=host.querySelector('iframe');if(f){f.title='Blue Hole & Dunn's River availability calendar availability calendar';f.addEventListener('load',function(){setTimeout(function(){host.classList.add('ready')},250)})}else host.classList.add('ready')};document.body.appendChild(s)}
+s.onload=s.onerror=function(){document.write=ow;var f=host.querySelector('iframe');if(f){f.title='Blue Hole & Dunn\'s River availability calendar';f.addEventListener('load',function(){setTimeout(function(){host.classList.add('ready')},250)})}else host.classList.add('ready')};document.body.appendChild(s)}
 document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-tb-open="booking"]');if(!t)return;e.preventDefault();e.stopImmediatePropagation();start();
 host.scrollIntoView({behavior:'smooth',block:'center'});host.classList.remove('flash');void host.offsetWidth;host.classList.add('flash')},true);
 ['scroll','pointerdown','keydown','mousemove','touchstart'].forEach(function(n){addEventListener(n,start,{once:true,passive:true})});
