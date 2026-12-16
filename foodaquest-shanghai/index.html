@@ -17,7 +17,7 @@
 @font-face{font-family:FT;src:url(figtree-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:FT;src:url(figtree-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
 @font-face{font-family:FT;src:url(figtree-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
-:root{--red:#FF2400;--red2:#E01F00;--navy:#2E4052;--ink:#1F2B38;--orange:#FF8C00;--sun:#FFC94A;--cream:#FFF6EC;--line:#F1E3D3;--r:22px}
+:root{--cta:#FF2400;--cta-text:#fff;--font:FT;--muted:#7a8693;--link:#FF2400;--red:#FF2400;--red2:#E01F00;--navy:#2E4052;--ink:#1F2B38;--orange:#FF8C00;--sun:#FFC94A;--cream:#FFF6EC;--line:#F1E3D3;--r:22px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:FT,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -119,10 +119,11 @@ h2{font-size:clamp(32px,4vw,50px);color:var(--navy);margin-top:8px}
 .bk-points{list-style:none;display:grid;gap:10px;margin-top:20px}
 .bk-points li{font-weight:600}
 .bk-points li:before{content:"✓";color:var(--sun);font-weight:900;margin-right:10px}
-.cal{background:#fff;border-radius:22px;min-height:640px;overflow:hidden;position:relative}
-.cal iframe{width:100%;height:760px;border:0;display:block}
-.cal .ld{position:absolute;inset:0;display:grid;place-items:center;color:var(--navy);font-weight:700}
-@media(max-width:900px){.book{grid-template-columns:1fr;padding:28px 18px;border-radius:24px}.cal iframe{height:820px}}
+.cal2{background:#fff;border-radius:22px;padding:30px;align-self:center;color:var(--ink)}
+.cal2 h3{font-size:28px;color:var(--navy)}
+.cal2 .pp{color:#5a6672;margin:8px 0 6px;font-size:16px}
+.cal2 .pp b{font-family:LS;font-weight:900;font-size:26px;color:var(--red)}
+@media(max-width:900px){.book{grid-template-columns:1fr;padding:28px 18px;border-radius:24px}}
 /* meeting + faq */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .meet{background:#fff;border-radius:var(--r);border:1px solid var(--line);overflow:hidden}
@@ -157,7 +158,7 @@ footer small{display:block;margin-top:26px;opacity:.85;font-size:13px}
 <body>
 <header><div class="wrap hd">
   <a class="brand" href="#top" aria-label="FoodaQuest"><img src="logo.png" alt="FoodaQuest logo" width="32" height="46"><span>FOODA<br>QUEST</span></a>
-  <nav class="nav"><a href="#story">The tour</a><a href="#taste">What you'll taste</a><a href="#meet">Meeting point</a><a href="#faq">FAQ</a><a class="btn sm" href="#book">Book now</a></nav>
+  <nav class="nav"><a href="#story">The tour</a><a href="#taste">What you'll taste</a><a href="#meet">Meeting point</a><a href="#faq">FAQ</a><a class="btn sm" href="#book" data-tb-open="booking">Book now</a></nav>
 </div></header>
 
 <main id="top">
@@ -169,7 +170,7 @@ footer small{display:block;margin-top:26px;opacity:.85;font-size:13px}
     <div class="chips"><span class="chip">🕐 3 hours</span><span class="chip">📅 Tue – Sun</span><span class="chip">👥 Max 12 guests</span><span class="chip">✅ Free cancellation up to 24h</span></div>
     <div class="pricebox">
       <div class="price"><small>From</small><b>$59.89</b> <i>per adult</i></div>
-      <a class="btn" href="#book">Check dates →</a>
+      <a class="btn" href="#book" data-tb-open="booking">Check availability</a>
     </div>
   </div>
   <div class="hpic">
@@ -247,10 +248,10 @@ footer small{display:block;margin-top:26px;opacity:.85;font-size:13px}
     <div>
       <span class="kicker">Live availability</span>
       <h2>Pick your date</h2>
-      <p>Choose a date and your group, and you're booked in a few taps. Booking goes straight to FoodaQuest, with no marketplace in between.</p>
+      <p>See live dates and prices, choose your group and book in a few taps. Booking goes straight to FoodaQuest, with no marketplace in between.</p>
       <ul class="bk-points"><li>From $59.89 per adult</li><li>Tuesday to Sunday</li><li>Small groups, max 12</li><li>Free cancellation up to 24 hours</li></ul>
     </div>
-    <div class="cal"><div class="ld">Loading live calendar…</div><iframe id="bkf" title="Book the Shanghai food tour" loading="lazy" data-src="https://widgets.bokun.io/online-sales/743dd000-6ef8-45f3-ad43-f2c1b6ff8098/experience-calendar/1262528" allow="payment"></iframe></div>
+    <div class="cal2"><h3 class="ls">Shanghai food tour</h3><p class="pp"><b>$59.89</b> per adult · 3 hours · max 12</p><div class="fh-cal"></div></div>
   </div>
 </div></section>
 
@@ -273,18 +274,14 @@ footer small{display:block;margin-top:26px;opacity:.85;font-size:13px}
 </main>
 
 <footer><div class="wrap">
-  <div class="ft"><div class="ls">Hungry yet?</div><a class="btn ghost" href="#book">Book your Shanghai food tour</a></div>
+  <div class="ft"><div class="ls">Hungry yet?</div><a class="btn ghost" href="#book" data-tb-open="booking">Check availability</a></div>
   <small>FoodaQuest · Social food tours in Europe & Asia · Preview page by SearchVero</small>
 </div></footer>
 
-<div class="mbar"><div><small>From</small><b>$59.89</b></div><a class="btn sm" href="#book">Check dates</a></div>
+<div class="mbar"><div><small>From</small><b>$59.89</b></div><a class="btn sm" href="#book" data-tb-open="booking">Check availability</a></div>
 <div class="lb" id="lb"><img alt="Enlarged tour photo" src="hero-s.webp"></div>
 <script>
 (function(){
- var f=document.getElementById('bkf');
- function load(){if(f&&!f.src){f.src=f.dataset.src;f.onload=function(){var l=f.parentNode.querySelector('.ld');if(l)l.remove()}}}
- if('IntersectionObserver' in window){new IntersectionObserver(function(e,o){if(e[0].isIntersecting){load();o.disconnect()}},{rootMargin:'900px'}).observe(f)}else load();
- document.querySelectorAll('a[href="#book"]').forEach(function(a){a.addEventListener('click',load)});
  var ro=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.12}):null;
  document.querySelectorAll('.rv').forEach(function(el){ro?ro.observe(el):el.classList.add('in')});
  var lb=document.getElementById('lb');
@@ -292,5 +289,22 @@ footer small{display:block;margin-top:26px;opacity:.85;font-size:13px}
  lb.addEventListener('click',function(){lb.classList.remove('on')});
 })();
 </script>
+<style>.fh-cal{margin-top:4px}.bk-open{display:flex!important;justify-content:center;align-items:center;width:100%!important;padding:14px 18px!important;margin:14px 0 10px!important;font-size:16px!important;font-weight:700!important;background:var(--cta)!important;color:var(--cta-text)!important;border:0!important;border-radius:999px!important;cursor:pointer;font-family:var(--font),system-ui,sans-serif!important;line-height:1.2;transition:filter .15s}.bk-open:hover{filter:brightness(.94)}.bk-prep,[data-tb-open="booking"].bk-prep{background:#eceef1!important;color:#6b7280!important;cursor:progress!important;filter:none!important;gap:8px}.bk-prep:before{content:"";width:14px;height:14px;border:2px solid #c9ccd3;border-top-color:#6b7280;border-radius:50%;animation:bkr .8s linear infinite;flex:none}.bk-note{font-size:12.5px;color:var(--muted);text-align:center;margin:0 0 4px}
+.bk-m{font-family:var(--font),system-ui,sans-serif;position:fixed;inset:0;z-index:9999;display:flex;justify-content:flex-end;background:rgba(10,12,18,0);visibility:hidden;pointer-events:none;transition:background .25s,visibility 0s .3s}.bk-m.on{background:rgba(10,12,18,.5);visibility:visible;pointer-events:auto;transition:background .25s}.bk-box{background:#fff;width:100%;max-width:500px;height:100%;display:flex;flex-direction:column;box-shadow:-12px 0 40px rgba(0,0,0,.25);transform:translateX(100%);transition:transform .3s cubic-bezier(.2,.8,.2,1)}.bk-m.on .bk-box{transform:none}.bk-hd{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);font-weight:700;font-size:17px;color:var(--ink)}.bk-x{border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:var(--muted)}.bk-bd{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:6px 12px 16px;position:relative}.bk-ld{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;color:var(--muted);font-size:14px}.bk-ld:before{content:"";width:18px;height:18px;border:2px solid var(--line);border-top-color:var(--link);border-radius:50%;animation:bkr .8s linear infinite}.bk-bd.ready .bk-ld{display:none}.bk-bd.rz{overflow:hidden;padding:0}@keyframes bkr{to{transform:rotate(360deg)}}.bk-bd iframe,.bk-bd #CFW01{position:relative;z-index:1;background:#fff}
+@media(max-width:600px){.bk-m{align-items:flex-end}.bk-box{max-width:none;height:92vh;border-radius:16px 16px 0 0;transform:translateY(100%)}}
+</style>
+<script>(function(){var CFG={"mode": "rz", "src": "https://widgets.bokun.io/online-sales/743dd000-6ef8-45f3-ad43-f2c1b6ff8098/experience-calendar/1262528"},TTL='FoodaQuest Shanghai availability calendar',loaded=0,m,bd;
+[].forEach.call(document.querySelectorAll('.fh-cal'),function(d){d.innerHTML='<button type="button" class="bk-open bk-prep" aria-busy="true">Preparing availability…</button><p class="bk-note">Live availability &middot; secure booking</p>'});function rdy(){[].forEach.call(document.querySelectorAll('.bk-prep'),function(b){b.classList.remove('bk-prep');b.removeAttribute('aria-busy');b.textContent='Check availability'})}[].forEach.call(document.querySelectorAll('[data-tb-open="booking"]'),function(b){b.classList.add('bk-prep');b.setAttribute('aria-busy','true');b.textContent='Preparing availability…'});if(CFG.mode==='cf'&&innerWidth<700)rdy();setTimeout(rdy,12000);
+function build(){m=document.createElement('div');m.className='bk-m';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Choose your date');m.innerHTML='<div class="bk-box"><div class="bk-hd"><span>Choose your date</span><button type="button" class="bk-x" aria-label="Close">&times;</button></div><div class="bk-bd"><div class="bk-ld">Loading live availability…</div></div></div>';document.body.appendChild(m);bd=m.querySelector('.bk-bd');
+m.addEventListener('click',function(e){if(e.target===m||e.target.closest('.bk-x'))close()});addEventListener('keydown',function(e){if(e.key==='Escape')close()})}
+function load(){if(loaded)return;loaded=1;if(CFG.mode==='rz'){var f=document.createElement('iframe');f.src=CFG.src;f.title=TTL;f.style.cssText='width:100%;height:100%;border:0;display:block';bd.classList.add('rz');f.addEventListener('load',function(){setTimeout(function(){bd.classList.add('ready');rdy()},250)});bd.appendChild(f);addEventListener('message',function(e){try{if(!/rezdy\.com$/.test(new URL(e.origin).hostname))return}catch(x){return}var n=String(e.data).match(/^(\d{3,4})/);if(n){}})}
+else{var d=document.createElement('div');d.id='CFW01';bd.appendChild(d);var s=document.createElement('script');s.src='https://'+CFG.cf.host+'/lib/interface--0.js';s.onload=function(){var o=CFG.cf;o.target='CFW01';o.provider='droplet';new DROPLET.Widget(o).render();var t=setInterval(function(){var f=d.querySelector('iframe');if(f){clearInterval(t);f.title=TTL;f.addEventListener('load',function(){setTimeout(function(){bd.classList.add('ready');rdy()},250)})}},200)};document.body.appendChild(s)}}
+function open(){if(CFG.mode==='cf'&&innerWidth<700){var o=CFG.cf,q=['inline=0'];['item_id','category_id','date'].forEach(function(k){if(o[k])q.push(k+'='+encodeURIComponent(o[k]))});window.open('https://'+o.host+'/reserve/?'+q.join('&'),'_blank','noopener');return}if(!m)build();load();m.classList.add('on');var fr=bd&&bd.querySelector('iframe');if(fr&&CFG.mode==='rz'&&fr.offsetHeight<bd.clientHeight-20)fr.style.height=(bd.clientHeight-20)+'px';document.documentElement.style.overflow='hidden';var x=m.querySelector('.bk-x');x&&x.focus()}
+function close(){if(m){m.classList.remove('on');document.documentElement.style.overflow=''}}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.bk-open,[data-tb-open="booking"]');if(!t)return;e.preventDefault();e.stopImmediatePropagation();open()},true);
+function pre(){if(CFG.mode==='cf'&&innerWidth<700)return;if(!m)build();load()}setTimeout(pre,1500);['scroll','mousemove','touchstart'].forEach(function(n){addEventListener(n,function h(){removeEventListener(n,h);setTimeout(pre,300)},{passive:true,once:true})});
+['pointerdown','touchstart'].forEach(function(n){addEventListener(n,function(e){if(e.target.closest&&e.target.closest('.bk-open')){if(!m)build();load()}},{passive:true})});
+})();</script>
+
 </body>
 </html>
