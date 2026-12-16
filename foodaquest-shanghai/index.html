@@ -162,6 +162,9 @@ footer small{display:block;margin-top:26px;opacity:.85;font-size:13px}
 .ft .btn.ghost{border-color:#fff}
 @media(max-width:700px){section{padding:56px 0}.strip{margin-top:44px}#faq details:last-child{margin-bottom:0}.meet .mp{height:120px}.cal2{padding:22px 20px 16px}.cal2 h3{font-size:24px}}
 footer{padding-bottom:150px}
+
+@media(max-width:900px){.hdbk{display:none!important}}
+.mbar{transform:translateY(110%);transition:transform .25s}.mbar.show{transform:none}
 </style>
 </head>
 <body>
@@ -283,7 +286,7 @@ footer{padding-bottom:150px}
 </main>
 
 <footer><div class="wrap">
-  <div class="ft"><div class="ls">Hungry yet?</div><a class="btn ghost" href="#book" data-tb-open="booking">Check availability</a></div>
+  <div class="ft"><div class="ls">Hungry yet?</div></div>
   <small>FoodaQuest · Social food tours in Europe & Asia · Preview page by SearchVero</small>
 </div></footer>
 
@@ -294,6 +297,8 @@ footer{padding-bottom:150px}
  var ro=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.12}):null;
  document.querySelectorAll('.rv').forEach(function(el){ro?ro.observe(el):el.classList.add('in')});
  document.querySelectorAll('.hdbk').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector('.hero [data-tb-open]');t&&t.click()})});
+ var mb=document.querySelector('.mbar'),hc=document.querySelector('.hero [data-tb-open]'),bk=document.querySelector('.cal2'),hv=1,bv=0;
+ if('IntersectionObserver' in window&&mb){var up=function(){mb.classList.toggle('show',!hv&&!bv)};new IntersectionObserver(function(e){hv=e[0].isIntersecting;up()}).observe(hc);new IntersectionObserver(function(e){bv=e[0].isIntersecting;up()}).observe(bk)}else if(mb)mb.classList.add('show');
  var lb=document.getElementById('lb');
  document.querySelectorAll('.gal img').forEach(function(i){i.addEventListener('click',function(){lb.querySelector('img').src=i.src.replace('-s.webp','.webp');lb.classList.add('on')})});
  lb.addEventListener('click',function(){lb.classList.remove('on')});
