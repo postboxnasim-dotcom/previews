@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hervey Bay Eco Marine Tours | Glass-Bottom Boat Tours, Hervey Bay</title>
+<meta name="description" content="Family-owned, eco-certified glass-bottom boat tours in Hervey Bay. Turtle Discovery, Milbi Sunset, Pelican Bank and Butchulla cultural tours aboard the Milbi.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preload" as="image" href="hero-m.webp" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" as="image" href="hero.webp" media="(min-width:701px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="inter-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="poppins-h600.woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;src:url(inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(inter-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Inter;src:url(inter-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Poppins;src:url(poppins-h600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--ink:#163a52;--navy:#2b5672;--teal:#177487;--aqua:#36B5CD;--sand:#f6f3ec;--line:#e3ebef;--muted:#4b5563}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:400 16px/1.6 Inter,system-ui,sans-serif;color:#1f2a33;background:#fff}
+img{max-width:100%;display:block}a{color:var(--teal)}
+h1,h2,h3{font-family:Poppins,Inter,sans-serif;font-weight:600;color:var(--ink);letter-spacing:-.01em;line-height:1.15;margin:0}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.eb{font:700 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+/* header */
+.hb-bar{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hb-in{max-width:1180px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;gap:22px}
+.hb-in img{height:58px;width:auto}
+.hb-nav{display:flex;gap:22px;margin-left:auto;font:600 14px/1 Inter,sans-serif}
+.hb-nav a{color:var(--navy);text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--navy);color:#fff;text-decoration:none;font:700 15px/1 Inter,sans-serif;padding:14px 22px;border-radius:999px;border:0}
+.btn.sm{padding:11px 18px;font-size:14px}
+.btn.ghost{background:#fff;color:var(--ink)}
+/* hero */
+.hero{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,45,.05) 30%,rgba(10,30,45,.72))}
+.hero .w{position:relative;z-index:2;padding-bottom:56px;width:100%}
+.hero .eb{color:#bfeaf3}
+.hero h1{color:#fff;font-size:52px;max-width:760px}
+.hero p{font-size:18px;max-width:620px;margin:14px 0 22px;color:#eef6f8}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font:600 14px/1 Inter,sans-serif;background:rgba(255,255,255,.14);padding:9px 14px;border-radius:999px;backdrop-filter:blur(4px)}
+.stars{color:#f5b301;letter-spacing:1px}
+/* trust */
+.trust{background:var(--ink);color:#dcecf2}
+.trust ul{list-style:none;margin:0;padding:18px 20px;display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;max-width:1180px;margin:0 auto;font:600 14px/1.3 Inter,sans-serif}
+.trust li:before{content:"✓";color:var(--aqua);margin-right:8px}
+/* sections */
+section{padding:76px 0}
+.hd{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:28px}
+.hd h2{font-size:36px}
+.hd p{margin:8px 0 0;color:var(--muted);max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 14px 30px rgba(22,58,82,.12);transform:translateY(-2px)}
+.card .im{aspect-ratio:4/3;overflow:hidden;position:relative}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:12px;top:12px;background:#fff;color:var(--ink);font:700 12px/1 Inter,sans-serif;padding:7px 10px;border-radius:999px}
+.card .bd{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:21px;margin-bottom:6px}
+.card .meta{font:600 13px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:10px}
+.card p{margin:0 0 16px;font-size:15px;color:#334155}
+.card .ft{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font:700 14px/1.2 Inter,sans-serif;color:var(--muted)}.price b{display:block;font:800 22px/1.1 Inter,sans-serif;color:var(--ink)}
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.mini{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:inherit;background:#fff}
+.mini img{width:84px;height:64px;object-fit:cover;border-radius:10px;flex:none}
+.mini b{display:block;color:var(--ink);font-size:15px}.mini span{font-size:13px;color:var(--muted)}
+/* why */
+.why{background:var(--sand)}
+.why .grid{grid-template-columns:repeat(4,1fr)}
+.why .it{background:#fff;border-radius:14px;padding:22px}
+.why .ic{width:42px;height:42px;border-radius:12px;background:#e4f4f7;color:var(--teal);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:12px}
+.why h3{font-size:18px;margin-bottom:6px}.why p{margin:0;font-size:14.5px;color:#334155}
+/* reviews */
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rv blockquote{margin:0;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff}
+.rv p{margin:8px 0 14px;font-size:15px;color:#334155}.rv cite{font:700 14px/1 Inter,sans-serif;font-style:normal;color:var(--ink)}
+.rv small{display:block;color:var(--muted);font-size:12.5px;margin-top:4px}
+.score{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.score b{font:800 40px/1 Inter,sans-serif;color:var(--ink)}
+/* story */
+.story{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center}
+.story img{border-radius:18px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.story h2{font-size:34px;margin-bottom:14px}.story p{color:#334155}
+.lore{background:#e9f5f7;border-left:4px solid var(--teal);padding:14px 18px;border-radius:0 12px 12px 0;margin:18px 0;font-size:15px}
+/* visit */
+.visit{background:var(--ink);color:#dcecf2}
+.visit h2{color:#fff;font-size:34px}
+.vg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
+.vg div{background:rgba(255,255,255,.06);border-radius:14px;padding:20px}
+.vg b{display:block;color:#fff;margin-bottom:6px}.vg a{color:#bfeaf3}
+footer{background:#0f2a3c;color:#9fb6c4;font-size:13.5px;padding:26px 0}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer a{color:#cfe4ec}
+@media(max-width:900px){.grid,.rv,.more,.vg{grid-template-columns:1fr 1fr}.why .grid{grid-template-columns:1fr 1fr}.story{grid-template-columns:1fr}.hb-nav{display:none}}
+@media(max-width:640px){.grid,.rv,.more,.vg,.why .grid{grid-template-columns:1fr}.hero{min-height:520px}.hero h1{font-size:34px}.hero p{font-size:16px}.hd{display:block}.hd h2,.story h2,.visit h2{font-size:28px}section{padding:56px 0}.hb-in img{height:44px}.hb-in{padding:6px 14px}}
+</style>
+</head>
+<body>
+<div class="hb-bar"><div class="hb-in">
+<a href="./" aria-label="Hervey Bay Eco Marine Tours home"><img src="logo.webp" width="117" height="58" alt="Hervey Bay Eco Marine Tours"></a>
+<nav class="hb-nav"><a href="#tours">Tours</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#story">Our story</a><a href="#visit">Contact</a></nav>
+<a class="btn sm" href="#tours">Book a tour</a>
+</div></div>
+
+<header class="hero">
+<picture><source media="(max-width:700px)" srcset="hero-m.webp"><img src="hero.webp" width="1400" height="934" alt="The Milbi glass-bottom boat at a white-sand island in the Great Sandy Strait" fetchpriority="high"></picture>
+<div class="w">
+<div class="eb">Hervey Bay · Great Sandy Strait Marine Park</div>
+<h1>Glass-bottom boat tours with turtles, islands and Butchulla culture</h1>
+<p>A family-owned business on a mission to create lasting change. We run a tight ship but a loose tour, aboard the Milbi.</p>
+<div class="cta"><a class="btn" href="#tours">See our tours</a><a class="btn ghost" href="tel:+61741256888">Call 07 4125 6888</a></div>
+<div class="chip"><span class="stars" aria-hidden="true">★★★★★</span> 4.7 · 265 Tripadvisor reviews</div>
+</div>
+</header>
+
+<div class="trust"><ul>
+<li>Best of Queensland Experience 2019–2024</li><li>Advanced Eco Certified</li><li>Respecting Our Culture certified</li><li>Global Sustainable Tourism Council member</li><li>Citizens of the Great Barrier Reef</li>
+</ul></div>
+
+<section id="tours"><div class="w">
+<div class="hd"><div><div class="eb">Our tours</div><h2>Explore the Great Sandy Strait</h2><p>Every tour departs from Fisherman's Wharf Marina, Urangan. Small groups, a friendly crew, and live availability on every page.</p></div></div>
+<div class="grid">
+<a class="card" href="../hervey-bay-turtle-discovery/" style="text-decoration:none;color:inherit"><div class="im"><img src="turtle.webp" width="800" height="533" loading="lazy" alt="Two sea turtles surfacing"><span class="tag">Most popular</span></div><div class="bd"><h3>Turtle Discovery</h3><div class="meta">3 hours · times follow the tides</div><p>Spot turtles and dolphins through the glass bottom, then step ashore a remote island to swim, snorkel or relax.</p><div class="ft"><div class="price">From<b>A$119</b></div><span class="btn sm">View tour</span></div></div></a>
+<a class="card" href="../hervey-bay-milbi-sunset/" style="text-decoration:none;color:inherit"><div class="im"><img src="sunset.webp" width="800" height="533" loading="lazy" alt="The Milbi on the beach at sunset"></div><div class="bd"><h3>Milbi Sunset Cruise</h3><div class="meta">1.5 hours · 4:30pm winter, 5:00pm summer</div><p>Sunset over Urangan Pier with fresh local king prawns and a grazing platter, and coral viewing when the tide allows.</p><div class="ft"><div class="price">From<b>A$95</b></div><span class="btn sm">View tour</span></div></div></a>
+<a class="card" href="https://www.herveybayecomarinetours.com.au/pelican-bank-tour" style="text-decoration:none;color:inherit"><div class="im"><img src="pelican.webp" width="800" height="600" loading="lazy" alt="Clear water over the white sand of Pelican Banks"></div><div class="bd"><h3>Pelican Bank Tour</h3><div class="meta">4 hours · 1:00pm to 5:00pm</div><p>Shallow, crystal-clear water and white silica sand at Buallum Nyia, just off K'gari. Perfect for families and couples.</p><div class="ft"><div class="price">From<b>A$99</b></div><span class="btn sm">View tour</span></div></div></a>
+<a class="card" href="https://www.herveybayecomarinetours.com.au/cultural-walking-tour" style="text-decoration:none;color:inherit"><div class="im"><img src="cultural.webp" width="800" height="533" loading="lazy" alt="A Butchulla guide on the Djinang cultural walk"></div><div class="bd"><h3>Djinang Cultural Walking Tour</h3><div class="meta">90 minutes · on foot</div><p>Walk Country with a Butchulla guide: gathering places, bush tucker, traditional medicine and Dreamtime stories.</p><div class="ft"><div class="price">From<b>A$59</b></div><span class="btn sm">View tour</span></div></div></a>
+<a class="card" href="https://www.herveybayecomarinetours.com.au/private-groups" style="text-decoration:none;color:inherit"><div class="im"><img src="charter.webp" width="800" height="600" loading="lazy" alt="The Milbi glass-bottom boat"></div><div class="bd"><h3>Private Charters &amp; Groups</h3><div class="meta">3 hours minimum · fully crewed</div><p>Birthdays, reunions, corporate days and special events, custom-designed with optional catering and a Butchulla guide.</p><div class="ft"><div class="price">Price<b>On enquiry</b></div><span class="btn sm">Enquire</span></div></div></a>
+<a class="card" href="https://www.herveybayecomarinetours.com.au/school-excursions" style="text-decoration:none;color:inherit"><div class="im"><img src="school.webp" width="800" height="600" loading="lazy" alt="Students snorkelling off a remote island"></div><div class="bd"><h3>School Excursions</h3><div class="meta">Prep to Year 12</div><p>Nature's classroom: marine studies and Aboriginal culture together, tailored to your curriculum.</p><div class="ft"><div class="price">Packages<b>On enquiry</b></div><span class="btn sm">Enquire</span></div></div></a>
+</div>
+<div class="more">
+<a class="mini" href="https://www.herveybayecomarinetours.com.au/whale-watching-tours"><img src="whale.webp" width="84" height="64" loading="lazy" alt="A humpback whale in Hervey Bay"><div><b>Whale watching tours</b><span>Mid July to mid October · we book them all</span></div></a>
+<a class="mini" href="https://www.herveybayecomarinetours.com.au/fraser-island-tours"><img src="pelican.webp" width="84" height="64" loading="lazy" alt="The coast near K'gari"><div><b>K'gari (Fraser Island) tours</b><span>By land, air and sea · we book them all</span></div></a>
+<a class="mini" href="https://www.herveybayecomarinetours.com.au/hervey-bay-tours"><img src="crew.webp" width="84" height="64" loading="lazy" alt="Dolphins beside the Milbi"><div><b>More Hervey Bay day tours</b><span>We work with all reputable local operators</span></div></a>
+</div>
+</div></section>
+
+<section class="why" id="why"><div class="w">
+<div class="hd"><div><div class="eb">Why us</div><h2>Small boat, big experience</h2></div></div>
+<div class="grid">
+<div class="it"><div class="ic">◎</div><h3>Glass-bottom boat</h3><p>The Milbi is purpose-built, so you see coral and marine life without getting wet.</p></div>
+<div class="it"><div class="ic">❦</div><h3>Butchulla culture</h3><p>We learn from the Butchulla people and share their stories of this Country.</p></div>
+<div class="it"><div class="ic">♺</div><h3>Advanced Eco Certified</h3><p>Ecotourism Australia certified, and a member of the Global Sustainable Tourism Council.</p></div>
+<div class="it"><div class="ic">☺</div><h3>Family owned</h3><p>Jacqui and Glenn host the tours themselves, with small, relaxed groups.</p></div>
+</div>
+</div></section>
+
+<section id="reviews"><div class="w">
+<div class="hd"><div><div class="eb">Reviews</div><h2>What our guests say</h2></div><a href="https://www.tripadvisor.com/Attraction_Review-g255404-d12219569-Reviews-Hervey_Bay_Eco_Marine_Tours-Hervey_Bay_Fraser_Coast_Queensland.html" target="_blank" rel="noopener">Read all reviews on Tripadvisor ›</a></div>
+<div class="score"><b>4.7</b><div><span class="stars" aria-hidden="true">★★★★★</span><div style="font-size:14px;color:var(--muted)">265 Tripadvisor reviews</div></div></div>
+<div class="rv">
+<blockquote><span class="stars" aria-label="5 stars">★★★★★</span><p>"My family and I had the best time on this trip, and Jacqui and Glenn were incredible tour guides from the moment we booked with them. My daughter uses a wheelchair and they went above and beyond making sure she was set up well."</p><cite>Emma R</cite><small>Turtle Discovery · Tripadvisor</small></blockquote>
+<blockquote><span class="stars" aria-label="5 stars">★★★★★</span><p>"We had an absolute ball, and a fantastic encounter with 4 humpback whales and a few dolphins swimming passed. Then off for a swim at a beautiful secluded and protected cove by a little island with lots of birdlife."</p><cite>C and J Lewis</cite><small>Turtle Discovery · Tripadvisor</small></blockquote>
+<blockquote><span class="stars" aria-label="5 stars">★★★★★</span><p>"We just had the best time relaxing on the sunset cruise. We went as a couple but everyone mingled chatted and had fun. Our hosts were very friendly and made us feel so welcome."</p><cite>Felicity S</cite><small>Milbi Sunset · Tripadvisor</small></blockquote>
+</div>
+</div></section>
+
+<section class="why" id="story"><div class="w story">
+<img src="crew.webp" width="720" height="480" loading="lazy" alt="Dolphins swimming beside the Milbi">
+<div><div class="eb">Our story</div><h2>Protecting the ocean we love</h2>
+<p>Welcome to Hervey Bay Eco Marine Tours, a family-owned business dedicated to protecting our beloved ocean. We're passionate about sharing our knowledge, and believe that learning from the Butchulla people is the best way to understand nature.</p>
+<p>Our eco tours explore the Great Sandy Strait: island hopping, snorkelling from the islands, and searching for marine wildlife. We keep things relaxed, but we run a tight ship to keep you safe.</p>
+<div class="lore">We honour Butchulla Lore: what's good for the land comes first.</div>
+<a class="btn" href="https://www.herveybayecomarinetours.com.au/crew">Meet the crew</a>
+</div></div></section>
+
+<section class="visit" id="visit"><div class="w">
+<div class="eb" style="color:#bfeaf3">Find us</div><h2>Come aboard the Milbi</h2>
+<div class="vg">
+<div><b>Departure point</b>Fisherman's Wharf Marina, Jetty Road, Urangan, Hervey Bay QLD 4655 (next to the public boat ramp)</div>
+<div><b>Call or email</b><a href="tel:+61741256888">07 4125 6888</a> · <a href="tel:+61408712435">0408 712 435</a><br><a href="mailto:info@hvbecomarine.com.au">info@hvbecomarine.com.au</a></div>
+<div><b>Good to know</b>Departure times follow the tides. Pram friendly, toilet on board. Group bookings welcome.</div>
+</div>
+</div></section>
+
+<footer><div class="w"><span>© Hervey Bay Eco Marine Tours · ABN 68 698 670 987</span><span><a href="https://www.herveybayecomarinetours.com.au/privacy-policy">Privacy policy</a> · <a href="https://www.herveybayecomarinetours.com.au/contact-faqs">Contact &amp; FAQs</a></span></div></footer>
+</body>
+</html>
