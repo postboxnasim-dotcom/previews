@@ -98,8 +98,8 @@ h1,h2,h3{font-family:Poppins,Inter,sans-serif;font-weight:600;letter-spacing:-.0
 .fam .bg{position:fixed;inset:0;z-index:-1}
 .fam .bg img{width:100%;height:100%;object-fit:cover}
 .fam:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,25,38,.86),rgba(8,25,38,.5) 60%,rgba(8,25,38,.25));z-index:0}
-.fam .w{position:relative;z-index:1;padding-top:120px;padding-bottom:120px}
-.fam h2{color:#fff;font-size:clamp(34px,5.4vw,72px);max-width:900px}
+.fam .w{position:relative;z-index:1;padding-top:120px;padding-bottom:120px;width:100%}
+.fam h2{color:#fff;font-size:clamp(34px,5vw,70px);max-width:800px}
 .fam h2 em{font-style:normal;color:var(--aqua)}
 .fam .lead{font:600 20px/1.5 Inter,sans-serif;max-width:640px;margin:26px 0 14px;color:#f2fafc}
 .fam p{max-width:640px;color:#dbeaef;margin:0 0 14px}
@@ -107,6 +107,8 @@ h1,h2,h3{font-family:Poppins,Inter,sans-serif;font-weight:600;letter-spacing:-.0
 .stats{display:flex;gap:44px;margin-top:40px;flex-wrap:wrap}
 .stats b{display:block;font:600 44px/1 Poppins,sans-serif;color:#fff}
 .stats span{font-size:13px;color:#cfe6ec;letter-spacing:.04em}
+.crewc{position:absolute;right:22px;top:50%;transform:translateY(-50%);width:270px;background:#fff;border-radius:22px;overflow:hidden;color:var(--ink);text-decoration:none;box-shadow:0 24px 60px rgba(0,0,0,.35);transition:transform .3s}.crewc:hover{transform:translateY(-52%)}.crewc img{width:100%;height:300px;object-fit:cover;object-position:50% 20%}.crewc span{display:block;padding:16px 18px;font-size:13.5px;color:var(--muted)}.crewc b{display:block;font:600 19px/1.2 Poppins,sans-serif;color:var(--ink);margin-bottom:2px}
+@media(max-width:1100px){.crewc{position:static;transform:none;display:flex;width:auto;max-width:460px;margin:32px 0 0;align-items:center}.crewc:hover{transform:none}.crewc img{width:130px;height:150px;flex:0 0 auto}}
 /* stacked tour panels */
 .stack-h{background:var(--deep);color:#fff;padding:110px 0 60px}
 .stack-h h2{color:#fff;font-size:clamp(36px,5.6vw,76px)}
@@ -332,6 +334,7 @@ footer .fl{display:inline-flex;align-items:center;gap:14px;margin-bottom:18px;te
   <p class="lead">We run a tight ship but a loose tour.</p>
   <p>Welcome to Hervey Bay Eco Marine Tours, a family-owned business dedicated to protecting our beloved ocean. We're passionate about sharing our knowledge with others and believe that learning from the Butchulla people is the best way to understand nature. We like to keep things relaxed on our tours, but we run a tight ship to ensure your safety.</p>
   <p>Our ecotours offer a unique opportunity to explore the Great Sandy Straits and connect with nature. Join us for a fun-filled day of island hopping, snorkelling from the islands, and searching for marine wildlife. If you're looking for more things to do in Hervey Bay, check out our tours, where you'll find a variety of options. We're proud to support our local community and can't wait to share our love of the ocean with you.</p>
+  <a class="crewc" href="https://www.herveybayecomarinetours.com.au/crew"><img src="crew.webp" alt="A crew member in the Hervey Bay Eco Marine Tours shirt on the beach" loading="lazy" width="540" height="720"><span><b>Meet the crew</b>The family behind the Milbi →</span></a>
   <div class="stats"><div><b>6</b><span>years Best of Qld Experience</span></div><div><b>4.7★</b><span>265 Tripadvisor reviews</span></div><div><b>100%</b><span>wheelchair accessible vessel</span></div></div>
  </div>
 </section>
@@ -426,7 +429,7 @@ footer .fl{display:inline-flex;align-items:center;gap:14px;margin-bottom:18px;te
   <figure><img src="h1.webp" alt="A couple on the Milbi deck at sunset" loading="lazy" width="546" height="640"></figure>
   <figure><img src="h3.webp" alt="A rainbow bee-eater on a branch" loading="lazy" width="295" height="640"></figure>
   <figure><img src="h2.webp" alt="Sunset at Urangan Pier" loading="lazy" width="480" height="640"></figure>
-  <figure><img src="h4.webp" alt="A pied oystercatcher on the shore" loading="lazy" width="620" height="415"></figure>
+  <figure><img src="h4.webp" alt="A pied oystercatcher on the shore" loading="lazy" width="620" height="415"></figure><figure><img src="n1.webp" alt="Dolphins at the surface beside the boat" loading="lazy" width="480" height="640"></figure><figure><img src="n5.webp" alt="A guest jumping into the clear water" loading="lazy" width="467" height="640"></figure><figure><img src="n2.webp" alt="Dolphins swimming under the Milbi" loading="lazy" width="547" height="640"></figure><figure><img src="n7.webp" alt="A guest on the sandbank beach" loading="lazy" width="440" height="640"></figure><figure><img src="n3.webp" alt="Sunset from the deck of the Milbi" loading="lazy" width="960" height="640"></figure><figure><img src="n4.webp" alt="Sunset over the Urangan marina" loading="lazy" width="480" height="640"></figure>
   <figure><img src="g0.webp" alt="Guests on the sandbank with the Milbi behind" loading="lazy" width="620" height="349"></figure>
   <figure><img src="g1.webp" alt="Guests on the Milbi's deck" loading="lazy" width="620" height="755"></figure>
   <figure><img src="g3.webp" alt="A snorkeller giving the OK sign underwater" loading="lazy" width="620" height="349"></figure>
