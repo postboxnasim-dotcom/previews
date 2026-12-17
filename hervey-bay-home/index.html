@@ -34,7 +34,7 @@ h1,h2,h3{font-family:Poppins,Inter,sans-serif;font-weight:600;color:var(--ink);l
 /* hero */
 .hero{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
 .hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,45,.05) 30%,rgba(10,30,45,.72))}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,30,45,.72) 0%,rgba(10,30,45,.45) 45%,rgba(10,30,45,0) 75%),linear-gradient(180deg,rgba(10,30,45,0) 50%,rgba(10,30,45,.55))}@media(max-width:640px){.hero:after{background:linear-gradient(180deg,rgba(10,30,45,.15) 10%,rgba(10,30,45,.82) 60%)}}
 .hero .w{position:relative;z-index:2;padding-bottom:56px;width:100%}
 .hero .eb{color:#bfeaf3}
 .hero h1{color:#fff;font-size:52px;max-width:760px}
@@ -93,7 +93,7 @@ section{padding:76px 0}
 .vg b{display:block;color:#fff;margin-bottom:6px}.vg a{color:#bfeaf3}
 footer{background:#0f2a3c;color:#9fb6c4;font-size:13.5px;padding:26px 0}
 footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer a{color:#cfe4ec}
-@media(max-width:900px){.grid,.rv,.more,.vg{grid-template-columns:1fr 1fr}.why .grid{grid-template-columns:1fr 1fr}.story{grid-template-columns:1fr}.hb-nav{display:none}}
+@media(max-width:900px){.hb-in .btn{margin-left:auto}.grid,.rv,.more,.vg{grid-template-columns:1fr 1fr}.why .grid{grid-template-columns:1fr 1fr}.story{grid-template-columns:1fr}.hb-nav{display:none}}
 @media(max-width:640px){.grid,.rv,.more,.vg,.why .grid{grid-template-columns:1fr}.hero{min-height:520px}.hero h1{font-size:34px}.hero p{font-size:16px}.hd{display:block}.hd h2,.story h2,.visit h2{font-size:28px}section{padding:56px 0}.hb-in img{height:44px}.hb-in{padding:6px 14px}}
 </style>
 </head>
@@ -120,9 +120,9 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}foo
 </ul></div>
 
 <section id="tours"><div class="w">
-<div class="hd"><div><div class="eb">Our tours</div><h2>Explore the Great Sandy Strait</h2><p>Every tour departs from Fisherman's Wharf Marina, Urangan. Small groups, a friendly crew, and live availability on every page.</p></div></div>
+<div class="hd"><div><div class="eb">Our tours</div><h2>Explore the Great Sandy Strait</h2><p>Our cruises depart from Fisherman's Wharf Marina, Urangan, with small groups and a friendly crew.</p></div></div>
 <div class="grid">
-<a class="card" href="../hervey-bay-turtle-discovery/" style="text-decoration:none;color:inherit"><div class="im"><img src="turtle.webp" width="800" height="533" loading="lazy" alt="Two sea turtles surfacing"><span class="tag">Most popular</span></div><div class="bd"><h3>Turtle Discovery</h3><div class="meta">3 hours · times follow the tides</div><p>Spot turtles and dolphins through the glass bottom, then step ashore a remote island to swim, snorkel or relax.</p><div class="ft"><div class="price">From<b>A$119</b></div><span class="btn sm">View tour</span></div></div></a>
+<a class="card" href="../hervey-bay-turtle-discovery/" style="text-decoration:none;color:inherit"><div class="im"><img src="turtle.webp" width="800" height="533" loading="lazy" alt="Two sea turtles surfacing"><span class="tag">★ 4.6 · 127 reviews</span></div><div class="bd"><h3>Turtle Discovery</h3><div class="meta">3 hours · times follow the tides</div><p>Spot turtles and dolphins through the glass bottom, then step ashore a remote island to swim, snorkel or relax.</p><div class="ft"><div class="price">From<b>A$119</b></div><span class="btn sm">View tour</span></div></div></a>
 <a class="card" href="../hervey-bay-milbi-sunset/" style="text-decoration:none;color:inherit"><div class="im"><img src="sunset.webp" width="800" height="533" loading="lazy" alt="The Milbi on the beach at sunset"></div><div class="bd"><h3>Milbi Sunset Cruise</h3><div class="meta">1.5 hours · 4:30pm winter, 5:00pm summer</div><p>Sunset over Urangan Pier with fresh local king prawns and a grazing platter, and coral viewing when the tide allows.</p><div class="ft"><div class="price">From<b>A$95</b></div><span class="btn sm">View tour</span></div></div></a>
 <a class="card" href="https://www.herveybayecomarinetours.com.au/pelican-bank-tour" style="text-decoration:none;color:inherit"><div class="im"><img src="pelican.webp" width="800" height="600" loading="lazy" alt="Clear water over the white sand of Pelican Banks"></div><div class="bd"><h3>Pelican Bank Tour</h3><div class="meta">4 hours · 1:00pm to 5:00pm</div><p>Shallow, crystal-clear water and white silica sand at Buallum Nyia, just off K'gari. Perfect for families and couples.</p><div class="ft"><div class="price">From<b>A$99</b></div><span class="btn sm">View tour</span></div></div></a>
 <a class="card" href="https://www.herveybayecomarinetours.com.au/cultural-walking-tour" style="text-decoration:none;color:inherit"><div class="im"><img src="cultural.webp" width="800" height="533" loading="lazy" alt="A Butchulla guide on the Djinang cultural walk"></div><div class="bd"><h3>Djinang Cultural Walking Tour</h3><div class="meta">90 minutes · on foot</div><p>Walk Country with a Butchulla guide: gathering places, bush tucker, traditional medicine and Dreamtime stories.</p><div class="ft"><div class="price">From<b>A$59</b></div><span class="btn sm">View tour</span></div></div></a>
