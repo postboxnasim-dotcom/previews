@@ -885,11 +885,11 @@ var M=new Date().toLocaleString('en-GB',{month:'long',year:'numeric'});
 var SK='<div class="fh-sk" aria-hidden="true"><div class="hd">Choose a date<span>'+M+'</span></div><div class="g"><b>Mo</b><b>Tu</b><b>We</b><b>Th</b><b>Fr</b><b>Sa</b><b>Su</b>'+new Array(36).join('<i></i>')+'</div><div class="ft">Loading live availability…</div></div>';
 [].forEach.call(document.querySelectorAll('.fh-cal'),function(d){d.innerHTML=SK});
 function pick(){var c=document.querySelectorAll('.fh-cal');for(var i=0;i<c.length;i++)if(c[i].offsetParent)return c[i];return c[0]}
-function start(){if(started)return;started=1;host=pick();[].forEach.call(document.querySelectorAll('.fh-cal'),function(c){if(c!==host)c.remove()});
+function start(){if(started)return;started=1;host=pick();[].forEach.call(document.querySelectorAll('.fh-cal'),function(c){if(c!==host)c.innerHTML=''});
 var ow=document.write;document.write=function(h){host.insertAdjacentHTML('beforeend',h)};var s=document.createElement('script');s.src=SRC;
 s.onload=s.onerror=function(){document.write=ow;var f=host.querySelector('iframe');if(f){f.title='Whale Watching Trip availability calendar';f.addEventListener('load',function(){setTimeout(function(){host.classList.add('ready')},250)})}else host.classList.add('ready')};document.body.appendChild(s)}
 document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-tb-open="booking"]');if(!t)return;e.preventDefault();e.stopImmediatePropagation();start();
-host.scrollIntoView({behavior:'smooth',block:'center'});host.classList.remove('flash');void host.offsetWidth;host.classList.add('flash')},true);
+var hh=pick()||host;hh.scrollIntoView({behavior:'smooth',block:'center'});hh.classList.remove('flash');void hh.offsetWidth;hh.classList.add('flash')},true);
 ['scroll','pointerdown','keydown','mousemove','touchstart'].forEach(function(n){addEventListener(n,start,{once:true,passive:true})});
 function io(){var c=pick();if(!c)return;if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){o.disconnect();start()}},{rootMargin:'300px'});o.observe(c)}else start()}if(document.readyState==='complete')io();else addEventListener('load',io);})();</script>
-</body></html>
+<script data-fh-resize-fix>(function(){var lw=innerWidth,rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){var c=document.querySelectorAll('.fh-cal'),h=null,t=null;for(var i=0;i<c.length;i++){if(c[i].querySelector('iframe'))h=c[i];if(c[i].offsetParent&&!t)t=c[i]}if(!h)return;var f=h.querySelector('iframe');if(t&&t!==h){var src=f.src;t.innerHTML='';while(h.firstChild)t.appendChild(h.firstChild);t.classList.add('ready');h.innerHTML='';var nf=t.querySelector('iframe');if(nf)nf.src=src;lw=innerWidth}else if(Math.abs(innerWidth-lw)>120){f.src=f.src;lw=innerWidth}},300)})})();</script></body></html>
