@@ -86,7 +86,7 @@ body.mopen{overflow:hidden}body.mopen .mbar{transform:translateY(130%)!important
 .hrow{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:34px;flex-wrap:wrap}
 .qb{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:8px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
 .qb label{display:flex;flex-direction:column;padding:4px 14px 4px 18px;font:600 11px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--aqua)}
-.qb select{appearance:none;-webkit-appearance:none;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right center;border:0;color:#fff;font:600 17px/1.3 Outfit,sans-serif;padding:6px 26px 2px 0;cursor:pointer;min-width:250px;outline:0}
+.qb select{appearance:none;-webkit-appearance:none;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='%237fd6e6' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right center;border:0;color:#fff;font:600 17px/1.3 Outfit,sans-serif;padding:6px 26px 2px 0;cursor:pointer;min-width:250px;outline:0}
 .qb select option{color:#0f3550}
 .hside{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
 .rate{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
@@ -338,6 +338,8 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:8px}
 @media(max-width:860px){.xp{padding:76px 0}.xg{grid-template-columns:1fr}.xc{aspect-ratio:1/1}.xc:after{background:linear-gradient(180deg,rgba(7,28,43,.05) 15%,rgba(7,28,43,.9) 75%)}}
 .fdots button{position:relative}.fdots button:before{content:"";position:absolute;inset:-14px -8px}
 @media(max-width:860px){.rcol{margin:0!important;padding:0 0 10px!important}.rcol .rk{scroll-snap-align:start}.rcols{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+.qb select{padding-right:34px!important;cursor:pointer}.qb label:after{content:"Tap to see all our tours";display:block;margin-top:6px;font:500 11.5px/1 Inter,sans-serif;letter-spacing:.02em;text-transform:none;color:#cfe8ee}
+@media(max-width:700px){.hero{height:auto!important;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end}.hc{position:relative!important;inset:auto!important;padding-top:calc(var(--hh,80px) + 34px)}.hc .eb{font-size:11px;letter-spacing:.14em;line-height:1.4;align-items:flex-start}}
 
 body.solid .hd{background:rgba(7,28,43,.92)}
 .ph{position:relative;min-height:min(62vh,560px);display:flex;align-items:flex-end;color:#fff;background:var(--deep);overflow:hidden}
