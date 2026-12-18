@@ -452,7 +452,7 @@ var mt=d.getElementById('mtg'),ms=d.getElementById('msub');mt.addEventListener('
 var els=d.querySelectorAll('.rv');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'});[].forEach.call(els,function(e){io.observe(e)})}else[].forEach.call(els,function(e){e.classList.add('in')});
 var p=d.getElementById('bkp'),fr=p&&p.querySelector('iframe'),bt=p&&p.querySelector('.bkt');
 function bkc(){if(!p||!p.classList.contains('on'))return;p.classList.remove('on');d.body.classList.remove('bkon');setTimeout(function(){fr.src='about:blank'},300)}
-d.addEventListener('click',function(e){var a=e.target.closest('[data-bk]');if(a&&p){e.preventDefault();bt.textContent=a.getAttribute('data-name');fr.src=a.getAttribute('data-bk');p.classList.add('on');d.body.classList.add('bkon')}if(e.target.closest('.bkx')||e.target===p)bkc()});
+d.addEventListener('click',function(e){var a=e.target.closest('[data-bk]');if(a&&p){e.preventDefault();bt.textContent=a.getAttribute('data-name');fr.src=(innerWidth<600&&a.getAttribute('data-bkm'))||a.getAttribute('data-bk');p.classList.add('on');d.body.classList.add('bkon')}if(e.target.closest('.bkx')||e.target===p)bkc()});
 var q=d.getElementById('enq');if(q)q.addEventListener('submit',function(e){e.preventDefault();var f=q.elements,s='Enquiry from '+f.n.value,bd='Name: '+f.n.value+'\nEmail: '+f.e.value+'\nPhone: '+f.p.value+'\n\n'+f.m.value;location.href='mailto:info@hvbecomarine.com.au?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(bd)});
 onS()})();</script>
 </body>
