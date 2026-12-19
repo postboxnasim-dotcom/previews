@@ -16,13 +16,13 @@
 <link rel="preload" as="image" href="8d0ea3ffb5ba-m.webp" media="(max-width:700px)" fetchpriority="high">
 <link rel="preload" as="image" href="8d0ea3ffb5ba.webp" media="(min-width:701px)" fetchpriority="high">
 <style>
-@font-face{font-family:Outfit;src:url(/hervey-bay-v2/outfit-400.woff2) format("woff2");font-weight:400;font-display:optional}
-@font-face{font-family:Outfit;src:url(/hervey-bay-v2/outfit-600.woff2) format("woff2");font-weight:600;font-display:optional}
-@font-face{font-family:Outfit;src:url(/hervey-bay-v2/outfit-700.woff2) format("woff2");font-weight:700;font-display:optional}
-@font-face{font-family:Outfit;src:url(/hervey-bay-v2/outfit-800.woff2) format("woff2");font-weight:800;font-display:optional}
-@font-face{font-family:Inter;src:url(/hervey-bay-v2/inter-400.woff2) format("woff2");font-weight:400;font-display:optional}
-@font-face{font-family:Inter;src:url(/hervey-bay-v2/inter-600.woff2) format("woff2");font-weight:600;font-display:optional}
-@font-face{font-family:Inter;src:url(/hervey-bay-v2/inter-700.woff2) format("woff2");font-weight:700;font-display:optional}
+@font-face{font-family:Outfit;src:url(/hervey-bay-v2/outfit-400.woff2) format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:Outfit;src:url(/hervey-bay-v2/outfit-600.woff2) format("woff2");font-weight:600;font-display:block}
+@font-face{font-family:Outfit;src:url(/hervey-bay-v2/outfit-700.woff2) format("woff2");font-weight:700;font-display:block}
+@font-face{font-family:Outfit;src:url(/hervey-bay-v2/outfit-800.woff2) format("woff2");font-weight:800;font-display:block}
+@font-face{font-family:Inter;src:url(/hervey-bay-v2/inter-400.woff2) format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:Inter;src:url(/hervey-bay-v2/inter-600.woff2) format("woff2");font-weight:600;font-display:block}
+@font-face{font-family:Inter;src:url(/hervey-bay-v2/inter-700.woff2) format("woff2");font-weight:700;font-display:block}
 :root{--deep:#071c2b;--ink:#0f3550;--teal:#0f7e8e;--aqua:#7fd6e6;--sand:#f4efe6;--coral:#c7372c;--muted:#4b5563;--line:#e5ded0;--glass:rgba(9,30,46,.42)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font:400 16px/1.65 Inter,system-ui,sans-serif;color:#1d2a33;background:#fff;overflow-x:hidden}
@@ -342,6 +342,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:8px}
 @media(max-width:860px){.rcol{margin:0!important;padding:0 0 10px!important}.rcol .rk{scroll-snap-align:start}.rcols{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
 .qb select{padding-right:34px!important;cursor:pointer}.qb label:after{content:"Tap to see all our tours";display:block;margin-top:6px;font:500 11.5px/1 Inter,sans-serif;letter-spacing:.02em;text-transform:none;color:#cfe8ee}
 @media(max-width:700px){.hero{height:auto!important;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end}.hc{position:relative!important;inset:auto!important;padding-top:calc(var(--hh,80px) + 34px)}.hc .eb{font-size:11px;letter-spacing:.14em;line-height:1.4;align-items:flex-start}}
+.mbar{justify-content:flex-end;left:auto!important}
 
 body.solid .hd{background:rgba(7,28,43,.92)}
 .ph{position:relative;min-height:min(62vh,560px);display:flex;align-items:flex-end;color:#fff;background:var(--deep);overflow:hidden}
@@ -441,10 +442,10 @@ form.ef{display:grid;gap:14px;background:#fff;border:1px solid #e3eaee;border-ra
    <div><h3>Explore</h3><ul><li><a href="/hb-all-tours/">All tours</a></li><li><a href="/hb-about/">About &amp; crew</a></li><li><a href="/hb-reviews/">Reviews</a></li><li><a href="/hb-butchulla/">Butchulla Lore</a></li><li><a href="/hb-blog/">Blog</a></li><li><a href="/hb-contact/">Contact / FAQs</a></li></ul></div>
    <div><h3>Ready to sail?</h3><p style="margin:0 0 14px">Pick a tour and a date, and book online.</p><a class="btn sm" href="/hb-all-tours/">Book a tour</a></div>
   </div>
-  <div class="fb"><span>© Hervey Bay Eco Marine Tours · ABN 68 698 670 987</span><span><a href="/hb-privacy/">Privacy policy</a> · <a href="https://herveybayecomarinetours.rezdy.com/">Book now</a></span></div>
+  <div class="fb"><span>© Hervey Bay Eco Marine Tours · ABN 68 698 670 987</span><span><a href="/hb-privacy/">Privacy policy</a></span></div>
  </div>
 </footer>
-<div class="mbar" id="mb"><a class="btn call" href="tel:+61741256888" aria-label="Call us">Call</a><a class="btn wa" href="https://wa.me/61408712435" aria-label="WhatsApp us"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a><a class="btn" href="/hb-all-tours/">Book a tour</a></div>
+<div class="mbar" id="mb"><a class="btn call" href="tel:+61741256888" aria-label="Call us">Call</a><a class="btn wa" href="https://wa.me/61408712435" aria-label="WhatsApp us"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></div>
 <div class="bkp" id="bkp" role="dialog" aria-modal="true" aria-label="Book this tour"><div class="bkb"><div class="bkh"><span class="bkt"></span><button type="button" class="bkx" aria-label="Close">×</button></div><iframe title="Booking calendar" loading="lazy"></iframe></div></div><script>(function(){var d=document,h=d.getElementById('hd'),mb=d.getElementById('mb'),t=0;
 function onS(){var y=scrollY;h.classList.toggle('on',y>40||d.body.classList.contains('mopen')||d.body.classList.contains('solid'));if(mb)mb.classList.toggle('on',y>innerHeight*.5);t=0}
 addEventListener('scroll',function(){if(!t){t=1;requestAnimationFrame(onS)}},{passive:true});
