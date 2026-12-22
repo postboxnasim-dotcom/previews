@@ -4,167 +4,190 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About Us | Victoria Harbour Cruises, Victoria BC</title>
-<meta name="description" content="Victoria Harbour Cruises is run by the team behind Vancity Cruises, bringing our popular Vancouver sightseeing tours to Victoria.">
+<meta name="description" content="Victoria Harbour Cruises is run by the team behind Vancity Cruises, bringing popular Vancouver sightseeing tours to Victoria.">
 <link rel="icon" href="../favicon.png"><meta name="robots" content="noindex">
-<link rel="preload" href="../source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../source-sans-3-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../poppins-h700.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:'SS3 Fallback';src:local('Arial');size-adjust:91%;ascent-override:100%;descent-override:28%;line-gap-override:0%}
+<link rel="preload" href="../source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../poppins-h700.woff2" as="font" type="font/woff2" crossorigin>
+
+<style>
+@font-face{font-family:'SS3 Fallback';src:local('Arial');size-adjust:91%;ascent-override:100%;descent-override:28%;line-gap-override:0%}
 @font-face{font-family:'Poppins';src:url(../poppins-h700.woff2) format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:'Source Sans 3';src:url(../source-sans-3-400.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Source Sans 3';src:url(../source-sans-3-600.woff2) format('woff2');font-weight:600;font-display:swap}
 @font-face{font-family:'Source Sans 3';src:url(../source-sans-3-700.woff2) format('woff2');font-weight:700;font-display:swap}
-:root{--navy:#14275e;--navy2:#1a3c78;--red:#b30505;--ink:#2d2e32;--muted:#59606b;--line:#e3e6ea;--soft:#f5f7fb;--blush:#faf0f0;--r:10px;--font:'Source Sans 3','SS3 Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;--head:'Poppins',var(--font)}
-*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0f2a5c;--navy2:#1a3c78;--deep:#0a1d42;--red:#c8102e;--ink:#1d2433;--muted:#5a6475;--line:#e3e8f0;--ice:#f3f6fb;--font:'Source Sans 3','SS3 Fallback',system-ui,sans-serif;--head:'Poppins',var(--font)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
 body{font:400 17px/1.6 var(--font);color:var(--ink);background:#fff}
-img{display:block;max-width:100%}
-a{color:inherit}
-.w{max-width:1180px;margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.15;color:var(--navy)}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:var(--r);font-size:16px;border:0;cursor:pointer}
-.btn:hover{background:#930404}
-.btn.ghost{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
-.eyebrow{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;letter-spacing:-.02em;color:var(--navy)}
+.mark{display:inline-flex;align-items:center;gap:10px;font:700 12.5px var(--font);letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.mark:before{content:"";width:24px;height:6px;background:linear-gradient(90deg,var(--red) 0 25%,transparent 25% 75%,var(--red) 75%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:999px;font-size:16px;transition:transform .2s,background .2s;box-shadow:0 10px 24px rgba(200,16,46,.25)}
+.btn:hover{background:#a50d26;transform:translateY(-1px)}
 /* header */
-.top{background:var(--navy);color:#dfe6f5;font-size:14px}
-.top .w{display:flex;justify-content:space-between;gap:16px;padding-top:7px;padding-bottom:7px}
-.top a{text-decoration:none}
-header.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
-header.nav .w{display:flex;align-items:center;justify-content:space-between;height:74px}
-header.nav img{height:46px;width:auto}
-header.nav nav{display:flex;gap:26px;align-items:center;font-weight:600}
-header.nav nav a{text-decoration:none}
-header.nav nav a:hover{color:var(--red)}
-.burger{display:none;background:none;border:0;font-size:26px;color:var(--navy)}
+header.nav{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s,box-shadow .3s}
+header.nav .w{display:flex;align-items:center;justify-content:space-between;height:76px}
+header.nav .logo{height:44px;width:auto;filter:brightness(0) invert(1);transition:filter .3s}
+header.nav nav{display:flex;gap:28px;align-items:center;font-weight:600;color:#fff}
+header.nav nav a{text-decoration:none}header.nav nav a:not(.btn):hover{opacity:.75}
+header.nav .btn{padding:11px 20px;box-shadow:none}
+header.nav.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+header.nav.solid .logo{filter:none}header.nav.solid nav{color:var(--ink)}
+.burger{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}header.nav.solid .burger{color:var(--navy)}
 /* hero */
-.hero{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff}
-.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,55,.05) 30%,rgba(10,22,55,.78))}
-.hero .w{position:relative;z-index:1;padding-bottom:56px;width:100%}
-.hero h1{color:#fff;font-size:clamp(34px,5vw,58px);max-width:760px}
-.hero p{font-size:20px;max-width:620px;margin:14px 0 24px;color:#eef2fb}
-.rate{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:7px 14px;border-radius:99px;font-weight:600;margin-bottom:18px}
-.rate b{color:#ffd166;letter-spacing:2px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero .btn.ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
-/* season */
-.season{background:var(--blush);border-bottom:1px solid #f0dada}
-.season .w{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
-.season p{font-size:17px}.season b{color:var(--red)}
-.season a{font-weight:700;color:var(--red)}
-/* sections */
-section.s{padding:78px 0}
-.s-head{max-width:700px;margin-bottom:34px}
-.s-head h2{font-size:clamp(28px,3.4vw,40px);margin:8px 0 12px}
-.s-head p{color:var(--muted);font-size:18px}
-/* tours */
-.tours{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.tour{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
-.tour img{aspect-ratio:16/10;object-fit:cover;width:100%;height:auto}
-.tour .b{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
-.tour h3{font-size:23px}
-.tag{display:inline-block;font-size:13px;font-weight:700;background:var(--soft);color:var(--navy2);padding:4px 10px;border-radius:99px;margin-right:6px}
-.tour ul{list-style:none;display:grid;gap:6px;color:var(--muted)}
-.tour li:before{content:"✓";color:var(--red);font-weight:700;margin-right:8px}
-.tour .f{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;border-top:1px solid var(--line)}
-.price{font-size:14px;color:var(--muted)}.price b{display:block;font:700 24px var(--head);color:var(--navy)}
-/* route */
-.route{background:var(--soft)}
-.stops{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.stop{background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
-.stop img{aspect-ratio:3/2!important;object-fit:cover;width:100%;height:auto}
-.stop div{padding:16px 18px}
-.stop h3{font-size:18px;margin-bottom:4px}
-.stop p{font-size:15px;color:var(--muted)}
-.stop .n{font:700 13px var(--head);color:var(--red)}
-/* why */
-.why{display:grid;grid-template-columns:1.05fr 1fr;gap:54px;align-items:center}
-.why img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
-.cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
-.cmp div{border:1px solid var(--line);border-radius:10px;padding:14px;font-size:15px;color:var(--muted)}
-.cmp div b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
-.cmp .us{border:2px solid var(--red);background:var(--blush)}
-.cmp .us b{color:var(--red)}
-.feat{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin-bottom:26px}
-.feat li{padding-left:26px;position:relative;font-size:16px}
-.feat li:before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:700}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden;background:var(--deep)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;animation:kb 26s ease-out both}
+@keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,29,66,.55) 0%,rgba(10,29,66,0) 28%,rgba(10,29,66,.35) 45%,rgba(10,29,66,.93) 100%)}
+.hero .w{position:relative;z-index:1;width:100%;padding-bottom:34px}
+.hero .kick{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);padding:7px 14px;border-radius:99px;font-weight:600;font-size:15px}
+.hero .kick b{color:#fbbc04;letter-spacing:1px}
+.hero h1{color:#fff;font-size:clamp(42px,7.2vw,96px);margin:18px 0 14px;max-width:900px}
+.hero p.lead{font-size:clamp(18px,1.6vw,21px);max-width:560px;color:#e3e9f6}
+.book{margin-top:30px;display:grid;grid-template-columns:1fr 1fr auto;gap:10px;background:rgba(255,255,255,.12);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:10px;max-width:880px}
+.opt{display:flex;flex-direction:column;gap:2px;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.08);text-decoration:none;color:#fff;transition:background .2s}
+.opt:hover{background:rgba(255,255,255,.18)}
+.opt small{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#b9c7e6;font-weight:700}
+.opt b{font:700 18px var(--head)}.opt span{font-size:14.5px;color:#dde5f5}
+.book .btn{align-self:stretch;border-radius:14px;padding:0 28px}
+/* facts strip */
+.strip{background:var(--navy);color:#dfe6f5;overflow:hidden;white-space:nowrap;border-top:1px solid rgba(255,255,255,.08)}
+.strip .t{display:inline-flex;gap:46px;padding:18px 0;animation:mq 38s linear infinite;font-weight:600}
+.strip .t span:before{content:"";display:inline-block;width:14px;height:4px;margin-right:14px;vertical-align:middle;background:linear-gradient(90deg,var(--red) 0 25%,transparent 25% 75%,var(--red) 75%)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section.s{padding:110px 0}
+.sh{max-width:720px;margin-bottom:44px}.sh h2{font-size:clamp(34px,4.6vw,56px);margin:14px 0 14px}.sh p{color:var(--muted);font-size:19px}
+/* choose */
+.choose{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.c-opt{position:relative;border-radius:24px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;color:#fff;text-decoration:none;isolation:isolate}
+.c-opt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.c-opt:hover img{transform:scale(1.05)}
+.c-opt:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,29,66,0) 30%,rgba(10,29,66,.92))}
+.c-opt .b{padding:28px;width:100%}
+.c-opt .tag{display:inline-block;background:#fff;color:var(--navy);font-weight:700;font-size:13px;padding:5px 12px;border-radius:99px;margin-bottom:12px}
+.c-opt h3{color:#fff;font-size:30px;margin-bottom:8px}.c-opt p{color:#dbe3f3;max-width:420px}
+.c-opt .row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2)}
+.c-opt .row span{font-size:14px;color:#b9c7e6}.c-opt .row b{display:block;font:700 26px var(--head);color:#fff}
+.c-opt .go{background:var(--red);border-radius:99px;padding:11px 18px;font-weight:700;white-space:nowrap}
+.note{margin-top:18px;color:var(--muted);font-size:15px}
 /* reviews */
-.revs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.rev{border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}
-.rev .st{color:#e0a100;letter-spacing:2px}
-.rev p{font-size:15.5px}
-.rev small{color:var(--muted);font-weight:600;margin-top:auto}
-.rev-sum{display:flex;align-items:center;gap:16px;margin-bottom:26px}
-.rev-sum b{font:700 44px var(--head);color:var(--navy)}
+.rvs{background:var(--ice)}
 /* meet */
-.meet{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
-.meet .card{background:var(--navy);color:#e6ecf8;border-radius:14px;padding:34px}
-.meet .card h2{color:#fff;font-size:30px;margin:8px 0 14px}
-.meet .card .eyebrow{color:#ff9b9b}
-.meet dd{overflow-wrap:anywhere}.meet dl{display:grid;gap:14px;margin-top:18px}
-.meet dt{font-weight:700;color:#fff}
-.meet iframe{width:100%;height:100%;min-height:320px;border:0;border-radius:14px}
+.meet{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.meet .b{padding:44px}.meet h2{font-size:clamp(30px,3.4vw,42px);margin:14px 0 14px}
+.meet dl{display:grid;gap:18px;margin-top:26px}.meet dt{font-weight:700;color:var(--navy)}.meet dd{color:var(--muted)}
+.meet iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
 /* faq */
-details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:700;font-size:18px;color:var(--navy);list-style:none;display:flex;justify-content:space-between}
-summary:after{content:"+";color:var(--red);font-size:22px}
-details[open] summary:after{content:"–"}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:0 46px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--red);font-size:24px;line-height:1}details[open] summary:after{content:"–"}
 details p{margin-top:10px;color:var(--muted)}
-/* cta + footer */
-.cta{background:var(--red);color:#fff;text-align:center;padding:60px 0}
-.cta h2{color:#fff;font-size:34px}
-.cta p{margin:10px 0 22px;color:#ffe3e3}
-.cta .btn{background:#fff;color:var(--red)}
-footer{background:#0e1b45;color:#b9c4e0;padding:54px 0 26px;font-size:15px}
-footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
-footer .fh{color:#fff;font-family:var(--head);font-size:15px;margin-bottom:12px}
-footer a{text-decoration:none;display:block;margin:5px 0}
-footer a:hover{color:#fff}
-footer .logo{background:#fff;border-radius:10px;padding:10px 14px;display:inline-block;margin-bottom:14px}
-footer .logo img{height:40px;width:auto}
-footer .dgv{width:120px;height:auto;background:#fff;border-radius:8px;padding:6px;margin-top:10px}
-footer .base{border-top:1px solid #24336a;margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px}
-/* mobile */
+/* final */
+.final{position:relative;padding:150px 0;color:#fff;text-align:center;overflow:hidden;background:var(--deep)}
+.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.final .w{position:relative}.final h2{color:#fff;font-size:clamp(38px,5.5vw,72px);max-width:860px;margin:16px auto 16px}
+.final p{color:#dbe3f3;font-size:19px;margin-bottom:30px}
+/* footer */
+footer{background:linear-gradient(180deg,#0f2a5c,#0a1d42);color:#b8c4de;font-size:15px;position:relative}
+footer:before{content:"";display:block;height:6px;background:linear-gradient(90deg,var(--red) 0 25%,#fff 25% 75%,var(--red) 75%)}
+footer .g{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px;padding:64px 0 30px}
+footer .fl{height:46px;width:auto;filter:brightness(0) invert(1);margin-bottom:18px}
+footer .fh{color:#fff;font:700 15px var(--head);margin-bottom:12px}
+footer a{text-decoration:none;display:block;margin:6px 0}footer a:hover{color:#fff}
+footer .dgv{width:120px;height:auto;margin-top:16px;opacity:.9;filter:brightness(0) invert(1)}
+footer .base{border-top:1px solid rgba(255,255,255,.12);padding:20px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px}
+.rise{transform:translateY(30px);transition:transform 1s cubic-bezier(.2,.7,.2,1)}.rise.show{transform:none}
 .mbar{display:none}
+/* voyage */
+.voy{display:grid;grid-template-columns:1.1fr 1fr;gap:0;background:#0f2a5c;color:#e6ecf8;position:relative}
+.voy-chart{position:sticky;top:74px;height:calc(100vh - 74px);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.voy-chart svg{width:100%;height:100%}
+.voy-chart .land{font:700 15px var(--head);fill:#9aa9c4;letter-spacing:.3em}.voy-chart .small{font-size:11px}.voy-chart .sea-t{font:600 11px var(--font);fill:rgba(255,255,255,.35);letter-spacing:.4em}
+.drift{animation:drift 14s linear infinite}@keyframes drift{to{transform:translateX(-46px)}}
+.ping{animation:ping 2.4s ease-out infinite;transform-origin:center}@keyframes ping{from{opacity:.9;transform:scale(.4)}to{opacity:0;transform:scale(1.4)}}
+.pins circle{fill:#0f2a5c;stroke:#fff;stroke-width:2;transition:fill .4s}.pins circle.on{fill:#ff5a4f}
+.pins text{font:700 9px var(--head);fill:#fff;opacity:.55;transition:opacity .4s}.pins text.on{opacity:1}
+.voy-meta{position:absolute;left:28px;bottom:28px;background:rgba(10,22,55,.72);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 18px;min-width:230px}
+.voy-meta span{font:700 12px var(--head);color:#ff8a82;letter-spacing:.14em}.voy-meta b{display:block;font:700 20px var(--head);color:#fff;margin:3px 0}.voy-meta small{color:#b9c6e2;font-size:14px}
+.voy-stops{padding:12vh 7% 14vh;display:flex;flex-direction:column;gap:22vh}
+.voy-intro h2{color:#fff;font-size:clamp(30px,3.6vw,44px);margin:10px 0 14px}.voy-intro p{color:#b9c6e2;font-size:19px}.voy .eyebrow{color:#ff8a82}
+.vstop{background:#fff;color:var(--ink);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.25);transform:translateY(46px) scale(.96);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.vstop.in{opacity:1;transform:none}
+.vstop img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;transition:transform 6s ease-out}.vstop.in img{transform:scale(1.04)}
+.vstop div{padding:22px 24px}.vstop .n{font:700 12px var(--head);color:var(--red);letter-spacing:.1em;text-transform:uppercase}.vstop h3{font-size:24px;margin:6px 0 8px}.vstop p{color:var(--muted)}
+.voy-note{color:#9fb0d0;font-size:15px;margin-top:-14vh}
+@media(max-width:900px){
+ .voy{grid-template-columns:1fr}
+ .voy-chart{top:74px;height:42vh;z-index:2;border-bottom:1px solid rgba(255,255,255,.12);background:#0f2a5c}
+ .voy-meta{left:12px;bottom:12px;padding:10px 14px;min-width:0}.voy-meta b{font-size:16px}
+ .voy-stops{padding:6vh 18px 10vh;gap:10vh}
+ .voy-note{margin-top:-5vh}
+}
+.gr{background:#fff;border:1px solid #dadce0;border-radius:16px;padding:26px;font-family:Arial,'Helvetica Neue',sans-serif;color:#202124}
+.gr-top{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;padding-bottom:22px;border-bottom:1px solid #e8eaed}
+.gr-brand{display:flex;align-items:center;gap:10px;font-size:20px;color:#3c4043}.gr-g{width:28px;height:28px}
+.gr-sum{display:flex;align-items:center;gap:16px}.gr-sum b{font-size:52px;font-weight:400;line-height:1;color:#202124}
+.gr-sum small{display:block;color:#5f6368;font-size:14px;margin-top:4px}
+.gr-st{display:inline-flex;gap:1px;vertical-align:middle}.gr-st svg{width:16px;height:16px;fill:#fbbc04}
+.gr-sum .gr-st svg{width:20px;height:20px}
+.gr-dist{flex:1;min-width:220px;max-width:380px;display:grid;gap:5px}
+.gr-dist div{display:grid;grid-template-columns:12px 1fr;gap:10px;align-items:center;font-size:13px;color:#3c4043}
+.gr-dist i{height:9px;border-radius:9px;background:#e8eaed;overflow:hidden;display:block}.gr-dist i b{display:block;height:100%;background:#fbbc04;border-radius:9px}
+.gr-cta{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.gr-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid #dadce0;border-radius:99px;padding:9px 16px;font-size:14px;color:#1a73e8;text-decoration:none;font-weight:700;background:#fff}
+.gr-btn:hover{background:#f1f6fe}
+.gr-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px}
+.gr-r{padding:20px 0;border-bottom:1px solid #e8eaed}
+.gr-who{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.gr-av{width:40px;height:40px;border-radius:50%;color:#fff;display:grid;place-items:center;font-size:18px;flex:none}
+.gr-who b{display:block;font-size:15px;font-weight:700;color:#202124}.gr-who small{font-size:13px;color:#5f6368}
+.gr-meta{display:flex;gap:10px;align-items:center;font-size:13px;color:#5f6368;margin-bottom:6px}
+.gr-r p{font-size:15px;line-height:1.55;color:#3c4043;margin:0}
+.gr-own{margin-top:10px;padding:10px 12px;background:#f8f9fa;border-radius:10px;font-size:14px;color:#3c4043}.gr-own b{display:block;font-size:13px;color:#202124;margin-bottom:2px}
+.gr-foot{text-align:center;padding-top:20px}
+@media(max-width:760px){.gr{padding:18px}.gr-list{grid-template-columns:1fr}.gr-cta{margin-left:0}}
+.gr-btn .gr-g{width:18px;height:18px}
 @media(max-width:900px){
  header.nav nav{display:none}.burger{display:block}
- header.nav nav.open{display:flex;position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:18px 22px;border-bottom:1px solid var(--line);gap:16px}
- .tours,.why,.meet{grid-template-columns:1fr}.stops{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr 1fr}
+ header.nav nav.open{display:flex;position:absolute;top:76px;left:0;right:0;background:#fff;color:var(--ink);flex-direction:column;align-items:flex-start;padding:20px 24px;gap:16px;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+ .book{grid-template-columns:1fr 1fr}.book .btn{grid-column:1/-1;padding:15px}
+ .choose,.meet,.faq{grid-template-columns:1fr}.c-opt{min-height:380px}
  footer .g{grid-template-columns:1fr 1fr}
- .cmp{grid-template-columns:1fr}.feat{grid-template-columns:1fr}
 }
 @media(max-width:600px){
- body{font-size:16px}.top .hide{display:none}
- .hero{min-height:520px}.hero p{font-size:17px}
- section.s{padding:56px 0}.stops,.revs{grid-template-columns:1fr}
- .hero .ctas .ghost{display:none}
+ body{font-size:16px}section.s{padding:72px 0}.meet .b{padding:28px}
+ .book{grid-template-columns:1fr}.opt{padding:10px 14px}
  .mbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
- .mbar .btn{flex:1;justify-content:center}
- body{padding-bottom:74px}
- footer .g{grid-template-columns:1fr}
+ .mbar .btn{flex:1}.mbar small{display:block;font-size:13px;color:var(--muted)}.mbar b{font:700 20px var(--head);color:var(--navy)}
+ body{padding-bottom:76px}footer .g{grid-template-columns:1fr}
 }
+section.s:not(#choose),section.final,footer{content-visibility:auto;contain-intrinsic-size:auto 800px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.vstop,.rise{transform:none}}
+.ph{background:linear-gradient(180deg,#0f2a5c,#0a1d42);color:#fff;padding:150px 0 70px;position:relative}
+.ph:after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--red) 0 25%,#fff 25% 75%,var(--red) 75%)}
+.ph h1{color:#fff;font-size:clamp(40px,6vw,72px);margin:14px 0 12px}.ph p{color:#cfd9ee;font-size:20px;max-width:640px}.ph .mark{color:#ff8a82}
+.prose p{font-size:19px;margin-bottom:18px;color:#3a4456}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}.two img{border-radius:24px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:20px;padding:28px}.card h2{font-size:20px;margin-bottom:8px}.card a{font:700 20px var(--head);color:var(--red);text-decoration:none;overflow-wrap:anywhere}.card p{color:var(--muted)}
+@media(max-width:900px){.two,.cards{grid-template-columns:1fr}.ph{padding:120px 0 54px}}
 </style>
-<style>.ph{background:var(--navy);color:#fff;padding:64px 0 54px}.ph h1{color:#fff;font-size:clamp(32px,4.4vw,48px)}.ph p{color:#d6def2;font-size:19px;margin-top:10px;max-width:700px}.crumb{font-size:14px;color:#b9c4e0;margin-bottom:10px}.crumb a{text-decoration:none}.prose{max-width:820px}.prose p{margin:0 0 16px;font-size:18px}.ct{display:grid;grid-template-columns:1fr 1fr;gap:24px}.ct .c{border:1px solid var(--line);border-radius:14px;padding:26px}.ct .c h3{margin-bottom:8px}.ct a.big{font:700 22px var(--head);color:var(--red);text-decoration:none}@media(max-width:900px){.ct{grid-template-columns:1fr}}</style></head>
+</head>
 <body>
-
-<div class="top"><div class="w"><span>Back on the water April 2027 · <a href="../victoria-sightseeing-boat-tours/"><u>2027 dates now open</u></a></span><span class="hide"><a href="tel:+16043453222">604.345.3222</a> · <a href="mailto:info@victoriaharbourcruises.com">info@victoriaharbourcruises.com</a></span></div></div>
-
-<header class="nav"><div class="w">
- <a href=".././" aria-label="Victoria Harbour Cruises home"><img src="../logo.webp" alt="Victoria Harbour Cruises" width="117" height="46"></a>
- <nav id="nav"><a href="../victoria-sightseeing-boat-tours/">Boat Tours</a><a href="../reviews/">Reviews</a><a href="../faq/">FAQs</a><a href="../about/">About</a><a href="../contact/">Contact</a><a class="btn" href="../victoria-sightseeing-boat-tours/">Book now</a></nav>
+<header class="nav solid" id="hdr"><div class="w">
+ <a href=".././" aria-label="Victoria Harbour Cruises home"><img class="logo" src="../logo-t.webp" alt="Victoria Harbour Cruises" width="240" height="83"></a>
+ <nav id="nav"><a href="#voyage">The cruise</a><a href="../reviews/">Reviews</a><a href="../faq/">FAQs</a><a href="../about/">About</a><a href="../contact/">Contact</a><a class="btn" href="../victoria-sightseeing-boat-tours/">Book now</a></nav>
  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
-</div></header>
-
-<section class="ph"><div class="w"><div class="crumb"><a href=".././">Home</a> › About</div><h1>About us</h1><p>From Vancouver's harbour to Victoria's.</p></div></section><section class="s"><div class="w why"><div class="prose"><span class="eyebrow">Our story</span><h2 style="font-size:34px;margin:8px 0 16px">Great tours, great value, first-class service</h2><p>We've been running popular sightseeing boat tours in Vancouver for a while now, and we're really excited to bring them to Victoria, the beautiful capital city of British Columbia.</p><p>We've built a great reputation by running excellent tours that are great value for money, backed by first-class customer service. I really hope you enjoy our Victoria boat cruise.</p><p style="font-weight:700;color:var(--navy)">Rod Brown<br><span style="font-weight:400;color:var(--muted)">CEO, Vancity Cruises</span></p><p><a class="btn" href="../victoria-sightseeing-boat-tours/">See our cruises</a> &nbsp; <a href="https://www.vancitycruises.com" rel="noopener" style="font-weight:700;color:var(--red)">Vancouver boat tours ↗</a></p></div><img src="../hero-720.webp" srcset="../hero-480.webp 480w, ../hero-720.webp 720w, ../hero-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Our boat in Victoria's Inner Harbour" loading="lazy" width="800" height="450"></div></section><section class="cta"><div class="w"><h2>Ready to see Victoria from the water?</h2><p>2027 dates are open. Book early for the best times.</p><a class="btn" href="../victoria-sightseeing-boat-tours/">Check availability</a></div></section>
-
-<footer><div class="w">
+</div></header><section class="ph"><div class="w"><span class="mark">About us</span><h1>From Vancouver's harbour to Victoria's.</h1><p>The team behind Vancity Cruises, now on the water in BC's capital.</p></div></section><section class="s"><div class="w two"><div class="prose"><span class="mark">Our story</span><h2 style="font-size:clamp(30px,3.6vw,44px);margin:14px 0 20px">Great tours, great value, first-class service.</h2><p>We've been running popular sightseeing boat tours in Vancouver for a while now, and we're really excited to bring them to Victoria, the beautiful capital city of British Columbia.</p><p>We've built a great reputation by running excellent tours that are great value for money, backed by first-class customer service. Our captains and crew are Transport Canada certified, and our boat is brand new and built right here in Canada.</p><p>I really hope you enjoy our Victoria boat cruise.</p><p style="font-weight:700;color:var(--navy);margin-top:26px">Rod Brown<br><span style="font-weight:400;color:var(--muted)">CEO, Vancity Cruises</span></p><p style="margin-top:24px"><a class="btn" href="../victoria-sightseeing-boat-tours/">See the cruise</a></p></div><img src="../hero-720.webp" srcset="../hero-480.webp 480w, ../hero-560.webp 560w, ../hero-720.webp 720w, ../hero-1080.webp 1080w" sizes="(max-width:900px) 92vw, 520px" alt="Our boat in Victoria's Inner Harbour" loading="lazy" width="1080" height="608"></div></section><footer><div class="w">
  <div class="g">
-  <div><span class="logo"><img src="../logo.webp" alt="Victoria Harbour Cruises" width="101" height="40"></span><p>812 Wharf Street<br>Victoria, BC V8W 1T3</p><img class="dgv" width="240" height="95" src="../dgv.webp" alt="Proud member of Destination Greater Victoria" loading="lazy"></div>
-  <div><h3 class="fh">Cruises</h3><a href="../victoria-sightseeing-boat-tours/">Inner Harbour Tour</a><a href="../victoria-sightseeing-boat-tours/">Coastline Tour</a><a href="../victoria-sightseeing-boat-tours/">Book now</a></div>
+  <div><img class="fl" src="../logo-t.webp" alt="Victoria Harbour Cruises" width="240" height="83" loading="lazy"><p>812 Wharf Street<br>Victoria, BC V8W 1T3</p><img class="dgv" src="../dgv-t.webp" alt="Proud member of Destination Greater Victoria" width="240" height="95" loading="lazy"></div>
+  <div><h3 class="fh">Cruise</h3><a href="../victoria-sightseeing-boat-tours/">Inner Harbour · 45 min</a><a href="../victoria-sightseeing-boat-tours/">Coastline · 75 min</a><a href="../victoria-sightseeing-boat-tours/">Book now</a></div>
   <div><h3 class="fh">Company</h3><a href="../about/">About</a><a href="../reviews/">Reviews</a><a href="../faq/">FAQs</a><a href="../contact/">Contact</a></div>
-  <div><h3 class="fh">Get in touch</h3><a href="tel:+16043453222">604.345.3222</a><a href="mailto:info@victoriaharbourcruises.com">info@victoriaharbourcruises.com</a><a href="https://www.vancitycruises.com" rel="noopener">Vancouver Boat Tours ↗</a></div>
+  <div><h3 class="fh">Get in touch</h3><a href="tel:+16043453222">604.345.3222</a><a href="https://wa.me/16043453222" rel="noopener">WhatsApp us</a><a href="mailto:info@victoriaharbourcruises.com">info@victoriaharbourcruises.com</a><a href="https://www.vancitycruises.com" rel="noopener">Vancouver boat tours ↗</a></div>
  </div>
  <div class="base"><span>© 2027 Victoria Harbour Cruises</span><span>Secure booking powered by Bókun</span></div>
 </div></footer>
-
-<div class="mbar"><span class="price">From<b>CA$65</b></span><a class="btn" href="../victoria-sightseeing-boat-tours/">Check availability</a></div>
+<div class="mbar"><div><small>From</small><b>CA$45</b></div><a class="btn" href="../victoria-sightseeing-boat-tours/">Check availability</a></div>
 </body>
 </html>
