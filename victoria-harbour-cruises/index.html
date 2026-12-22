@@ -589,7 +589,35 @@ html body .tb-page .tb-cta[aria-busy="true"],html body .tb-page .tb-cta[aria-bus
 .aw .tb-recenter:hover{background:#14306a!important}
 .aw .tb-recenter svg{stroke:#fff!important;color:#fff!important}
 .tb-bk-back{background:rgba(12,24,52,.55)!important}
-</style><style>.tb-q-row{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}.vhc-wa{color:#128c4b!important;font-weight:700}</style></head><body>
+</style><style>.tb-q-row{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}.vhc-wa{color:#128c4b!important;font-weight:700}</style><style id="vhc-ca">
+:root{--ca-navy:#0f2a5c;--ca-red:#c8102e;--ca-ice:#f2f6fb;--ca-ice2:#e6edf7}
+.aw{--deal:#c8102e;--cta:#c8102e;--rating:#c8102e;--link:#0f2a5c;--float:#0f2a5c;--line:#e2e8f1}
+.aw .rm-eyebrow{color:var(--ca-navy)!important;display:inline-flex;align-items:center;gap:10px;letter-spacing:.16em}
+.aw .rm-eyebrow:before,.aw .tb-eyebrow:before{content:"";width:22px;height:6px;flex:none;background:linear-gradient(90deg,var(--ca-red) 0 26%,transparent 26% 74%,var(--ca-red) 74%)}
+.aw .tb-eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--ca-navy)!important}
+.aw .cl-head h1{color:var(--ca-navy)!important;letter-spacing:-.01em}
+.aw .rm-rule{height:6px!important;background:linear-gradient(90deg,var(--ca-red) 0 30px,transparent 30px 44px,var(--ca-red) 44px 74px,var(--ca-ice2) 74px)!important;border:0!important}
+.aw .cl-row>h2,.aw .tb-sec>h2,.aw .tb-reviews h2,.aw .cl-row h2{color:var(--ca-navy)!important;position:relative;padding-top:14px}
+.aw .cl-row>h2:before,.aw .tb-sec>h2:before,.aw .tb-reviews h2:before{content:"";position:absolute;left:0;top:0;width:22px;height:5px;background:linear-gradient(90deg,var(--ca-red) 0 26%,transparent 26% 74%,var(--ca-red) 74%)}
+.aw .cl-tabs a,.aw .tb-tabs a{color:#3b4658}
+.aw .cl-tabs a.on,.aw .tb-tabs a.on,.aw .tb-tabs .on{color:var(--ca-navy)!important;border-color:var(--ca-red)!important}
+.aw .cl-card{border-radius:16px!important;border:1px solid var(--line)!important;border-top:5px solid var(--ca-navy)!important;box-shadow:0 18px 44px rgba(15,42,92,.12)!important}
+.aw .cl-price,.aw .cl-price b{color:var(--ca-navy)!important}
+.aw .tb-cta,.aw .cl-cta{background:var(--ca-red)!important;color:#fff!important;border-radius:12px!important;box-shadow:0 8px 20px rgba(200,16,46,.22)}
+.aw .tb-cta:hover,.aw .cl-cta:hover{background:#a50d26!important}
+.aw .tb-questions{background:var(--ca-ice)!important;border:1px solid var(--ca-ice2)!important;border-radius:12px!important}
+.aw .cl-glass{background:linear-gradient(135deg,#f7faff,#eaf1fb)!important;border:1px solid var(--ca-ice2)!important;border-radius:16px!important}
+.aw .cl-g-n,.aw .tb-score-n{background:var(--ca-navy)!important;color:#fff!important;border-radius:12px}
+.aw .tb-score{border-radius:14px!important}
+.aw .tb-score .tb-score-n{background:none!important;color:var(--ca-navy)!important}
+.aw .cl-kf svg,.aw .cl-sum svg{color:var(--ca-navy)}
+.aw .cl-inc li svg{color:var(--ca-red)}
+.aw .cl-cancel,.aw .tb-mapcard,.aw .tb-it{border-radius:14px!important}
+.aw .tb-reviews .tb-rev{border-radius:14px}
+.aw .tb-avatar{background:var(--ca-navy)!important;color:#fff!important}
+.aw .tb-outline{border-color:var(--ca-navy)!important;color:var(--ca-navy)!important;border-radius:12px!important}
+.aw a{text-underline-offset:3px}
+</style><link rel="icon" href="../victoria-harbour-cruises-site/favicon.png"><style id="vhc-sum">@media(max-width:700px){.aw p.cl-sum{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:4px!important}.aw p.cl-sum.open{display:block}.vhc-more{background:none;border:0;padding:0 0 14px;font:700 15px var(--font);color:#0f2a5c;text-decoration:underline;text-underline-offset:3px;cursor:pointer}}@media(min-width:701px){.vhc-more{display:none}}</style></head><body>
 <div class="tb-page cl aw" id="tb-top">
   <header class="cl-head">
     <div class="rm-eyebrow">Boat tour · Victoria, BC</div>
@@ -957,4 +985,4 @@ s.addEventListener('load',function(){var t0=Date.now(),iv=setInterval(function()
 var ev=['scroll','wheel','pointermove','pointerdown','keydown','touchstart'],booted=false;
 if(bk.getAttribute('data-eager')==='0'){var go=function(){if(booted)return;booted=true;boot();ev.forEach(function(t){removeEventListener(t,go)})};ev.forEach(function(t){addEventListener(t,go,{once:true,passive:true})});
 var delay=Number(bk.getAttribute('data-warmup-delay'))||15000;var later=function(){setTimeout(function(){if(window.requestIdleCallback)requestIdleCallback(go,{timeout:1000});else go()},delay)};if(bk.hasAttribute('data-warmup-delay')){if(document.readyState!=='loading')later();else document.addEventListener('DOMContentLoaded',later,{once:true})}else if(document.readyState==='complete')later();else addEventListener('load',later,{once:true})}else boot()})();</script>
-</body></html>
+<script>(function(){var p=document.querySelector('p.cl-sum');if(!p)return;var b=document.createElement('button');b.className='vhc-more';b.type='button';b.textContent='See more';p.after(b);b.onclick=function(){var o=p.classList.toggle('open');b.textContent=o?'See less':'See more'};})();</script></body></html>
