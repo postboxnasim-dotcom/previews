@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Us | Victoria Harbour Cruises, Victoria BC</title>
+<meta name="description" content="Victoria Harbour Cruises is run by the team behind Vancity Cruises, bringing our popular Vancouver sightseeing tours to Victoria.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="../poppins-h700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../hero.webp" as="image">
+<style>
+@font-face{font-family:'Poppins';src:url(../poppins-h700.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Source Sans 3';src:url(../source-sans-3-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Source Sans 3';src:url(../source-sans-3-600.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Source Sans 3';src:url(../source-sans-3-700.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--navy:#14275e;--navy2:#1a3c78;--red:#b30505;--ink:#2d2e32;--muted:#59606b;--line:#e3e6ea;--soft:#f5f7fb;--blush:#faf0f0;--r:10px;--font:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;--head:'Poppins',var(--font)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:400 17px/1.6 var(--font);color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.15;color:var(--navy)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:var(--r);font-size:16px;border:0;cursor:pointer}
+.btn:hover{background:#930404}
+.btn.ghost{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+/* header */
+.top{background:var(--navy);color:#dfe6f5;font-size:14px}
+.top .w{display:flex;justify-content:space-between;gap:16px;padding-top:7px;padding-bottom:7px}
+.top a{text-decoration:none}
+header.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header.nav .w{display:flex;align-items:center;justify-content:space-between;height:74px}
+header.nav img{height:46px;width:auto}
+header.nav nav{display:flex;gap:26px;align-items:center;font-weight:600}
+header.nav nav a{text-decoration:none}
+header.nav nav a:hover{color:var(--red)}
+.burger{display:none;background:none;border:0;font-size:26px;color:var(--navy)}
+/* hero */
+.hero{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,55,.05) 30%,rgba(10,22,55,.78))}
+.hero .w{position:relative;z-index:1;padding-bottom:56px;width:100%}
+.hero h1{color:#fff;font-size:clamp(34px,5vw,58px);max-width:760px}
+.hero p{font-size:20px;max-width:620px;margin:14px 0 24px;color:#eef2fb}
+.rate{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:7px 14px;border-radius:99px;font-weight:600;margin-bottom:18px}
+.rate b{color:#ffd166;letter-spacing:2px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn.ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+/* season */
+.season{background:var(--blush);border-bottom:1px solid #f0dada}
+.season .w{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+.season p{font-size:17px}.season b{color:var(--red)}
+.season a{font-weight:700;color:var(--red)}
+/* sections */
+section.s{padding:78px 0}
+.s-head{max-width:700px;margin-bottom:34px}
+.s-head h2{font-size:clamp(28px,3.4vw,40px);margin:8px 0 12px}
+.s-head p{color:var(--muted);font-size:18px}
+/* tours */
+.tours{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.tour{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.tour img{aspect-ratio:16/10;object-fit:cover;width:100%;height:auto}
+.tour .b{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.tour h3{font-size:23px}
+.tag{display:inline-block;font-size:13px;font-weight:700;background:var(--soft);color:var(--navy2);padding:4px 10px;border-radius:99px;margin-right:6px}
+.tour ul{list-style:none;display:grid;gap:6px;color:var(--muted)}
+.tour li:before{content:"✓";color:var(--red);font-weight:700;margin-right:8px}
+.tour .f{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;border-top:1px solid var(--line)}
+.price{font-size:14px;color:var(--muted)}.price b{display:block;font:700 24px var(--head);color:var(--navy)}
+/* route */
+.route{background:var(--soft)}
+.stops{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.stop{background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.stop img{aspect-ratio:3/2!important;object-fit:cover;width:100%;height:auto}
+.stop div{padding:16px 18px}
+.stop h3{font-size:18px;margin-bottom:4px}
+.stop p{font-size:15px;color:var(--muted)}
+.stop .n{font:700 13px var(--head);color:var(--red)}
+/* why */
+.why{display:grid;grid-template-columns:1.05fr 1fr;gap:54px;align-items:center}
+.why img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
+.cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.cmp div{border:1px solid var(--line);border-radius:10px;padding:14px;font-size:15px;color:var(--muted)}
+.cmp div b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+.cmp .us{border:2px solid var(--red);background:var(--blush)}
+.cmp .us b{color:var(--red)}
+.feat{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin-bottom:26px}
+.feat li{padding-left:26px;position:relative;font-size:16px}
+.feat li:before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:700}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rev{border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.rev .st{color:#e0a100;letter-spacing:2px}
+.rev p{font-size:15.5px}
+.rev small{color:var(--muted);font-weight:600;margin-top:auto}
+.rev-sum{display:flex;align-items:center;gap:16px;margin-bottom:26px}
+.rev-sum b{font:700 44px var(--head);color:var(--navy)}
+/* meet */
+.meet{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+.meet .card{background:var(--navy);color:#e6ecf8;border-radius:14px;padding:34px}
+.meet .card h2{color:#fff;font-size:30px;margin:8px 0 14px}
+.meet .card .eyebrow{color:#ff9b9b}
+.meet dd{overflow-wrap:anywhere}.meet dl{display:grid;gap:14px;margin-top:18px}
+.meet dt{font-weight:700;color:#fff}
+.meet iframe{width:100%;height:100%;min-height:320px;border:0;border-radius:14px}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;color:var(--navy);list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";color:var(--red);font-size:22px}
+details[open] summary:after{content:"–"}
+details p{margin-top:10px;color:var(--muted)}
+/* cta + footer */
+.cta{background:var(--red);color:#fff;text-align:center;padding:60px 0}
+.cta h2{color:#fff;font-size:34px}
+.cta p{margin:10px 0 22px;color:#ffe3e3}
+.cta .btn{background:#fff;color:var(--red)}
+footer{background:#0e1b45;color:#b9c4e0;padding:54px 0 26px;font-size:15px}
+footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font-family:var(--head);font-size:15px;margin-bottom:12px}
+footer a{text-decoration:none;display:block;margin:5px 0}
+footer a:hover{color:#fff}
+footer .logo{background:#fff;border-radius:10px;padding:10px 14px;display:inline-block;margin-bottom:14px}
+footer .logo img{height:40px;width:auto}
+footer .dgv{width:120px;background:#fff;border-radius:8px;padding:6px;margin-top:10px}
+footer .base{border-top:1px solid #24336a;margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px}
+/* mobile */
+.mbar{display:none}
+@media(max-width:900px){
+ header.nav nav{display:none}.burger{display:block}
+ header.nav nav.open{display:flex;position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:18px 22px;border-bottom:1px solid var(--line);gap:16px}
+ .tours,.why,.meet{grid-template-columns:1fr}.stops{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr 1fr}
+ footer .g{grid-template-columns:1fr 1fr}
+ .cmp{grid-template-columns:1fr}.feat{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ body{font-size:16px}.top .hide{display:none}
+ .hero{min-height:520px}.hero p{font-size:17px}
+ section.s{padding:56px 0}.stops,.revs{grid-template-columns:1fr}
+ .hero .ctas .ghost{display:none}
+ .mbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+ .mbar .btn{flex:1;justify-content:center}
+ body{padding-bottom:74px}
+ footer .g{grid-template-columns:1fr}
+}
+</style>
+<style>.ph{background:var(--navy);color:#fff;padding:64px 0 54px}.ph h1{color:#fff;font-size:clamp(32px,4.4vw,48px)}.ph p{color:#d6def2;font-size:19px;margin-top:10px;max-width:700px}.crumb{font-size:14px;color:#b9c4e0;margin-bottom:10px}.crumb a{text-decoration:none}.prose{max-width:820px}.prose p{margin:0 0 16px;font-size:18px}.ct{display:grid;grid-template-columns:1fr 1fr;gap:24px}.ct .c{border:1px solid var(--line);border-radius:14px;padding:26px}.ct .c h3{margin-bottom:8px}.ct a.big{font:700 22px var(--head);color:var(--red);text-decoration:none}@media(max-width:900px){.ct{grid-template-columns:1fr}}</style></head>
+<body>
+
+<div class="top"><div class="w"><span>Back on the water April 2027 · <a href="../victoria-sightseeing-boat-tours/"><u>2027 dates now open</u></a></span><span class="hide"><a href="tel:+16043453222">604.345.3222</a> · <a href="mailto:info@victoriaharbourcruises.com">info@victoriaharbourcruises.com</a></span></div></div>
+
+<header class="nav"><div class="w">
+ <a href=".././" aria-label="Victoria Harbour Cruises home"><img src="../logo.webp" alt="Victoria Harbour Cruises" width="117" height="46"></a>
+ <nav id="nav"><a href="../victoria-sightseeing-boat-tours/">Boat Tours</a><a href="../reviews/">Reviews</a><a href="../faq/">FAQs</a><a href="../about/">About</a><a href="../contact/">Contact</a><a class="btn" href="../victoria-sightseeing-boat-tours/">Book now</a></nav>
+ <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</div></header>
+
+<section class="ph"><div class="w"><div class="crumb"><a href=".././">Home</a> › About</div><h1>About us</h1><p>From Vancouver's harbour to Victoria's.</p></div></section><section class="s"><div class="w why"><div class="prose"><span class="eyebrow">Our story</span><h2 style="font-size:34px;margin:8px 0 16px">Great tours, great value, first-class service</h2><p>We've been running popular sightseeing boat tours in Vancouver for a while now, and we're really excited to bring them to Victoria, the beautiful capital city of British Columbia.</p><p>We've built a great reputation by running excellent tours that are great value for money, backed by first-class customer service. I really hope you enjoy our Victoria boat cruise.</p><p style="font-weight:700;color:var(--navy)">Rod Brown<br><span style="font-weight:400;color:var(--muted)">CEO, Vancity Cruises</span></p><p><a class="btn" href="../victoria-sightseeing-boat-tours/">See our cruises</a> &nbsp; <a href="https://www.vancitycruises.com" rel="noopener" style="font-weight:700;color:var(--red)">Vancouver boat tours ↗</a></p></div><img src="../hero-s.webp" alt="Our boat in Victoria's Inner Harbour" loading="lazy" width="800" height="450"></div></section><section class="cta"><div class="w"><h2>Ready to see Victoria from the water?</h2><p>2027 dates are open. Book early for the best times.</p><a class="btn" href="../victoria-sightseeing-boat-tours/">Check availability</a></div></section>
+
+<footer><div class="w">
+ <div class="g">
+  <div><span class="logo"><img src="../logo.webp" alt="Victoria Harbour Cruises" width="101" height="40"></span><p>812 Wharf Street<br>Victoria, BC V8W 1T3</p><img class="dgv" src="../dgv.webp" alt="Proud member of Destination Greater Victoria" loading="lazy"></div>
+  <div><h4>Cruises</h4><a href="../victoria-sightseeing-boat-tours/">Inner Harbour Tour</a><a href="../victoria-sightseeing-boat-tours/">Coastline Tour</a><a href="../victoria-sightseeing-boat-tours/">Book now</a></div>
+  <div><h4>Company</h4><a href="../about/">About</a><a href="../reviews/">Reviews</a><a href="../faq/">FAQs</a><a href="../contact/">Contact</a></div>
+  <div><h4>Get in touch</h4><a href="tel:+16043453222">604.345.3222</a><a href="mailto:info@victoriaharbourcruises.com">info@victoriaharbourcruises.com</a><a href="https://www.vancitycruises.com" rel="noopener">Vancouver Boat Tours ↗</a></div>
+ </div>
+ <div class="base"><span>© 2027 Victoria Harbour Cruises</span><span>Secure booking powered by Bókun</span></div>
+</div></footer>
+
+<div class="mbar"><span class="price">From<b>CA$65</b></span><a class="btn" href="../victoria-sightseeing-boat-tours/">Check availability</a></div>
+</body>
+</html>
