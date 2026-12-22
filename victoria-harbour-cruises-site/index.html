@@ -288,5 +288,5 @@ document.querySelectorAll('.rise').forEach(function(el){el.classList.add('fade')
 }
 (window.requestIdleCallback||function(f){setTimeout(f,200)})(vInit,{timeout:1500});
 </script>
-</body>
+<script>(function(){var m=document.querySelector(".mbar"),f=document.querySelector("footer");if(!m||!f||!window.IntersectionObserver)return;new IntersectionObserver(function(e){m.style.display=e[0].isIntersecting?"none":""}).observe(f)})();</script></body>
 </html>
