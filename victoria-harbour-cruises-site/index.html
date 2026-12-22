@@ -305,7 +305,7 @@ footer .base{border-top:1px solid #24336a;margin-top:34px;padding-top:18px;displ
 
 <div class="mbar"><span class="price">From<b>CA$65</b></span><a class="btn" href="victoria-sightseeing-boat-tours/">Check availability</a></div>
 <script>
-(function(){
+function vInit(){
 var path=document.getElementById('routeOn'),boat=document.getElementById('boat'),pins=document.querySelector('.pins');if(!path)return;
 var L=path.getTotalLength();path.style.strokeDasharray=L;path.style.strokeDashoffset=L;
 var stops=[].slice.call(document.querySelectorAll('.vstop')),names=['The Legislature','Inner Harbour','Ogden Point','Brothers Islands','Fisgard Lighthouse','Wildlife'];
@@ -324,7 +324,8 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 stops.forEach(function(s){io.observe(s)});
 var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');rv.unobserve(e.target)}})},{threshold:.15});
 document.querySelectorAll('.tour,.rev,.why>*,.meet>*,.cmp div').forEach(function(el){el.classList.add('fade');rv.observe(el)});
-})();
+}
+(window.requestIdleCallback||function(f){setTimeout(f,200)})(vInit,{timeout:1500});
 </script>
 <style>.fade{transform:translateY(26px);transition:transform 1s cubic-bezier(.2,.7,.2,1)}.fade.show{opacity:1;transform:none}@media (prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}}</style>
 </body>
