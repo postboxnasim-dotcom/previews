@@ -6,14 +6,14 @@
 <title>Victoria Harbour Cruises | Boat Tours in Victoria, BC</title>
 <meta name="description" content="45 and 75 minute sightseeing boat tours from Victoria's Inner Harbour, with live local commentary. Rated 4.9 from 158 Google reviews. 2027 dates now open.">
 <link rel="icon" href="favicon.png"><meta name="robots" content="noindex">
-<link rel="preload" href="poppins-h700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="hero-1080.webp" imagesrcset="hero-480.webp 480w, hero-720.webp 720w, hero-1080.webp 1080w, hero.webp 1600w" imagesizes="100vw" fetchpriority="high">
-<style>
+<link rel="preload" href="source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="source-sans-3-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="poppins-h700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="hero-1080.webp" imagesrcset="hero-480.webp 480w, hero-560.webp 560w, hero-720.webp 720w, hero-1080.webp 1080w, hero-1366.webp 1366w" imagesizes="100vw" fetchpriority="high">
+<style>@font-face{font-family:'SS3 Fallback';src:local('Arial');size-adjust:91%;ascent-override:100%;descent-override:28%;line-gap-override:0%}
 @font-face{font-family:'Poppins';src:url(poppins-h700.woff2) format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:'Source Sans 3';src:url(source-sans-3-400.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Source Sans 3';src:url(source-sans-3-600.woff2) format('woff2');font-weight:600;font-display:swap}
 @font-face{font-family:'Source Sans 3';src:url(source-sans-3-700.woff2) format('woff2');font-weight:700;font-display:swap}
-:root{--navy:#14275e;--navy2:#1a3c78;--red:#b30505;--ink:#2d2e32;--muted:#59606b;--line:#e3e6ea;--soft:#f5f7fb;--blush:#faf0f0;--r:10px;--font:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;--head:'Poppins',var(--font)}
+:root{--navy:#14275e;--navy2:#1a3c78;--red:#b30505;--ink:#2d2e32;--muted:#59606b;--line:#e3e6ea;--soft:#f5f7fb;--blush:#faf0f0;--r:10px;--font:'Source Sans 3','SS3 Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;--head:'Poppins',var(--font)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font:400 17px/1.6 var(--font);color:var(--ink);background:#fff}
 img{display:block;max-width:100%}
@@ -121,7 +121,7 @@ footer a{text-decoration:none;display:block;margin:5px 0}
 footer a:hover{color:#fff}
 footer .logo{background:#fff;border-radius:10px;padding:10px 14px;display:inline-block;margin-bottom:14px}
 footer .logo img{height:40px;width:auto}
-footer .dgv{width:120px;background:#fff;border-radius:8px;padding:6px;margin-top:10px}
+footer .dgv{width:120px;height:auto;background:#fff;border-radius:8px;padding:6px;margin-top:10px}
 footer .base{border-top:1px solid #24336a;margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px}
 /* mobile */
 .mbar{display:none}
@@ -195,7 +195,7 @@ footer .base{border-top:1px solid #24336a;margin-top:34px;padding-top:18px;displ
 </div></header>
 
 <section class="hero">
- <picture><img src="hero-1080.webp" srcset="hero-480.webp 480w, hero-720.webp 720w, hero-1080.webp 1080w, hero.webp 1600w" sizes="100vw" alt="Victoria Harbour Cruises boat in front of the BC Legislature" width="1600" height="900" fetchpriority="high"></picture>
+ <picture><img src="hero-1080.webp" srcset="hero-480.webp 480w, hero-560.webp 560w, hero-720.webp 720w, hero-1080.webp 1080w, hero-1366.webp 1366w" sizes="100vw" alt="Victoria Harbour Cruises boat in front of the BC Legislature" width="1600" height="900" fetchpriority="high"></picture>
  <div class="waves" aria-hidden="true"><svg class="w2" viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0 40 Q180 10 360 40 T720 40 T1080 40 T1440 40 V70 H0Z" fill="rgba(255,255,255,.35)"/></svg><svg class="w1" viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0 46 Q180 22 360 46 T720 46 T1080 46 T1440 46 V70 H0Z" fill="#fff"/></svg></div>
  <a class="scroll-cue" href="#voyage">Scroll to set sail</a>
  <div class="w">
@@ -211,12 +211,12 @@ footer .base{border-top:1px solid #24336a;margin-top:34px;padding-top:18px;displ
 <section class="s" id="tours"><div class="w">
  <div class="s-head"><span class="eyebrow">Our cruises</span><h2>Two ways to see the harbour</h2><p>Both depart daily from the Lower Causeway, right in front of the Empress Hotel.</p></div>
  <div class="tours">
-  <article class="tour"><img src="inner-720.webp" srcset="inner-480.webp 480w, inner-720.webp 720w, inner-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Victoria's Inner Harbour and the Empress Hotel" width="800" height="450" loading="lazy">
+  <article class="tour"><img src="inner-720.webp" srcset="inner-480.webp 480w, inner-560.webp 560w, inner-720.webp 720w, inner-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Victoria's Inner Harbour and the Empress Hotel" width="800" height="450" loading="lazy">
    <div class="b"><div><span class="tag">45 minutes</span><span class="tag">12pm · 1pm · 5:45pm</span></div>
     <h3>Inner Harbour Tour</h3>
     <ul><li>The Legislature and the Empress from the water</li><li>Floatplanes, harbour ferries and the cruise ship terminal</li><li>Live commentary on Victoria's history</li></ul>
     <div class="f"><span class="price">From<b>CA$65</b></span><a class="btn" href="victoria-sightseeing-boat-tours/">Check availability</a></div></div></article>
-  <article class="tour"><img src="fisgard-720.webp" srcset="fisgard-480.webp 480w, fisgard-720.webp 720w, fisgard-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Fisgard Lighthouse seen from the boat" width="800" height="533" loading="lazy">
+  <article class="tour"><img src="fisgard-720.webp" srcset="fisgard-480.webp 480w, fisgard-560.webp 560w, fisgard-720.webp 720w, fisgard-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Fisgard Lighthouse seen from the boat" width="800" height="533" loading="lazy">
    <div class="b"><div><span class="tag">75 minutes</span><span class="tag">2:45pm · 4:15pm</span></div>
     <h3>Coastline Tour</h3>
     <ul><li>Everything on the Inner Harbour tour</li><li>Out past Ogden Point, along the coast toward Fisgard Lighthouse</li><li>Look out for seals on the Brothers Islands</li></ul>
@@ -232,7 +232,7 @@ footer .base{border-top:1px solid #24336a;margin-top:34px;padding-top:18px;displ
     <pattern id="ripple" width="46" height="18" patternUnits="userSpaceOnUse"><path d="M0 9 q11.5 -6 23 0 t23 0" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="1.4"/></pattern>
    </defs>
    <rect width="600" height="640" fill="url(#sea)"/>
-   <rect width="600" height="640" fill="url(#ripple)" class="drift"/>
+   <rect width="600" height="640" fill="url(#ripple)"/>
    <path d="M600 0 L600 250 C560 262 540 300 498 318 C470 330 452 360 430 372 L404 380 C392 352 372 344 350 352 C330 360 330 392 352 410 C336 432 306 446 280 452 C238 462 214 498 186 510 C150 526 112 520 80 548 C60 566 34 576 0 580 L0 0 Z" fill="#e9eef6"/>
    <path d="M600 0 L600 250 C560 262 540 300 498 318 C470 330 452 360 430 372 L404 380 C392 352 372 344 350 352 C330 360 330 392 352 410 C336 432 306 446 280 452 C238 462 214 498 186 510 C150 526 112 520 80 548 C60 566 34 576 0 580" fill="none" stroke="#c9d4e6" stroke-width="2"/>
    <ellipse cx="262" cy="560" rx="22" ry="12" fill="#e9eef6"/><ellipse cx="292" cy="574" rx="12" ry="7" fill="#e9eef6"/>
@@ -240,24 +240,24 @@ footer .base{border-top:1px solid #24336a;margin-top:34px;padding-top:18px;displ
    <path id="route" d="M392 370 C372 368 360 376 358 392 C356 414 330 436 300 452 C270 468 262 500 270 528 C276 548 250 566 222 574 C180 586 132 590 96 604 C70 614 52 620 34 610" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
    <path id="routeOn" d="M392 370 C372 368 360 376 358 392 C356 414 330 436 300 452 C270 468 262 500 270 528 C276 548 250 566 222 574 C180 586 132 590 96 604 C70 614 52 620 34 610" fill="none" stroke="#ff5a4f" stroke-width="4" stroke-linecap="round"/>
    <g class="pins"></g>
-   <g id="boat"><path d="M-13 -4 L11 -4 L15 0 L11 4 L-13 4 Z" fill="#fff"/><rect x="-7" y="-2.4" width="11" height="4.8" rx="1.2" fill="#d52b1e"/><circle r="22" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5" class="ping"/></g>
+   <g id="boat"><path d="M-13 -4 L11 -4 L15 0 L11 4 L-13 4 Z" fill="#fff"/><rect x="-7" y="-2.4" width="11" height="4.8" rx="1.2" fill="#d52b1e"/><circle r="22" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5" opacity=".5"/></g>
   </svg>
   <div class="voy-meta"><span id="vstep">01 / 06</span><b id="vname">The Legislature</b><small id="vtime">Departing the Lower Causeway</small></div>
  </div>
  <div class="voy-stops">
   <div class="voy-intro"><span class="eyebrow">The voyage</span><h2>Scroll, and come aboard</h2><p>Every turn of the route, from the floatplanes of the Inner Harbour to the lighthouse on the open coast. This is your cruise, one stop at a time.</p></div>
-  <article class="vstop" data-at="0" data-t="Departing the Lower Causeway"><img src="leg-720.webp" srcset="leg-480.webp 480w, leg-720.webp 720w, leg-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="The BC Legislature from the water" loading="lazy" width="700" height="700"><div><span class="n">01 · Minute 0</span><h3>The Legislature</h3><p>We cast off right beneath the copper domes of BC's Parliament Buildings, with the Empress Hotel glowing across the water. Your guide starts the story of how a fur-trading fort became a capital.</p></div></article>
-  <article class="vstop" data-at=".2" data-t="Gliding through the Inner Harbour"><img src="inner-720.webp" srcset="inner-480.webp 480w, inner-720.webp 720w, inner-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Victoria's Inner Harbour" loading="lazy" width="800" height="450"><div><span class="n">02 · Inner Harbour</span><h3>The Inner Harbour</h3><p>Floatplanes lift off beside you, little harbour ferries pirouette, and the waterfront you walked this morning looks brand new from the water.</p></div></article>
-  <article class="vstop" data-at=".42" data-t="Past the cruise ships"><img src="ogden-720.webp" srcset="ogden-480.webp 480w, ogden-720.webp 720w, ogden-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Our boat cruising past Ogden Point" loading="lazy" width="800" height="533"><div><span class="n">03 · Coastline tour</span><h3>Ogden Point</h3><p>We slip out of the harbour and past the giant cruise ships at Ogden Point, where the breakwater meets the open strait.</p></div></article>
-  <article class="vstop" data-at=".62" data-t="Along the open coast"><img src="brothers-720.webp" srcset="brothers-480.webp 480w, brothers-720.webp 720w, brothers-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Brothers Islands and the Olympic Mountains" loading="lazy" width="800" height="533"><div><span class="n">04 · Coastline tour</span><h3>Brothers Islands</h3><p>Rocky islets, snow on the Olympic Mountains across the water, and seals hauled out in the sun. Keep your camera ready.</p></div></article>
-  <article class="vstop" data-at=".82" data-t="Toward the lighthouse"><img src="fisgard-720.webp" srcset="fisgard-480.webp 480w, fisgard-720.webp 720w, fisgard-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Fisgard Lighthouse" loading="lazy" width="800" height="533"><div><span class="n">05 · Coastline tour</span><h3>Fisgard Lighthouse</h3><p>The first lighthouse on Canada's west coast, red and white against the rocks. The perfect turning point before the cruise home.</p></div></article>
-  <article class="vstop" data-at="1" data-t="Wildlife all the way"><img src="seals-720.webp" srcset="seals-480.webp 480w, seals-720.webp 720w, seals-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Seals resting on the rocks" loading="lazy" width="800" height="533"><div><span class="n">06 · Every cruise</span><h3>Wildlife</h3><p>Harbour seals, sea lions, seabirds, and on lucky days, orcas passing through. Then it's back to the Inner Harbour, right where you started.</p></div></article>
+  <article class="vstop" data-at="0" data-t="Departing the Lower Causeway"><img src="leg-720.webp" srcset="leg-480.webp 480w, leg-560.webp 560w, leg-720.webp 720w, leg-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="The BC Legislature from the water" loading="lazy" width="700" height="700"><div><span class="n">01 · Minute 0</span><h3>The Legislature</h3><p>We cast off right beneath the copper domes of BC's Parliament Buildings, with the Empress Hotel glowing across the water. Your guide starts the story of how a fur-trading fort became a capital.</p></div></article>
+  <article class="vstop" data-at=".2" data-t="Gliding through the Inner Harbour"><img src="inner-720.webp" srcset="inner-480.webp 480w, inner-560.webp 560w, inner-720.webp 720w, inner-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Victoria's Inner Harbour" loading="lazy" width="800" height="450"><div><span class="n">02 · Inner Harbour</span><h3>The Inner Harbour</h3><p>Floatplanes lift off beside you, little harbour ferries pirouette, and the waterfront you walked this morning looks brand new from the water.</p></div></article>
+  <article class="vstop" data-at=".42" data-t="Past the cruise ships"><img src="ogden-720.webp" srcset="ogden-480.webp 480w, ogden-560.webp 560w, ogden-720.webp 720w, ogden-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Our boat cruising past Ogden Point" loading="lazy" width="800" height="533"><div><span class="n">03 · Coastline tour</span><h3>Ogden Point</h3><p>We slip out of the harbour and past the giant cruise ships at Ogden Point, where the breakwater meets the open strait.</p></div></article>
+  <article class="vstop" data-at=".62" data-t="Along the open coast"><img src="brothers-720.webp" srcset="brothers-480.webp 480w, brothers-560.webp 560w, brothers-720.webp 720w, brothers-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Brothers Islands and the Olympic Mountains" loading="lazy" width="800" height="533"><div><span class="n">04 · Coastline tour</span><h3>Brothers Islands</h3><p>Rocky islets, snow on the Olympic Mountains across the water, and seals hauled out in the sun. Keep your camera ready.</p></div></article>
+  <article class="vstop" data-at=".82" data-t="Toward the lighthouse"><img src="fisgard-720.webp" srcset="fisgard-480.webp 480w, fisgard-560.webp 560w, fisgard-720.webp 720w, fisgard-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Fisgard Lighthouse" loading="lazy" width="800" height="533"><div><span class="n">05 · Coastline tour</span><h3>Fisgard Lighthouse</h3><p>The first lighthouse on Canada's west coast, red and white against the rocks. The perfect turning point before the cruise home.</p></div></article>
+  <article class="vstop" data-at="1" data-t="Wildlife all the way"><img src="seals-720.webp" srcset="seals-480.webp 480w, seals-560.webp 560w, seals-720.webp 720w, seals-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Seals resting on the rocks" loading="lazy" width="800" height="533"><div><span class="n">06 · Every cruise</span><h3>Wildlife</h3><p>Harbour seals, sea lions, seabirds, and on lucky days, orcas passing through. Then it's back to the Inner Harbour, right where you started.</p></div></article>
   <p class="voy-note">Stops 03 to 05 are on the 75 minute Coastline tour. The 45 minute tour explores the Inner Harbour.</p>
  </div>
 </section>
 
 <section class="s"><div class="w why">
- <img src="ogden-720.webp" srcset="ogden-480.webp 480w, ogden-720.webp 720w, ogden-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Our boat cruising past Ogden Point" loading="lazy" width="800" height="533">
+ <img src="ogden-720.webp" srcset="ogden-480.webp 480w, ogden-560.webp 560w, ogden-720.webp 720w, ogden-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" alt="Our boat cruising past Ogden Point" loading="lazy" width="800" height="533">
  <div><span class="eyebrow">Why choose us</span><h2 style="font-size:clamp(28px,3.4vw,38px);margin:8px 0 12px">The perfect middle ground</h2>
   <p style="color:var(--muted)">In Victoria you can take a short water taxi around the Inner Harbour, or commit half a day to whale watching. Our cruises sit right in between.</p>
   <div class="cmp"><div><b>Harbour water taxi</b>Stays inside the Inner Harbour</div><div class="us"><b>Victoria Harbour Cruises</b>Harbour and coastline in 45–75 min</div><div><b>Whale watching</b>3+ hours, a bigger commitment</div></div>
@@ -295,7 +295,7 @@ footer .base{border-top:1px solid #24336a;margin-top:34px;padding-top:18px;displ
 
 <footer><div class="w">
  <div class="g">
-  <div><span class="logo"><img src="logo.webp" alt="Victoria Harbour Cruises" width="101" height="40"></span><p>812 Wharf Street<br>Victoria, BC V8W 1T3</p><img class="dgv" width="120" height="48" src="dgv.webp" alt="Proud member of Destination Greater Victoria" loading="lazy"></div>
+  <div><span class="logo"><img src="logo.webp" alt="Victoria Harbour Cruises" width="101" height="40"></span><p>812 Wharf Street<br>Victoria, BC V8W 1T3</p><img class="dgv" width="240" height="95" src="dgv.webp" alt="Proud member of Destination Greater Victoria" loading="lazy"></div>
   <div><h3 class="fh">Cruises</h3><a href="victoria-sightseeing-boat-tours/">Inner Harbour Tour</a><a href="victoria-sightseeing-boat-tours/">Coastline Tour</a><a href="victoria-sightseeing-boat-tours/">Book now</a></div>
   <div><h3 class="fh">Company</h3><a href="about/">About</a><a href="reviews/">Reviews</a><a href="faq/">FAQs</a><a href="contact/">Contact</a></div>
   <div><h3 class="fh">Get in touch</h3><a href="tel:+16043453222">604.345.3222</a><a href="https://wa.me/16043453222" rel="noopener">WhatsApp us</a><a href="mailto:info@victoriaharbourcruises.com">info@victoriaharbourcruises.com</a><a href="https://www.vancitycruises.com" rel="noopener">Vancouver Boat Tours ↗</a></div>
