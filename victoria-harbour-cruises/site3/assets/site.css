@@ -90,3 +90,4 @@
 @media(max-width:900px){.sx .sx-full{margin:0 16px!important}}
 .sx .cl-row,.sx .sx-full{border-top:0!important}
 .sx .cl-row:last-of-type{border-bottom:0}
+@media(max-width:900px){.sx .cl-main>.cl-sum{margin:0 16px 20px!important}.sx .cl-main>.sx-scores{margin-left:16px;margin-right:16px}}
