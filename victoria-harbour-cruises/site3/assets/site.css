@@ -81,3 +81,6 @@
 .sx-mb svg,.sx-ms svg{width:16px;height:16px}
 .sx-mb .f{fill:#00aa6c;stroke:#00aa6c;stroke-width:1.8}.sx-mb .e{fill:none;stroke:#00aa6c;stroke-width:1.8}
 .sx-ms .f{fill:#fbbc04}.sx-ms .e{fill:var(--line)}
+.sx-gal{margin:0 0 6px}
+@media(min-width:901px){.cl-grid{margin-top:22px}}
+@media(max-width:900px){.cl-main>.sx-gal{margin-left:0!important;margin-right:0!important}}
