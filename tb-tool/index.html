@@ -2568,6 +2568,38 @@ TEMPLATES.clarity = { name: 'Clarity', preset: 'Clarity violet', render: (t, c, 
 TEMPLATES.golfcart = { name: 'Golf Cart', preset: 'Golf cart orange', render: (t, c, th, o) => renderClarity(t, c, th, o, 'cart') };
 TEMPLATES.enchanted = { name: 'Enchanted', preset: 'Enchanted night', render: (t, c, th, o) => renderClarity(t, c, th, o, 'enchanted') };
 TEMPLATES.london = { name: 'London', preset: 'London navy', render: (t, c, th, o) => renderClarity(t, c, th, o, 'london') };
+// Template: "Canada" — London-inspired, for one-product cruise operators: gallery first with the booking card beside it,
+// then rating · reviews · location and a two-line title, then the London overview. Red-and-navy Canadian accents.
+const CANADA_CSS = `<style id="tb-canada">
+.ca .cl-main{display:flex;flex-direction:column}
+.ca .cl-main>.cl-head{position:relative;order:0}
+.ca .cl-main>.cl-head:before{content:"";display:block;width:36px;height:3px;background:var(--deal,#c8102e);margin:0 0 12px}
+.ca .cl-main>.cl-head h1{letter-spacing:-.02em}
+.ca .cl-main>.cl-head .cl-meta{align-items:center;flex-wrap:wrap;gap:8px}
+.ca .cl-card{border-top:4px solid var(--deal,#c8102e)!important}
+.ln-hdr:after{background:var(--deal,#c8102e)!important;height:2px;bottom:-8px}
+@media(min-width:901px){.ca .cl-gal .tb-gallery{margin-bottom:0}.ca .cl-main>.cl-head{padding:30px 0 22px}.ca .cl-main>.cl-head h1{font-size:clamp(28px,2.6vw,36px)!important;line-height:1.15}.ca .cl-main>.cl-head .cl-meta{margin:0 0 12px}}
+@media(max-width:900px){.ca .cl-main>.cl-head{order:-1;margin-left:0!important;margin-right:0!important;padding:18px 16px 14px}.ca .cl-main>.cl-head h1{font-size:26px!important;line-height:1.18}}
+</style>`;
+function canadaize(html) {
+  html = html.replace('class="tb-page cl ln', 'class="tb-page cl ln ca');
+  const m = html.match(/<header class="cl-head">[\s\S]*?<\/header>/);
+  if (m) {
+    let head = m[0].replace(/<div class="rm-eyebrow">[\s\S]*?<\/div>\s*/, '').replace(/<div class="rm-rule"[^>]*><i><\/i><\/div>\s*/, '');
+    const meta = head.match(/<div class="cl-meta">[\s\S]*?<\/div>/);
+    if (meta) head = head.replace(meta[0], '').replace('<header class="cl-head">', '<header class="cl-head">' + meta[0]);
+    html = html.replace(m[0], '');
+    const g = html.indexOf('<div class="cl-gal">');
+    if (g >= 0) {
+      const re = /<div\b|<\/div>/g; re.lastIndex = g; let d = 0, x, end = -1;
+      while ((x = re.exec(html))) { d += x[0] === '</div>' ? -1 : 1; if (d === 0) { end = re.lastIndex; break; } }
+      if (end > 0) html = html.slice(0, end) + head + html.slice(end);
+    }
+  }
+  return html.includes('</head>') ? html.replace('</head>', CANADA_CSS + '</head>') : CANADA_CSS + html;
+}
+THEME_PRESETS['Canada'] = Object.assign({}, THEME_PRESETS['London navy'], { hfont: 'Montserrat', hw: [700, 800] });
+TEMPLATES.canada = { name: 'Canada', preset: 'Canada', render: (t, c, th, o) => withHeadFont(canadaize(renderClarity(t, c, th, o, 'london')), Object.assign({ hfont: 'Montserrat', hw: [700, 800] }, th), o) };
 TEMPLATES.roma = { name: 'Roma', preset: 'Roma red', render: (t, c, th, o) => renderClarity(t, c, th, o, 'roma') };
 TEMPLATES.lava = { name: 'Lava Show', preset: 'Lava Show', render: (t,c,th,o) => renderClarity(t,c,th,o,'lava') };
 TEMPLATES.beyond = { name: 'Beyond Reykjavik', preset: 'Beyond Reykjavik', render: (t, c, th, o) => renderClarity(t, c, th, o, 'beyond') };
