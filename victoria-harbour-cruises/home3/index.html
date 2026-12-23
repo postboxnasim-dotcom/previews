@@ -89,6 +89,18 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 .one .b{position:relative;z-index:1;padding:56px;max-width:640px}.one h2{font-size:clamp(30px,3.2vw,44px);margin:14px 0 16px}.one p{color:#d6deea;margin:0 0 28px}
 .one .ft{display:flex;gap:28px;align-items:center;flex-wrap:wrap}.one .pr{color:#c9d3e4}.one .pr b{font:700 30px var(--head);color:#fff;margin-left:8px}.one small{display:block;margin-top:16px;color:#c9d3e4;font-size:14px}
 @media(max-width:900px){.one{min-height:560px}.one:after{background:linear-gradient(0deg,rgba(7,21,41,.96),rgba(7,21,41,.78) 70%,rgba(7,21,41,.45))}.one .b{padding:28px}}
+.ct{text-align:center;max-width:760px;margin:0 auto 56px}.ct h2{font-size:clamp(30px,3.4vw,48px);margin:14px 0 14px}.ct p{color:#c9d3e4;margin:0}
+.len{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.lc{background:#0f2747;border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column}.lc img{height:260px;width:100%;object-fit:cover}
+.lc.hl{border-top:4px solid var(--red)}.lb{padding:32px 34px 34px;flex:1;display:flex;flex-direction:column}
+.dur{font:600 15px var(--head);letter-spacing:.14em;text-transform:uppercase;color:#ff8a98}.dur b{font:800 46px/1 var(--head);letter-spacing:-.02em;color:#fff;margin-right:8px}
+.lc h3{font-size:26px;margin:14px 0 10px}.lc p{color:#c9d3e4;margin:0 0 18px}
+.lc ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px}.lc li{position:relative;padding-left:26px;color:#e6ebf3}.lc li:before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;border:2px solid var(--red);border-radius:50%}
+.lc dl{margin:auto 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 24px;border-top:1px solid rgba(255,255,255,.15);padding-top:18px}.lc dt{font:700 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#9fb0cc;align-self:center}.lc dd{margin:0;color:#fff}.lc dd b{font:700 22px var(--head)}
+.cta1{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:46px;text-align:center}.cta1 span{color:#c9d3e4;font-size:14px}
+.note1{text-align:center;color:#8193b2;font-size:13px;margin:18px 0 0}
+.len .lc{opacity:0;transform:translateY(30px);transition:all .9s}.len.in .lc{opacity:1;transform:none}.len.in .lc:nth-child(2){transition-delay:.18s}
+@media(max-width:900px){.len{grid-template-columns:1fr}.lc img{height:200px}.lb{padding:24px}}
 /* aboard */
 .abd{padding:120px 0}.abd .w{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 .abd .ph img{aspect-ratio:4/5;object-position:60% 50%}
@@ -105,7 +117,7 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 .rvw:before{content:"";position:absolute;inset:0;background:url(../home-mock/img/harbour.webp) center/cover;opacity:.18}
 .rvw .w{position:relative}.rvw .big{font:500 clamp(24px,2.5vw,34px)/1.5 var(--head);letter-spacing:-.01em;max-width:30ch;margin:22px auto 18px}
 .rvw small{color:#c9d3e4;letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:700}
-.rvw .sum{margin-top:44px;display:inline-flex;gap:22px;align-items:center;border-top:1px solid rgba(255,255,255,.25);padding-top:22px;font-size:15px;color:#c9d3e4}.rvw .sum b{font:700 30px var(--serif);color:#fff}
+.rvw .sum{margin-top:44px;display:inline-flex;gap:22px;align-items:center;border-top:1px solid rgba(255,255,255,.25);padding-top:22px;font-size:15px;color:#c9d3e4}.rvw .sum b{font:700 30px var(--head);color:#fff}.rvw .sum .sep{width:1px;height:28px;background:rgba(255,255,255,.3)}@media(max-width:900px){.rvw .sum{flex-wrap:wrap;justify-content:center;gap:10px 14px}.rvw .sum .sep{display:none}}
 .dots{display:flex;gap:10px;justify-content:center;margin-top:26px}.dots button{width:30px;height:3px;border:0;background:rgba(255,255,255,.3);cursor:pointer;padding:0}.dots button.on{background:var(--red)}
 .q{display:none}.q.on{display:block;animation:fade .8s}@keyframes fade{from{opacity:0}to{opacity:1}}
 /* plan */
@@ -168,12 +180,12 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 <p>Cruise beyond the Inner Harbour and discover Victoria's spectacular coastline on a sightseeing experience that's the perfect length for your day.</p>
 <div class="ctas"><a class="btn" href="#cruises">Check availability</a><a class="lnk" href="#journey">Discover the cruise</a></div>
 </div>
-<div class="rate"><span><span class="st">★★★★★</span> <b>5.0</b> · 41 reviews on Tripadvisor</span><span>45 or 75 minutes</span><span>Live local guide</span><span>812 Wharf Street</span></div>
+<div class="rate"><span><span class="st">★★★★★</span> <b>5.0</b> Tripadvisor · <b>4.9</b> Google</span><span>45 or 75 minutes</span><span>Live local guide</span><span>812 Wharf Street</span></div>
 </section>
 
 <section class="intro"><div class="w rv">
 <div class="orn"><i></i></div>
-<p>A brand-new, <span>Canadian-built</span> boat. A local guide with the stories behind every landmark. And the coastline most visitors never see.</p>
+<p>A brand-new, <span>Canadian-built</span> boat. A local guide with the stories behind every landmark. And Victoria's coastline, beyond the Inner Harbour.</p>
 <div class="sig">In partnership with the Greater Victoria Harbour Authority</div>
 </div></section>
 
@@ -184,20 +196,26 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 
 <article class="ch rv"><div class="ph"><img src="../home-mock/img/legislature.webp" alt="The Legislature" loading="lazy"></div><div><div class="num">II</div><h3>The Legislature</h3><p>Glide past the Parliament Buildings and the Empress while your local guide tells the stories behind them.</p><span class="tag">45 &amp; 75 minutes</span></div></article>
 
-<article class="ch rv"><div class="ph"><img src="../home-mock/img/ogden.webp" alt="The boat passing the cruise ships at Ogden Point" loading="lazy"></div><div><div class="num">III</div><h3>Ogden Point</h3><p>Out past the cruise ships at the Ogden Point Cruise Ship Terminal, as the harbour opens up to the sea.</p><span class="tag">75 minutes</span></div></article>
+<article class="ch rv"><div class="ph"><img src="../home-mock/img/ogden.webp" alt="The boat passing the cruise ships at Ogden Point" loading="lazy"></div><div><div class="num">III</div><h3>Ogden Point</h3><p>Out past the cruise ships at the Ogden Point Cruise Ship Terminal.</p><span class="tag">75 minutes</span></div></article>
 
 <article class="ch rv"><div class="ph"><img src="../home-mock/img/brothers.webp" alt="Brothers Islands and the Olympic Mountains" loading="lazy"></div><div><div class="num">IV</div><h3>Brothers Islands</h3><p>Along the coastline, with the Olympic Mountains across the water.</p><span class="tag">75 minutes</span></div></article>
 
-<article class="ch rv"><div class="ph"><img src="../home-mock/img/fisgard.webp" alt="Fisgard Lighthouse" loading="lazy"></div><div><div class="num">V</div><h3>Fisgard Lighthouse</h3><p>Toward Fisgard Lighthouse, the turning point of the 75-minute route.</p><span class="tag">75 minutes</span></div></article>
+<article class="ch rv"><div class="ph"><img src="../home-mock/img/fisgard.webp" alt="Fisgard Lighthouse" loading="lazy"></div><div><div class="num">V</div><h3>Fisgard Lighthouse</h3><p>Along the coastline toward Fisgard Lighthouse.</p><span class="tag">75 minutes</span></div></article>
 
 <article class="ch rv"><div class="ph"><img src="../home-mock/img/seals.webp" alt="Seals resting on the rocks" loading="lazy"></div><div><div class="num">VI</div><h3>Wildlife</h3><p>Seals on the rocks, and sometimes orcas along the way.</p><span class="tag">Along the way</span></div></article>
 </div></section>
 
 <section class="cru" id="cruises"><div class="w">
-<a class="one rv" href="#"><img src="../home-mock/img/ogden.webp" alt="The Victoria Harbour Cruises boat passing the cruise ships" loading="lazy">
-<div class="b"><div class="sc" style="color:#ff8a98">One tour · Daily departures</div><h2>Victoria Harbour Boat Tour with a Live Guide</h2>
-<p>One cruise from the Lower Causeway of the Inner Harbour. Pick the length when you book: 45 minutes in the harbour, or 75 minutes out along the coastline.</p>
-<div class="ft"><span class="pr">From<b>CA$45</b></span><span class="btn">Check availability</span></div><small>Free cancellation up to 24 hours before</small></div></a>
+<div class="ct rv"><div class="sc" style="color:#ff8a98">One tour · Two lengths</div><h2>Victoria Harbour Boat Tour with a Live Guide</h2><p>The same boat, the same live guide and the same departure point. You choose how far you go when you book.</p></div>
+<div class="len rv">
+<div class="lc"><img src="../home-mock/img/legislature-s.webp" alt="The Legislature from the water" loading="lazy"><div class="lb"><div class="dur"><b>45</b> minutes</div><h3>Inner Harbour</h3><p>A tour of Victoria's Inner Harbour, with live commentary from your local guide.</p>
+<ul><li>Through Victoria's Inner Harbour</li><li>Past the Legislature and the Empress</li></ul>
+<dl><dt>From</dt><dd><b>CA$45</b> per adult</dd></dl></div></div>
+<div class="lc hl"><img src="../home-mock/img/fisgard-s.webp" alt="Fisgard Lighthouse" loading="lazy"><div class="lb"><div class="dur"><b>75</b> minutes</div><h3>Inner Harbour &amp; Coastline</h3><p>Through the Inner Harbour, then out of the harbour and along the coastline, with live commentary from your local guide.</p>
+<ul><li>Through Victoria's Inner Harbour</li><li>Out past the cruise ships at Ogden Point</li><li>Brothers Islands and the Olympic Mountains</li><li>Along the coastline toward Fisgard Lighthouse</li></ul>
+<dl><dt>From</dt><dd><b>CA$65</b> per adult</dd></dl></div></div>
+</div>
+<div class="cta1 rv"><a class="btn" href="#">Check availability</a><span>Choose 45 or 75 minutes when you book · Daily departures, all times shown when you book · Free cancellation up to 24 hours before</span></div>
 </div></section>
 
 <section class="abd" id="aboard"><div class="w">
@@ -212,27 +230,28 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 </ul></div></div></section>
 
 <section class="mg"><div class="w">
-<div class="rv"><div class="sc">The Perfect Middle Ground</div><h2>More than a water taxi. Less than half a day.</h2><p>In Victoria you can take a short Inner Harbour ride on a water taxi, or a half-day whale watching tour. Our cruise sits in between: out of the harbour and along the coastline, in 45 or 75 minutes.</p></div>
+<div class="rv"><div class="sc">The Perfect Middle Ground</div><h2>More than a water taxi. Less than half a day.</h2><p>In Victoria you can tour the Inner Harbour on a water taxi, or take a half-day whale watching tour. Our cruise sits in between: out of the harbour and along the coastline, in 45 or 75 minutes.</p></div>
 <div class="cols rv">
-<div class="col"><div class="sc" style="color:var(--muted)">Option one</div><h3>Harbour water taxi</h3><dl><dt>Where you go</dt><dd>Inner Harbour only</dd><dt>Time</dt><dd>A short ride</dd></dl></div>
+<div class="col"><div class="sc" style="color:var(--muted)">Option one</div><h3>Harbour water taxi</h3><dl><dt>Where you go</dt><dd>Inner Harbour only</dd></dl></div>
 <div class="col us"><div class="sc">Our cruise</div><h3>Victoria Harbour Cruises</h3><dl><dt>Where you go</dt><dd>Out of the harbour, along the coastline</dd><dt>Time</dt><dd>45 or 75 minutes</dd><dt>Guide</dt><dd>Live local commentary</dd></dl></div>
 <div class="col"><div class="sc" style="color:var(--muted)">Option three</div><h3>Whale watching</h3><dl><dt>Where you go</dt><dd>Open water</dd><dt>Time</dt><dd>Half a day</dd></dl></div>
 </div></div></section>
 
 <section class="rvw"><div class="w">
 <div class="orn" style="color:#fff"><i></i></div><div class="sc l">Guest Reviews</div>
-<div class="q on"><p class="big">“Cool fun and informative with Sam as guide…”</p><small>Tripadvisor reviewer</small></div>
-<div class="q"><p class="big">“Great tour! We were able to get my Mom right next to the boat with a mobility scooter…”</p><small>Tripadvisor reviewer</small></div>
-<div class="dots"><button class="on" aria-label="Review 1"></button><button aria-label="Review 2"></button></div>
-<div class="sum"><span class="st">★★★★★</span><b>5.0</b><span>Excellent · 41 reviews on Tripadvisor</span></div>
+<div class="q on"><p class="big">“Fantastic time on the water today with Captain Jake, Sam, and Annalise!! we enjoyed learning about the history of the inner Harbour…”</p><small>Lisa R. · Google review</small></div>
+<div class="q"><p class="big">“…our guides were amazing and very knowledgeable and the boat captain took a lovely, smooth run down the coastline.”</p><small>Jill R. · Google review</small></div>
+<div class="q"><p class="big">“Cool fun and informative with Sam as guide…”</p><small>Tripadvisor review</small></div>
+<div class="dots"><button class="on" aria-label="Review 1"></button><button aria-label="Review 2"></button><button aria-label="Review 3"></button></div>
+<div class="sum"><span class="st">★★★★★</span><b>5.0</b><span>Tripadvisor · 42 reviews</span><span class="sep"></span><b>4.9</b><span>Google · 158 reviews</span></div>
 </div></section>
 
 <section class="plan" id="plan"><div class="w">
 <div class="rv"><div class="sc">Plan Your Visit</div><h2>Meet us at 812 Wharf Street</h2><p>The Lower Causeway of the Inner Harbour, in front of the Empress hotel and Milestones restaurant. There's a paid parking lot with 150 spaces right next to the marina, at 900 Wharf Street.</p><p style="margin-top:28px"><a class="lnk" href="https://maps.google.com/?q=812+Wharf+Street+Victoria+BC">Open in Google Maps</a></p></div>
-<div class="rv"><table class="tt"><tr><th>Cruise</th><th>Daily departures</th></tr>
-<tr><td><b>Inner Harbour</b><span>45 minutes</span></td><td>12pm · 1pm · 5:45pm</td></tr>
-<tr><td><b>Coastline</b><span>75 minutes</span></td><td>2:45pm · 4:15pm</td></tr></table>
-<p class="note">Times from the 2026 season. The 2027 times show when you book.</p>
+<div class="rv"><table class="tt"><tr><th>Tour length</th><th>Departures</th></tr>
+<tr><td><b>45 minutes</b><span>Inner Harbour</span></td><td>Daily in season</td></tr>
+<tr><td><b>75 minutes</b><span>Inner Harbour &amp; coastline</span></td><td>Daily in season</td></tr></table>
+<p class="note">Exact departure times show in the calendar when you book. The 2027 season starts in April.</p>
 <p style="margin-top:30px"><a class="btn" href="#cruises">Check availability</a></p></div>
 </div></section>
 
