@@ -84,3 +84,7 @@
 .sx-gal{margin:0 0 6px}
 @media(min-width:901px){.cl-grid{margin-top:22px}}
 @media(max-width:900px){.cl-main>.sx-gal{margin-left:0!important;margin-right:0!important}}
+.sx .sx-full{border-top:1px solid var(--line);border-bottom:0;padding:26px 0!important}
+.sx .sx-full>h2{font-family:'Montserrat','DM Sans',sans-serif!important;font-weight:700!important;font-size:19px!important;letter-spacing:0!important}
+.sx .cl-rel-c img{height:auto}
+@media(max-width:900px){.sx .sx-full{margin:0 16px!important}}
