@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Victoria Harbour Cruises | Harbour & Coastline Cruises in Victoria, BC</title>
+<title>Victoria Harbour Cruises | Victoria Harbour Boat Tour with a Live Guide</title>
 <meta property="og:title" content="See more of Victoria from the water"><meta property="og:image" content="../home-mock/img/hero.webp">
 <style>
 @font-face{font-family:'Montserrat';font-weight:500 800;font-display:swap;src:url(../montserrat-var.woff2) format('woff2')}
@@ -20,6 +20,23 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 .btn:hover{background:#a50d26}
 .lnk{font:700 13px var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
 .rv{opacity:0;transform:translateY(26px);transition:opacity 1s,transform 1s}.rv.in{opacity:1;transform:none}
+/* motion */
+.prog{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+.hero .w>*{opacity:0;transform:translateY(28px);animation:up 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .w>*:nth-child(1){animation-delay:.2s}.hero .w>*:nth-child(2){animation-delay:.4s}.hero .w>*:nth-child(3){animation-delay:.65s}.hero .w>*:nth-child(4){animation-delay:.85s}
+.hero .rate{transform:translateY(100%);animation:barup 1s 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}@keyframes barup{to{transform:none}}
+.hero:before{content:"";position:absolute;left:0;right:0;bottom:56px;height:80px;z-index:1;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 2px,transparent 2px 60px);animation:wave 9s linear infinite;opacity:.5;mask:linear-gradient(0deg,#000,transparent)}
+@keyframes wave{to{background-position:600px 0}}
+.ch .ph{overflow:visible}.ch .ph img{clip-path:inset(0 100% 0 0);transition:clip-path 1.4s cubic-bezier(.7,0,.2,1)}.ch:nth-child(even) .ph img{clip-path:inset(0 0 0 100%)}
+.ch.in .ph img{clip-path:inset(0 0 0 0)}
+.ch .num,.ch h3,.ch p,.ch .tag{opacity:0;transform:translateY(18px);transition:all .9s}.ch.in .num{opacity:1;transform:none;transition-delay:.5s}.ch.in h3{opacity:1;transform:none;transition-delay:.65s}.ch.in p{opacity:1;transform:none;transition-delay:.8s}.ch.in .tag{opacity:1;transform:none;transition-delay:.95s}
+[data-par]{will-change:transform}
+.col{opacity:0;transform:translateY(30px);transition:all .9s}.cols.in .col{opacity:1;transform:none}.cols.in .col:nth-child(2){transition-delay:.15s;transform:translateY(-18px)}.cols.in .col:nth-child(3){transition-delay:.3s}
+.feat li{opacity:0;transform:translateX(-14px);transition:all .7s}.rv.in .feat li{opacity:1;transform:none}.rv.in .feat li:nth-child(2){transition-delay:.1s}.rv.in .feat li:nth-child(3){transition-delay:.2s}.rv.in .feat li:nth-child(4){transition-delay:.3s}.rv.in .feat li:nth-child(5){transition-delay:.4s}
+.fin img{transform:scale(1.12);transition:transform 6s ease-out}.fin.in img{transform:scale(1)}
+.orn:before,.orn:after{transform:scaleX(0);transition:transform 1s .2s}.rv.in .orn:before,.rv.in .orn:after,.in>.orn:before,.in>.orn:after{transform:scaleX(1)}
+@media(prefers-reduced-motion:reduce){.hero .w>*,.hero .rate{animation:none;opacity:1;transform:none}.ch .ph img{clip-path:none}.ch .num,.ch h3,.ch p,.ch .tag,.col,.feat li{opacity:1;transform:none}.hero:before{display:none}}
 /* season + header */
 .season{background:var(--deep);color:#c9d3e4;text-align:center;font-size:13px;letter-spacing:.06em;padding:9px 16px}.season b{color:#fff;font-weight:600}
 .hdr{background:var(--cream);position:relative;z-index:10}
@@ -66,6 +83,12 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 .pnl h3{font-size:34px;margin:10px 0 10px}.pnl p{color:#d6deea;margin:0 0 22px;max-width:40ch}
 .pnl .ft{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.25);padding-top:18px}
 .pnl .pr{font:400 15px var(--sans);color:#c9d3e4}.pnl .pr b{font:700 26px var(--serif);color:#fff;margin-left:6px}
+.one{position:relative;display:flex;align-items:flex-end;min-height:600px;overflow:hidden;text-decoration:none;color:#fff}
+.one img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s}.one:hover img{transform:scale(1.04)}
+.one:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,21,41,.92),rgba(7,21,41,.55) 50%,rgba(7,21,41,.05))}
+.one .b{position:relative;z-index:1;padding:56px;max-width:640px}.one h2{font-size:clamp(30px,3.2vw,44px);margin:14px 0 16px}.one p{color:#d6deea;margin:0 0 28px}
+.one .ft{display:flex;gap:28px;align-items:center;flex-wrap:wrap}.one .pr{color:#c9d3e4}.one .pr b{font:700 30px var(--head);color:#fff;margin-left:8px}.one small{display:block;margin-top:16px;color:#c9d3e4;font-size:14px}
+@media(max-width:900px){.one{min-height:560px}.one:after{background:linear-gradient(0deg,rgba(7,21,41,.96),rgba(7,21,41,.78) 70%,rgba(7,21,41,.45))}.one .b{padding:28px}}
 /* aboard */
 .abd{padding:120px 0}.abd .w{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 .abd .ph img{aspect-ratio:4/5;object-position:60% 50%}
@@ -127,6 +150,7 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero>img{animation:none}}
 </style></head><body>
 
+<div class="prog" aria-hidden="true"></div>
 <div class="season">Back on the water in <b>April 2027</b> · 2027 dates are now open for booking</div>
 
 <header class="hdr"><div class="w">
@@ -139,7 +163,7 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 <section class="hero">
 <img src="../home-mock/img/hero.webp" alt="The Victoria Harbour Cruises boat in front of the Legislature">
 <div class="w">
-<div class="sc l">Harbour &amp; Coastline Cruises · Victoria, British Columbia</div>
+<div class="sc l">Harbour boat tour · Victoria, British Columbia</div>
 <h1>See more of Victoria <em>from the water</em></h1>
 <p>Cruise beyond the Inner Harbour and discover Victoria's spectacular coastline on a sightseeing experience that's the perfect length for your day.</p>
 <div class="ctas"><a class="btn" href="#cruises">Check availability</a><a class="lnk" href="#journey">Discover the cruise</a></div>
@@ -154,27 +178,27 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 </div></section>
 
 <section class="jr" id="journey"><div class="w">
-<div class="jhead rv"><div class="sc">The Journey</div><h2>Your cruise, chapter by chapter</h2><p>From the Lower Causeway to Fisgard Lighthouse on the 75-minute Coastline cruise.</p></div>
+<div class="jhead rv"><div class="sc">The Journey</div><h2>Your cruise, chapter by chapter</h2><p>From the Lower Causeway out to Fisgard Lighthouse, on the 75-minute route.</p></div>
 
-<article class="ch rv"><div class="ph"><img src="../home-mock/img/harbour.webp" alt="Victoria's Inner Harbour" loading="lazy"></div><div><div class="num">I</div><h3>The Inner Harbour</h3><p>Board on the Lower Causeway, right in the heart of Victoria, in front of the Empress hotel.</p><span class="tag">Both cruises</span></div></article>
+<article class="ch rv"><div class="ph"><img src="../home-mock/img/harbour.webp" alt="Victoria's Inner Harbour" loading="lazy"></div><div><div class="num">I</div><h3>The Inner Harbour</h3><p>Board on the Lower Causeway, right in the heart of Victoria, in front of the Empress hotel.</p><span class="tag">45 &amp; 75 minutes</span></div></article>
 
-<article class="ch rv"><div class="ph"><img src="../home-mock/img/legislature.webp" alt="The Legislature" loading="lazy"></div><div><div class="num">II</div><h3>The Legislature</h3><p>Glide past the Parliament Buildings and the Empress while your local guide tells the stories behind them.</p><span class="tag">Both cruises</span></div></article>
+<article class="ch rv"><div class="ph"><img src="../home-mock/img/legislature.webp" alt="The Legislature" loading="lazy"></div><div><div class="num">II</div><h3>The Legislature</h3><p>Glide past the Parliament Buildings and the Empress while your local guide tells the stories behind them.</p><span class="tag">45 &amp; 75 minutes</span></div></article>
 
-<article class="ch rv"><div class="ph"><img src="../home-mock/img/ogden.webp" alt="The boat passing the cruise ships at Ogden Point" loading="lazy"></div><div><div class="num">III</div><h3>Ogden Point</h3><p>Out past the cruise ships at the Ogden Point Cruise Ship Terminal, as the harbour opens up to the sea.</p><span class="tag">Coastline cruise</span></div></article>
+<article class="ch rv"><div class="ph"><img src="../home-mock/img/ogden.webp" alt="The boat passing the cruise ships at Ogden Point" loading="lazy"></div><div><div class="num">III</div><h3>Ogden Point</h3><p>Out past the cruise ships at the Ogden Point Cruise Ship Terminal, as the harbour opens up to the sea.</p><span class="tag">75 minutes</span></div></article>
 
-<article class="ch rv"><div class="ph"><img src="../home-mock/img/brothers.webp" alt="Brothers Islands and the Olympic Mountains" loading="lazy"></div><div><div class="num">IV</div><h3>Brothers Islands</h3><p>Along the coastline, with the Olympic Mountains across the water.</p><span class="tag">Coastline cruise</span></div></article>
+<article class="ch rv"><div class="ph"><img src="../home-mock/img/brothers.webp" alt="Brothers Islands and the Olympic Mountains" loading="lazy"></div><div><div class="num">IV</div><h3>Brothers Islands</h3><p>Along the coastline, with the Olympic Mountains across the water.</p><span class="tag">75 minutes</span></div></article>
 
-<article class="ch rv"><div class="ph"><img src="../home-mock/img/fisgard.webp" alt="Fisgard Lighthouse" loading="lazy"></div><div><div class="num">V</div><h3>Fisgard Lighthouse</h3><p>Toward Fisgard Lighthouse, the turning point of the coastline cruise.</p><span class="tag">Coastline cruise</span></div></article>
+<article class="ch rv"><div class="ph"><img src="../home-mock/img/fisgard.webp" alt="Fisgard Lighthouse" loading="lazy"></div><div><div class="num">V</div><h3>Fisgard Lighthouse</h3><p>Toward Fisgard Lighthouse, the turning point of the 75-minute route.</p><span class="tag">75 minutes</span></div></article>
 
 <article class="ch rv"><div class="ph"><img src="../home-mock/img/seals.webp" alt="Seals resting on the rocks" loading="lazy"></div><div><div class="num">VI</div><h3>Wildlife</h3><p>Seals on the rocks, and sometimes orcas along the way.</p><span class="tag">Along the way</span></div></article>
 </div></section>
 
 <section class="cru" id="cruises"><div class="w">
-<div class="top rv"><div><div class="sc">Choose your cruise</div><h2>Two ways to see Victoria</h2></div><p>Both cruises leave from the Lower Causeway of the Inner Harbour, with free cancellation up to 24 hours before.</p></div>
-<div class="pan">
-<a class="pnl rv" href="#"><img src="../home-mock/img/legislature.webp" alt="" loading="lazy"><div class="b"><div class="dur">45 minutes</div><h3>Inner Harbour Cruise</h3><p>The heart of Victoria from the water, past the Legislature and the Empress.</p><div class="ft"><span class="pr">From<b>CA$45</b></span><span class="lnk">Check availability</span></div></div></a>
-<a class="pnl rv" href="#"><img src="../home-mock/img/fisgard.webp" alt="" loading="lazy"><div class="b"><div class="dur">75 minutes</div><h3>Coastline Cruise</h3><p>Out of the harbour, past the cruise ships and along the coastline toward Fisgard Lighthouse.</p><div class="ft"><span class="pr">From<b>CA$65</b></span><span class="lnk">Check availability</span></div></div></a>
-</div></div></section>
+<a class="one rv" href="#"><img src="../home-mock/img/ogden.webp" alt="The Victoria Harbour Cruises boat passing the cruise ships" loading="lazy">
+<div class="b"><div class="sc" style="color:#ff8a98">One tour · Daily departures</div><h2>Victoria Harbour Boat Tour with a Live Guide</h2>
+<p>One cruise from the Lower Causeway of the Inner Harbour. Pick the length when you book: 45 minutes in the harbour, or 75 minutes out along the coastline.</p>
+<div class="ft"><span class="pr">From<b>CA$45</b></span><span class="btn">Check availability</span></div><small>Free cancellation up to 24 hours before</small></div></a>
+</div></section>
 
 <section class="abd" id="aboard"><div class="w">
 <div class="ph rv"><img src="https://imgcdn.bokun.tools/0c64bdfc-4146-4fb3-878b-0b6affb625bb.jpg?w=1000&q=70" alt="On board the Victoria Harbour Cruises boat" loading="lazy"></div>
@@ -227,7 +251,7 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 <p style="text-align:center;margin-top:40px"><a class="lnk" href="#">See all FAQs</a></p>
 </div></section>
 
-<section class="fin"><img src="../home-mock/img/ogden.webp" alt="" loading="lazy"><div class="w rv">
+<section class="fin" data-obs><img src="../home-mock/img/ogden.webp" alt="" loading="lazy"><div class="w rv">
 <div class="orn" style="color:#fff"><i></i></div><div class="sc l">Season 2027</div><h2>See more of Victoria from the water</h2><a class="btn" href="#cruises">Check availability</a></div></section>
 
 <footer class="foot"><div class="rule"></div><div class="w fm">
@@ -242,4 +266,12 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});r.forEach(function(e){io.observe(e)})})();
 (function(){var q=[].slice.call(document.querySelectorAll('.q')),d=[].slice.call(document.querySelectorAll('.dots button')),i=0;function show(n){i=n;q.forEach(function(x,k){x.classList.toggle('on',k===n)});d.forEach(function(x,k){x.classList.toggle('on',k===n)})}d.forEach(function(b,k){b.onclick=function(){show(k)}});setInterval(function(){show((i+1)%q.length)},7000)})();
 </script>
-</body></html>
+<script>
+(function(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fin=document.querySelector('[data-obs]');if(fin&&'IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[0].isIntersecting)fin.classList.add('in')},{threshold:.2}).observe(fin)}
+var bar=document.querySelector('.prog'),imgs=[].slice.call(document.querySelectorAll('.ch .ph img, .abd .ph img')),hero=document.querySelector('.hero>img'),tick=false;
+function f(){tick=false;var h=document.documentElement,max=h.scrollHeight-innerHeight;bar.style.transform='scaleX('+(max>0?scrollY/max:0)+')';if(rm)return;
+var vh=innerHeight;imgs.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var p=(r.top+r.height/2-vh/2)/vh;im.style.transform='translateY('+(p*-36).toFixed(1)+'px) scale(1.06)'});
+if(hero&&scrollY<vh){hero.style.translate='0 '+(scrollY*.25).toFixed(1)+'px'}}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(f)}},{passive:true});f()})();
+</script></body></html>
