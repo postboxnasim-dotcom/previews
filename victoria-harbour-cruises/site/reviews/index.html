@@ -190,7 +190,7 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 .subs{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;padding-top:14px;border-top:1px solid #eef0f2;font-size:13px;color:#5b6575}.subs b{color:#0b1f3a}
 .tab-b{display:inline-flex;gap:3px;vertical-align:middle}.tab-b i{width:15px;height:15px;border-radius:50%;border:2px solid #00aa6c;box-sizing:border-box}.tab-b i.f{background:#00aa6c}
 .g-st{display:inline-flex;gap:1px;vertical-align:middle;font-size:17px;line-height:1}.g-st i{font-style:normal;color:#dadce0}.g-st i.f{color:#fbbc04}
-.rlist{padding:64px 0 100px}.rtabs{display:flex;justify-content:center;gap:8px;margin-bottom:18px}.rtabs button{font:700 15px var(--sans);padding:12px 22px;border-radius:999px;border:1px solid #d9dde3;background:#fff;color:#0b1f3a;cursor:pointer;display:flex;align-items:center;gap:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.rlist{padding:64px 0 100px}.rtabs{display:flex;justify-content:center;gap:8px;margin-bottom:18px}.rtabs button{font:700 15px var(--sans);padding:12px 22px;border-radius:999px;border:1px solid #d9dde3;background:#fff;color:#0b1f3a;cursor:pointer;display:flex;align-items:center;gap:8px}
 .rtabs button small{font-weight:600;color:#5b6575}.rtabs button[aria-selected=true]{background:#0b1f3a;color:#fff;border-color:#0b1f3a}.rtabs button[aria-selected=true] small{color:#c9d3e4}
 .dotta,.dotg{width:10px;height:10px;border-radius:50%;background:#00aa6c}.dotg{background:conic-gradient(#4285f4 0 25%,#ea4335 0 50%,#fbbc04 0 75%,#34a853 0)}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:34px}.chips button{font:600 13px var(--sans);padding:8px 14px;border-radius:999px;border:1px solid #d9dde3;background:transparent;color:#3a4659;cursor:pointer}.chips button[aria-pressed=true]{border-color:#c8102e;color:#c8102e;background:#fff}
@@ -223,7 +223,7 @@ h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-heig
 <div class="subs"><span>Victoria Harbour Cruises · 812 Wharf St</span></div></div>
 </div></div></section>
 <section class="rlist"><div class="w">
-<div class="rtabs" role="tablist"><button role="tab" aria-selected="true" data-t="ta"><span class="dotta"></span>Tripadvisor <small>41</small></button><button role="tab" aria-selected="false" data-t="gg"><span class="dotg"></span>Google <small>158</small></button></div>
+<h2 class="sr">All guest reviews</h2><div class="rtabs" role="tablist"><button role="tab" aria-selected="true" data-t="ta"><span class="dotta"></span>Tripadvisor <small>41</small></button><button role="tab" aria-selected="false" data-t="gg"><span class="dotg"></span>Google <small>158</small></button></div>
 <div class="chips" aria-label="Filter reviews"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="guides" aria-pressed="false">Guides &amp; crew</button><button type="button" data-f="wildlife" aria-pressed="false">Wildlife</button><button type="button" data-f="blankets" aria-pressed="false">Blankets</button><button type="button" data-f="family" aria-pressed="false">Families</button><button type="button" data-f="t45" aria-pressed="false">45 min</button><button type="button" data-f="t75" aria-pressed="false">75 min</button></div>
 <div class="pane" data-p="ta"><div class="grid"><article class="rcard ta" data-tags="guides wildlife family">
 <header><span class="av">W</span><div><b>Wander11409052763</b><small>wrote a review Sep 2026</small></div></header>
