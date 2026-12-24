@@ -4,7 +4,7 @@
 .vc-logo img{height:54px;width:auto;display:block}
 .vc-hdr nav.vc-nav{display:flex;gap:28px;margin-left:auto;font:500 15px 'Poppins',sans-serif}.vc-hdr nav.vc-nav a{text-decoration:none;color:#182838;padding:6px 0;border-bottom:2px solid transparent}.vc-hdr nav.vc-nav a:hover,.vc-hdr nav.vc-nav a[aria-current]{border-bottom-color:#10a8e0}
 .vc-book{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:999px;background:#a51e3b;color:#fff!important;font:600 15px 'Poppins',sans-serif;text-decoration:none}.vc-book:hover{background:#83172e}
-.vc-wave{display:block;width:100%;height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='10' viewBox='0 0 40 10'%3E%3Cpath d='M0 5 Q10 0 20 5 T40 5' fill='none' stroke='%2310a8e0' stroke-width='2'/%3E%3C/svg%3E") repeat-x center/40px 10px}
+.vc-wave{display:block;width:100%;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='14' viewBox='0 0 48 14'%3E%3Cpath d='M0 7 Q12 0 24 7 T48 7' fill='none' stroke='%2310a8e0' stroke-width='3.5'/%3E%3C/svg%3E") repeat-x center/48px 14px}
 .vc-burger{display:none;background:none;border:1px solid #182838;width:44px;height:44px;border-radius:10px;cursor:pointer;margin-left:auto}.vc-burger span{display:block;width:18px;height:2px;background:#182838;margin:4px auto}
 .vc-hdr nav.vc-menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:3px solid #10a8e0;padding:10px 24px 22px;box-shadow:0 18px 30px rgba(24,40,56,.12)}.vc-menu a{display:block;padding:13px 0;border-bottom:1px solid #d7e3ea;font:500 16px 'Poppins',sans-serif;text-decoration:none;color:#182838}
 .vc-hdr.open nav.vc-menu{display:block}
@@ -39,3 +39,10 @@
 .vc-legal h2{font-size:19px!important;margin:24px 0 8px!important}.vc-legal p,.vc-legal li{font-size:15px;line-height:1.7;color:#2b3a4a}.vc-legal ul{padding-left:20px}
 .vc-404{padding:90px 24px;text-align:center;font-family:'Poppins',sans-serif}.vc-404 h1{font-size:34px;color:#182838;margin:10px 0}.vc-404 p{color:#526273}
 .tb-page .tb-eyebrow{color:#08668e}
+
+/* sticky header (all pages except the tour page) */
+.vc-hdr{position:sticky;top:0;z-index:60}
+html{scroll-padding-top:110px}
+@media(min-width:901px){.cl-sticky{top:112px}}
+@media(max-width:900px){html{scroll-padding-top:90px}}
+body.tb-bk-lock .vc-hdr{z-index:0}
