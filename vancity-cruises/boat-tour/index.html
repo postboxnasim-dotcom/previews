@@ -297,8 +297,9 @@ body.tb-bk-lock .tb-page.ln,body:has(.tb-viewer:not([hidden])) .tb-page.ln,body:
   
 </div>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Vancouver Harbour Boat Tour with a Live Guide","description":"A 90 minute sightseeing cruise from False Creek with a live local guide. Pass Granville Island and under the Burrard Street Bridge, then out past English Bay, Stanley Park and Siwash Rock to the Lions Gate Bridge, with the North Shore mountains rising behind it. A maximum of 36 guests, so there's room to relax and take photos.","image":["https://preview.searchvero.com/vancity-cruises/img/boat-english-bay-720.webp","https://preview.searchvero.com/vancity-cruises/img/boat-north-shore-720.webp","https://preview.searchvero.com/vancity-cruises/img/upper-deck-720.webp","https://preview.searchvero.com/vancity-cruises/img/lions-gate-720.webp","https://preview.searchvero.com/vancity-cruises/img/bow-deck-720.webp","https://preview.searchvero.com/vancity-cruises/img/false-creek-720.webp"],"brand":{"@type":"Brand","name":"Vancity Cruises"},"offers":{"@type":"Offer","price":79,"priceCurrency":"CAD","availability":"https://schema.org/InStock"}}</script>
-<script>(function(){
+<script>(function(){var vcRun=function(){
 var d=document,root=d.querySelector('.tb-page');if(!root)return;
+var vcW=innerWidth,vcRL=[];addEventListener('resize',function(){if(innerWidth===vcW)return;vcW=innerWidth;requestAnimationFrame(function(){vcRL.forEach(function(f){f()})})});function vcRz(f){vcRL.push(f)}
 var vcIO='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){vcIO.unobserve(e.target);e.target.__chk&&e.target.__chk()}})},{rootMargin:'400px 0px'}):null;function vcLazy(el,f){if(!vcIO){setTimeout(f,60);return}el.__chk=f;vcIO.observe(el)}
 // read more toggles
 root.querySelectorAll('[data-tb-expand]').forEach(function(b){
@@ -312,14 +313,14 @@ root.querySelectorAll('[data-tb-expand]').forEach(function(b){
 root.querySelectorAll('[data-tb-about]').forEach(function(w){
   var a=w.querySelector('.tb-about'),b=w.querySelector('[data-tb-readmore]');
   function chk(){if(!w.classList.contains('open'))w.classList.toggle('fits',a.scrollHeight<=a.clientHeight+2);}
-  vcLazy(w,chk);window.addEventListener('resize',chk);
+  vcLazy(w,chk);vcRz(chk);
   b.addEventListener('click',function(){var o=w.classList.toggle('open');b.innerHTML=o?'<u>Read less</u>':'…<u>Read more</u>';if(!o)w.scrollIntoView({block:'nearest'});});
 });
 // review text: 4 lines + …Read more (carousel jumps to the full review; full reviews expand in place)
 root.querySelectorAll('[data-tb-clampbox]').forEach(function(w){
   var p=w.querySelector('p');
   function chk(){if(!w.classList.contains('open'))w.classList.toggle('fits',p.scrollHeight<=p.clientHeight+2);}
-  vcLazy(w,chk);window.addEventListener('resize',chk);
+  vcLazy(w,chk);vcRz(chk);
 });
 root.querySelectorAll('[data-tb-toggle]').forEach(function(b){b.addEventListener('click',function(){var w=b.parentElement,o=w.classList.toggle('open');b.innerHTML=o?'<u>Read less</u>':'…<u>Read more</u>';});});
 root.querySelectorAll('[data-tb-goto]').forEach(function(b){b.addEventListener('click',function(){var r=d.getElementById('tb-rev-'+b.getAttribute('data-tb-goto'));if(!r)return;var w=r.querySelector('[data-tb-clampbox]'),t=w&&w.querySelector('[data-tb-toggle]');if(w&&!w.classList.contains('open')){w.classList.add('open');if(t)t.innerHTML='<u>Read less</u>';}r.scrollIntoView({behavior:'smooth',block:'center'});r.classList.remove('flash');void r.offsetWidth;r.classList.add('flash');});});
@@ -438,7 +439,7 @@ var ex=root.querySelector('[data-tb-expand-map]');if(ex)ex.addEventListener('cli
 function tryMap(){if(window.L){initMap();return;}if(!window.__tbLeaflet){window.__tbLeaflet=1;var lc=document.createElement('link');lc.rel='stylesheet';lc.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(lc);var ls=document.createElement('script');ls.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';document.head.appendChild(ls);}setTimeout(tryMap,150);}
 if(card){var first=root.querySelector('.tb-it.open');placeMap(MOB()?first:null);var lastMob=MOB();window.addEventListener('resize',function(){if(MOB()!==lastMob){lastMob=MOB();placeMap(MOB()?root.querySelector('.tb-it.open'):null);}});}
 if(mapEl){if('IntersectionObserver' in window){var mo=new IntersectionObserver(function(es){if(es[0].isIntersecting){tryMap();mo.disconnect();}},{rootMargin:'400px'});mo.observe(root.querySelector('#itinerary'));}else tryMap();}
-})();</script>
+};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){requestAnimationFrame(function(){setTimeout(vcRun,0)})});else setTimeout(vcRun,0)})();</script>
 <script>(function(){var bar=document.querySelector('[data-cl-bar]'),mc=document.querySelector('.cl-mcard');if(bar&&mc&&'IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){bar.classList.toggle('away',e.isIntersecting)})}).observe(mc)}})();
 (function(){var g=document.querySelector('[data-cl-glass]');if(!g)return;var f=[].slice.call(g.querySelectorAll('.cl-g-qs figure')),d=[].slice.call(g.querySelectorAll('.cl-g-dots i'));if(f.length<2)return;var i=0,tm=null,hold=false;
 function show(n){i=(n+f.length)%f.length;f.forEach(function(x,k){x.classList.toggle('on',k===i)});d.forEach(function(x,k){x.classList.toggle('on',k===i)})}
