@@ -61,3 +61,10 @@ body.tb-bk-lock .vc-hdr{z-index:0}
  .vc-fw>div:first-child{grid-column:1/-1}
  .vc-fb>div{padding:16px 20px 22px}
 }
+
+/* 2026-12-25 refresh 2: tinted footer, scroll progress line */
+.vc-foot{background:#eaf3f8!important;border-top:0}
+.vc-fl img{mix-blend-mode:multiply}
+.vc-soc a{background:#fff}
+.vc-fb{background:#dbe9f1!important;border-top:0!important;color:#3d5063}
+.vc-prog{position:absolute;left:0;bottom:0;height:3px;width:0;background:#10a8e0;z-index:2;pointer-events:none;transition:width .08s linear}
