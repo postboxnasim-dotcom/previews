@@ -46,3 +46,18 @@ html{scroll-padding-top:110px}
 @media(min-width:901px){.cl-sticky{top:112px}}
 @media(max-width:900px){html{scroll-padding-top:90px}}
 body.tb-bk-lock .vc-hdr{z-index:0}
+/* 2026-12-25 refresh: clean header & footer (no waves), lighter footer */
+.vc-hdr{box-shadow:0 1px 0 rgba(24,40,56,.08),0 8px 24px rgba(24,40,56,.05)}
+.vc-wave{display:none!important}
+.vc-burger{border:0!important;background:#f1f7fa!important;border-radius:12px!important;width:46px!important;height:46px!important}
+.vc-foot{background:#fff;border-top:1px solid #dfe9ef;margin-top:0}
+.vc-soc a{background:#fff}
+.vc-fb{background:#f4f8fb;color:#526273;border-top:1px solid #dfe9ef}
+.vc-fb a{color:#182838;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:900px){
+ .vc-fb{padding-bottom:0}
+ body:has(.cl-bar) .vc-fb{padding-bottom:84px}
+ .vc-fw{grid-template-columns:1fr 1fr;gap:26px 18px}
+ .vc-fw>div:first-child{grid-column:1/-1}
+ .vc-fb>div{padding:16px 20px 22px}
+}
