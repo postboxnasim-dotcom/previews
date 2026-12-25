@@ -299,26 +299,27 @@ body.tb-bk-lock .tb-page.ln,body:has(.tb-viewer:not([hidden])) .tb-page.ln,body:
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Vancouver Harbour Boat Tour with a Live Guide","description":"A 90 minute sightseeing cruise from False Creek with a live local guide. Pass Granville Island and under the Burrard Street Bridge, then out past English Bay, Stanley Park and Siwash Rock to the Lions Gate Bridge, with the North Shore mountains rising behind it. A maximum of 36 guests, so there's room to relax and take photos.","image":["https://preview.searchvero.com/vancity-cruises/img/boat-english-bay-720.webp","https://preview.searchvero.com/vancity-cruises/img/boat-north-shore-720.webp","https://preview.searchvero.com/vancity-cruises/img/upper-deck-720.webp","https://preview.searchvero.com/vancity-cruises/img/lions-gate-720.webp","https://preview.searchvero.com/vancity-cruises/img/bow-deck-720.webp","https://preview.searchvero.com/vancity-cruises/img/false-creek-720.webp"],"brand":{"@type":"Brand","name":"Vancity Cruises"},"offers":{"@type":"Offer","price":79,"priceCurrency":"CAD","availability":"https://schema.org/InStock"}}</script>
 <script>(function(){
 var d=document,root=d.querySelector('.tb-page');if(!root)return;
+var vcIO='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){vcIO.unobserve(e.target);e.target.__chk&&e.target.__chk()}})},{rootMargin:'400px 0px'}):null;function vcLazy(el,f){if(!vcIO){setTimeout(f,60);return}el.__chk=f;vcIO.observe(el)}
 // read more toggles
 root.querySelectorAll('[data-tb-expand]').forEach(function(b){
   var t=b.getAttribute('data-tb-expand')==='prev'?b.previousElementSibling:b.parentElement.querySelector('.tb-clamp4,.tb-clamp3');
   if(!t)return;
   function chk(){if(t.classList.contains('tb-open'))return;b.hidden=t.scrollHeight<=t.clientHeight+2;}
-  setTimeout(chk,60);window.addEventListener('load',chk);
+  vcLazy(t,chk);
   b.addEventListener('click',function(){var o=t.classList.toggle('tb-open');var u=b.querySelector('u');(u||b.firstChild).textContent=o?'Read less':'Read more';});
 });
 // about: 3 lines everywhere, inline …Read more
 root.querySelectorAll('[data-tb-about]').forEach(function(w){
   var a=w.querySelector('.tb-about'),b=w.querySelector('[data-tb-readmore]');
   function chk(){if(!w.classList.contains('open'))w.classList.toggle('fits',a.scrollHeight<=a.clientHeight+2);}
-  setTimeout(chk,60);window.addEventListener('load',chk);window.addEventListener('resize',chk);
+  vcLazy(w,chk);window.addEventListener('resize',chk);
   b.addEventListener('click',function(){var o=w.classList.toggle('open');b.innerHTML=o?'<u>Read less</u>':'…<u>Read more</u>';if(!o)w.scrollIntoView({block:'nearest'});});
 });
 // review text: 4 lines + …Read more (carousel jumps to the full review; full reviews expand in place)
 root.querySelectorAll('[data-tb-clampbox]').forEach(function(w){
   var p=w.querySelector('p');
   function chk(){if(!w.classList.contains('open'))w.classList.toggle('fits',p.scrollHeight<=p.clientHeight+2);}
-  setTimeout(chk,60);window.addEventListener('load',chk);window.addEventListener('resize',chk);
+  vcLazy(w,chk);window.addEventListener('resize',chk);
 });
 root.querySelectorAll('[data-tb-toggle]').forEach(function(b){b.addEventListener('click',function(){var w=b.parentElement,o=w.classList.toggle('open');b.innerHTML=o?'<u>Read less</u>':'…<u>Read more</u>';});});
 root.querySelectorAll('[data-tb-goto]').forEach(function(b){b.addEventListener('click',function(){var r=d.getElementById('tb-rev-'+b.getAttribute('data-tb-goto'));if(!r)return;var w=r.querySelector('[data-tb-clampbox]'),t=w&&w.querySelector('[data-tb-toggle]');if(w&&!w.classList.contains('open')){w.classList.add('open');if(t)t.innerHTML='<u>Read less</u>';}r.scrollIntoView({behavior:'smooth',block:'center'});r.classList.remove('flash');void r.offsetWidth;r.classList.add('flash');});});
@@ -479,7 +480,7 @@ body.tb-bk-lock{overflow:hidden}
 @media (max-width:900px){.tb-bk-panel{width:100vw;height:100dvh;box-shadow:none;transform:translateY(100%)}}
 @media (prefers-reduced-motion:reduce){.tb-bk-panel,.tb-bk-back{transition:none}.tb-bk-skel i,.tb-bk-line{animation:none}}
 </style>
-<div class="tb-bk" data-tb-bk data-ready-gate="1" data-warmup-delay="6000" data-loader="https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=4f47b485-f4c0-402f-b791-da6b29acd427" data-eager="0" aria-hidden="true">
+<div class="tb-bk" data-tb-bk data-ready-gate="1" data-warmup-delay="9000" data-loader="https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=4f47b485-f4c0-402f-b791-da6b29acd427" data-eager="0" aria-hidden="true">
   <div class="tb-bk-back"></div>
   <section class="tb-bk-panel" role="dialog" aria-modal="true" aria-label="Check availability">
     <div class="tb-bk-head"><div><b>Select date &amp; participants</b><small>Vancouver Harbour Boat Tour · from CA$79</small></div><button type="button" class="tb-bk-x" aria-label="Close booking"><svg class="vg-i" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
@@ -509,7 +510,7 @@ function boot(){document.head.appendChild(s)}
 s.addEventListener('load',function(){var t0=Date.now(),iv=setInterval(function(){if(host.hasAttribute('data-bokun-widget-loaded')||host.querySelector('iframe')||Date.now()-t0>15000){clearInterval(iv);return}if(typeof window.initializeBokunWidgets==='function'){clearInterval(iv);try{window.initializeBokunWidgets()}catch(e){}}},100)});
 var ev=['scroll','wheel','pointermove','pointerdown','keydown','touchstart'],booted=false;
 if(bk.getAttribute('data-eager')==='0'){var go=function(){if(booted)return;booted=true;boot();ev.forEach(function(t){removeEventListener(t,go)})};ev.forEach(function(t){addEventListener(t,go,{once:true,passive:true})});
-var delay=Number(bk.getAttribute('data-warmup-delay'))||15000;var later=function(){return;setTimeout(function(){if(window.requestIdleCallback)requestIdleCallback(go,{timeout:1000});else go()},delay)};if(bk.hasAttribute('data-warmup-delay')){if(document.readyState!=='loading')later();else document.addEventListener('DOMContentLoaded',later,{once:true})}else if(document.readyState==='complete')later();else addEventListener('load',later,{once:true})}else boot()})();</script>
+var delay=Number(bk.getAttribute('data-warmup-delay'))||15000;var later=function(){setTimeout(function(){if(window.requestIdleCallback)requestIdleCallback(go,{timeout:1000});else go()},delay)};if(bk.hasAttribute('data-warmup-delay')){if(document.readyState!=='loading')later();else document.addEventListener('DOMContentLoaded',later,{once:true})}else if(document.readyState==='complete')later();else addEventListener('load',later,{once:true})}else boot()})();</script>
 <style>.ln-ft{background:#ffffff;color:#4b5563;font-family:'Poppins','Poppins Fallback',system-ui,sans-serif;border-top:3px solid var(--hdr,#182838);position:relative;margin-top:24px}
 .ln-ft:before{content:"";position:absolute;left:0;right:0;top:4px;height:1px;background:var(--hdr,#182838)}
 .ln-ft a{color:#111827;text-decoration:none}.ln-ft a:hover{color:#a51e3b}
