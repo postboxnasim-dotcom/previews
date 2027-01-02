@@ -622,7 +622,7 @@ body.tb-bk-lock{overflow:hidden}
 function uid(){return window.crypto&&crypto.randomUUID?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-8xxx-xxxxxxxxxxxx'.replace(/x/g,function(){return(Math.random()*16|0).toString(16)})}
 var q=new URLSearchParams(location.search),ck='bokunSessionId_'+U,m=document.cookie.match(new RegExp('(?:^|; )'+ck+'=([^;]+)')),sid=q.get('bokunSessionId')||(m&&decodeURIComponent(m[1]))||uid();
 document.cookie=ck+'='+encodeURIComponent(sid)+'; expires='+new Date(Date.now()+12e5).toUTCString()+'; path=/';
-var u=new URL(src);u.searchParams.set('bokunSessionId',sid);u.searchParams.set('hostUrl',location.href);['trackingCode','gclid'].forEach(function(n){if(q.get(n))u.searchParams.set(n,q.get(n))});u.searchParams.set('mainIframeReady','false');u.searchParams.set('rootFramePresent','true');
+var u=new URL(src);u.searchParams.set('bokunSessionId',sid);u.searchParams.set('hostUrl',location.href);['trackingCode','gclid'].forEach(function(n){if(q.get(n))u.searchParams.set(n,q.get(n))});u.searchParams.set('mainIframeReady','true');u.searchParams.set('rootFramePresent','true');
 var id='bokunWidget_'+uid(),f=document.createElement('iframe'),api={back:!!m,last:null},lib=false,asked=false,ready=null,wait=[],info=null;
 f.id=f.name=id;f.title='Booking calendar';f.setAttribute('scrolling','no');f.setAttribute('allowfullscreen','');f.style.cssText='height:760px;overflow:hidden';
 function post(t){f.contentWindow&&f.contentWindow.postMessage(P+t,O)}
