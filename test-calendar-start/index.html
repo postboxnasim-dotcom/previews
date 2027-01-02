@@ -2,8 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Speed test copy, not a live tour page</title>
 <meta name="robots" content="noindex,nofollow">
-<link rel="preconnect" href="https://widgets.bokun.io"><link rel="preconnect" href="https://static.bokun.io">
-<script async fetchpriority="high" src="https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=410502b9-9896-4687-ac44-82e74d9d40b5"></script>
+<link rel="dns-prefetch" href="https://widgets.bokun.io"><link rel="dns-prefetch" href="https://static.bokun.io">
 <meta name="description" content="Private 4-hour Auckland city tour with Mt Eden, Mt Victoria and harbour viewpoints. Hotel or airport pickup, tailored to you.">
 
 <meta property="og:title" content="Private Auckland City Tour with Mt Eden &amp; Mt Victoria"><meta property="og:description" content="A private four-hour drive around Auckland with local guide Mike: Mount Eden, Mount Victoria, harbour viewpoints and hidden gems, with hotel or airport pickup and stops tailored to you."><meta property="og:image" content="https://imgcdn.bokun.tools/2b20b51c-4510-4aa9-85e3-7789c35d18b1.jpg?w=1200&amp;q=70"><link rel="preload" as="image" href="https://imgcdn.bokun.tools/2b20b51c-4510-4aa9-85e3-7789c35d18b1.jpg?w=1200&q=70" imagesrcset="https://imgcdn.bokun.tools/2b20b51c-4510-4aa9-85e3-7789c35d18b1.jpg?w=480&q=62 480w, https://imgcdn.bokun.tools/2b20b51c-4510-4aa9-85e3-7789c35d18b1.jpg?w=640&q=62 640w, https://imgcdn.bokun.tools/2b20b51c-4510-4aa9-85e3-7789c35d18b1.jpg?w=800&q=62 800w, https://imgcdn.bokun.tools/2b20b51c-4510-4aa9-85e3-7789c35d18b1.jpg?w=1200&q=70 1200w, https://imgcdn.bokun.tools/2b20b51c-4510-4aa9-85e3-7789c35d18b1.jpg?w=1600&q=70 1600w" imagesizes="(max-width:900px) 82vw, 760px" fetchpriority="high">
@@ -579,6 +578,67 @@ html body .tb-page .tb-cta[aria-busy="true"],html body .tb-page .tb-cta[aria-bus
 </style>
 <link rel="preload" as="font" type="font/woff2" href="dm-sans-h400.woff2" crossorigin><style>@font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:optional;src:url(dm-sans-h400.woff2) format('woff2')}</style><style>.tb-page h1,.tb-page h2,.tb-page .hf{font-family:'DM Sans',var(--font)!important}</style><style>.aw{--head:'DM Sans',var(--font)}.aw .tb-eyebrow,.aw .rm-eyebrow{color:var(--link)!important}</style></head><body>
 <div class="tb-page cl aw" id="tb-top">
+<style>
+[data-tb-book].tb-loading{cursor:progress;opacity:.9}[data-tb-book].tb-loading::after{content:"";display:inline-block;width:15px;height:15px;margin-left:10px;vertical-align:-2px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:tbSpin .7s linear infinite}@keyframes tbSpin{to{transform:rotate(360deg)}}
+.bokun-widgets-cart-wrapper{opacity:0;transition:opacity .3s}.bokun-widgets-cart-wrapper.tb-cart-ok{opacity:1}
+@media (max-width:900px){body:has(.cl-bar,.tb-float,.sp-dock,[data-cl-bar]) .bokun-widgets-cart-wrapper{bottom:calc(84px + env(safe-area-inset-bottom))!important}}
+.tb-bk-back{position:fixed;inset:0;z-index:1400;background:rgba(10,20,30,.55);opacity:0;visibility:hidden;transition:opacity .22s ease,visibility 0s linear .22s}
+.tb-bk.open .tb-bk-back{opacity:1;visibility:visible;transition-delay:0s}
+.tb-bk-panel{position:fixed;top:0;right:0;bottom:0;z-index:1401;width:min(480px,100vw);display:flex;flex-direction:column;background:var(--card,#fff);color:var(--ink,#111);font-family:var(--font,system-ui);box-shadow:-28px 0 76px rgba(10,20,30,.3);transform:translateX(100%);opacity:.001;pointer-events:none;transition:transform .32s cubic-bezier(.32,.72,0,1),opacity .2s ease}
+.tb-bk.open .tb-bk-panel{transform:none;opacity:1;pointer-events:auto}
+.tb-bk-head{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line,#e5e5e5)}
+.tb-bk-head div{flex:1;min-width:0}
+.tb-bk-head b{display:block;font-size:17px;line-height:1.2}
+.tb-bk-head small{display:block;font-size:12px;color:var(--muted,#666);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.tb-bk-x{flex:0 0 40px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#e5e5e5);background:var(--card,#fff);color:var(--ink,#111);display:grid;place-items:center;cursor:pointer;font-size:20px;line-height:1}
+.tb-bk-scroll{position:relative;flex:1;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.tb-bk-host.bokunWidget{min-height:760px;width:100%}
+.tb-bk-host iframe{display:block;width:100%!important;max-width:100%!important;border:0!important}
+.tb-bk-skel{position:absolute;inset:0;z-index:2;padding:22px 20px;background:var(--card,#fff);transition:opacity .35s ease}
+.tb-bk.ready .tb-bk-skel{opacity:0;pointer-events:none}
+.tb-bk-skel i{display:block;border-radius:8px;background:linear-gradient(90deg,var(--soft,#f2f2f2) 25%,#fff 50%,var(--soft,#f2f2f2) 75%);background-size:300% 100%;animation:tbshim 1.3s linear infinite;margin-bottom:12px}
+.tb-bk-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:18px 0}
+.tb-bk-grid i{aspect-ratio:1;margin:0}
+.tb-bk-msg{font-size:14px;color:var(--muted,#666);text-align:center;margin-top:8px}
+.tb-bk-msg a{color:var(--link,#0a58ca);font-weight:700}
+.tb-bk-line{position:absolute;top:0;left:0;height:3px;width:30%;background:var(--cta,#0a58ca);animation:tbline 1.2s ease-in-out infinite}
+.tb-bk.ready .tb-bk-line{display:none}
+@keyframes tbshim{to{background-position:-150% 0}}
+@keyframes tbline{0%{left:-30%}100%{left:100%}}
+.tb-bk-foot{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px;border-top:1px solid var(--line,#e5e5e5);font-size:12.5px;color:var(--muted,#666)}
+body.tb-bk-lock{overflow:hidden}
+@media (max-width:900px){.tb-bk-panel{width:100vw;height:100dvh;box-shadow:none;transform:translateY(100%)}}
+@media (prefers-reduced-motion:reduce){.tb-bk-panel,.tb-bk-back{transition:none}.tb-bk-skel i,.tb-bk-line{animation:none}}
+</style>
+<div class="tb-bk" data-tb-bk data-ready-gate="1" data-loader="https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=410502b9-9896-4687-ac44-82e74d9d40b5" data-eager="1" aria-hidden="true">
+  <div class="tb-bk-back"></div>
+  <section class="tb-bk-panel" role="dialog" aria-modal="true" aria-label="Check availability">
+    <div class="tb-bk-head"><div><b>Select date &amp; participants</b><small>Private Auckland City Tour · from NZ$750</small></div><button type="button" class="tb-bk-x" aria-label="Close booking">✕</button></div>
+    <div class="tb-bk-scroll">
+      <div class="tb-bk-skel" aria-hidden="true"><span class="tb-bk-line"></span><i style="height:22px;width:55%"></i><i style="height:14px;width:35%"></i><div class="tb-bk-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><i style="height:48px"></i><p class="tb-bk-msg" hidden>Live availability is taking a moment. <a href="https://widgets.bokun.io/online-sales/410502b9-9896-4687-ac44-82e74d9d40b5/experience-calendar/1088567" target="_blank" rel="noopener">Open booking in a new tab ↗</a></p></div>
+      <div class="tb-bk-host" style="min-height:760px;width:100%" data-src="https://widgets.bokun.io/online-sales/410502b9-9896-4687-ac44-82e74d9d40b5/experience-calendar/1088567"></div><script>
+// Calendar first: put Bókun's calendar in the page at once; its cart and checkout code joins when the guest needs it
+(function(){var host=document.querySelector('.tb-bk-host'),src=host.getAttribute('data-src'),O='https://widgets.bokun.io',U='410502b9-9896-4687-ac44-82e74d9d40b5',P='[iFrameSizer]';
+function uid(){return window.crypto&&crypto.randomUUID?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-8xxx-xxxxxxxxxxxx'.replace(/x/g,function(){return(Math.random()*16|0).toString(16)})}
+var q=new URLSearchParams(location.search),ck='bokunSessionId_'+U,m=document.cookie.match(new RegExp('(?:^|; )'+ck+'=([^;]+)')),sid=q.get('bokunSessionId')||(m&&decodeURIComponent(m[1]))||uid();
+document.cookie=ck+'='+encodeURIComponent(sid)+'; expires='+new Date(Date.now()+12e5).toUTCString()+'; path=/';
+var u=new URL(src);u.searchParams.set('bokunSessionId',sid);u.searchParams.set('hostUrl',location.href);['trackingCode','gclid'].forEach(function(n){if(q.get(n))u.searchParams.set(n,q.get(n))});u.searchParams.set('mainIframeReady','false');u.searchParams.set('rootFramePresent','true');
+var id='bokunWidget_'+uid(),f=document.createElement('iframe'),api={back:!!m,last:null},lib=false,asked=false,ready=null,wait=[],info=null;
+f.id=f.name=id;f.title='Booking calendar';f.setAttribute('scrolling','no');f.setAttribute('allowfullscreen','');f.style.cssText='height:760px;overflow:hidden';
+function post(t){f.contentWindow&&f.contentWindow.postMessage(P+t,O)}
+function init(){post(id+':8:false:false:32:true:true:null:bodyOffset:null:null:0:false:child:scroll:true')}
+function run(o){var B=window.BokunWidgets;if(o.messageType==='OpenModalRequest')B.openModal(o.options);else if(o.messageType==='AddingToCart')B.addingToCart(o.type);else if(o.messageType==='IframeListenerReady')B.widgetReady(o.id)}
+function got(x){var o;try{o=typeof x==='string'?JSON.parse(x):x}catch(e){return}if(!o||!o.messageType)return;if(lib)run(o);else if(o.messageType==='IframeListenerReady')ready=o;else if(o.messageType==='OpenModalRequest'||o.messageType==='AddingToCart'){wait.push(o);api.load()}}
+function join(){if(lib||!window.BokunWidgets||!window.iFrameResize)return false;var B=window.BokunWidgets;lib=true;B.widgetIframeIds.set(id,true);B.initializedIframeElements.set(id,f);window.iFrameResize({log:false,scrolling:false,resizeFrom:'child',onMessage:function(m){got(m.message)}},f);if(ready)run(ready);if(info)window.dispatchEvent(new MessageEvent('message',{data:info,origin:O,source:f.contentWindow}));try{B.trackWidgetLoad(src,false)}catch(e){}wait.splice(0).forEach(run);return true}
+api.load=function(){if(asked)return;asked=true;var s=document.createElement('script');s.async=true;s.src=O+'/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID='+U;document.head.appendChild(s);var t=Date.now(),iv=setInterval(function(){if(join()||Date.now()-t>30000)clearInterval(iv)},20)};
+addEventListener('message',function(e){if(e.source!==f.contentWindow||e.origin!==O||typeof e.data!=='string')return;var d=e.data;if(d==='[iFrameResizerChild]Ready'){if(!lib)init();return}if(lib||d.indexOf(P+id+':')!==0)return;var a=d.slice(P.length).split(':'),k=a[3];if(k==='message'){try{got(JSON.parse(d.slice((P+a.slice(0,4).join(':')+':').length)))}catch(x){}}else if(k==='pageInfo')info=d;else if(Number(a[1])>0&&/^(init|size|reset|resetPage|resizeParent|interval|mutationObserver|[A-Z ].*)$/i.test(k)&&!/^(mouse|scroll|inPage)/.test(k)){f.style.height=a[1]+'px';api.last=e}});
+f.addEventListener('load',function(){if(!lib)init()});f.src=u.toString();host.appendChild(f);window.__bk=api})();
+</script>
+    </div>
+    <div class="tb-bk-foot">🔒 Availability &amp; secure checkout powered by Bókun</div>
+  </section>
+</div>
+
   <header class="cl-head">
     <div class="rm-eyebrow">Private city tour · Auckland, New Zealand</div>
     <h1>Private Auckland City Tour with Mt Eden &amp; Mt Victoria</h1>
@@ -932,30 +992,20 @@ body.tb-bk-lock{overflow:hidden}
 @media (max-width:900px){.tb-bk-panel{width:100vw;height:100dvh;box-shadow:none;transform:translateY(100%)}}
 @media (prefers-reduced-motion:reduce){.tb-bk-panel,.tb-bk-back{transition:none}.tb-bk-skel i,.tb-bk-line{animation:none}}
 </style>
-<div class="tb-bk" data-tb-bk data-ready-gate="1" data-loader="https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=410502b9-9896-4687-ac44-82e74d9d40b5" data-eager="1" aria-hidden="true">
-  <div class="tb-bk-back"></div>
-  <section class="tb-bk-panel" role="dialog" aria-modal="true" aria-label="Check availability">
-    <div class="tb-bk-head"><div><b>Select date &amp; participants</b><small>Private Auckland City Tour · from NZ$750</small></div><button type="button" class="tb-bk-x" aria-label="Close booking">✕</button></div>
-    <div class="tb-bk-scroll">
-      <div class="tb-bk-skel" aria-hidden="true"><span class="tb-bk-line"></span><i style="height:22px;width:55%"></i><i style="height:14px;width:35%"></i><div class="tb-bk-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><i style="height:48px"></i><p class="tb-bk-msg" hidden>Live availability is taking a moment. <a href="https://widgets.bokun.io/online-sales/410502b9-9896-4687-ac44-82e74d9d40b5/experience-calendar/1088567" target="_blank" rel="noopener">Open booking in a new tab ↗</a></p></div>
-      <div class="bokunWidget tb-bk-host" data-src="https://widgets.bokun.io/online-sales/410502b9-9896-4687-ac44-82e74d9d40b5/experience-calendar/1088567"></div>
-    </div>
-    <div class="tb-bk-foot">🔒 Availability &amp; secure checkout powered by Bókun</div>
-  </section>
-</div>
 <script>(function(){var bk=document.querySelector('[data-tb-bk]');if(!bk)return;var pg=document.querySelector('.tb-page');if(pg&&bk.parentNode!==pg)pg.appendChild(bk);
 bk.inert=!bk.classList.contains('open');var host=bk.querySelector('.tb-bk-host'),msg=bk.querySelector('.tb-bk-msg'),ready=false,last=null,y=0;
-var gated=bk.hasAttribute('data-ready-gate');var pend=null;function setReady(){if(ready)return;ready=true;bk.classList.add('ready');document.querySelectorAll('[data-tb-book]').forEach(function(b){b.classList.remove('tb-wait');b.removeAttribute('aria-disabled');b.removeAttribute('aria-busy');b.removeAttribute('tabindex');if(b.hasAttribute('data-ready-label'))b.textContent=b.getAttribute('data-ready-label')});if(pend){var b=pend;pend=null;b.classList.remove('tb-loading');b.removeAttribute('aria-busy');open(null,true)}}
-function loaded(){var done=false,settle=null,lastHeight=0;function fin(){if(done)return;done=true;clearTimeout(settle);removeEventListener('message',onMsg);setReady()}function onMsg(e){var f=host.querySelector('iframe');if(!f||e.source!==f.contentWindow)return;var origin;try{origin=new URL(e.origin).hostname}catch(_){return}if(origin!=='bokun.io'&&!origin.endsWith('.bokun.io'))return;if(!gated){setTimeout(fin,250);return}if(typeof e.data!=='string'||e.data.indexOf('[iFrameSizer]')!==0)return;var fields=e.data.slice(13).split(':');if(fields[0]!==f.id)return;var height=Number(fields[1]),kind=fields[3];if(!['init','resize','mutationObserver','size','reset','resetPage','resizeParent','interval'].includes(kind))return;bk.setAttribute('data-calendar-height',String(height));if(height<1000){clearTimeout(settle);settle=null;lastHeight=0;return}if(height===lastHeight&&settle)return;lastHeight=height;clearTimeout(settle);settle=setTimeout(function(){bk.setAttribute('data-ready-evidence','calendar-size-stable');fin()},300)}addEventListener('message',onMsg);if(!gated)setTimeout(fin,1200);else setTimeout(function(){if(!done){bk.setAttribute('data-ready-evidence','timeout');fin()}},9000)}
+var gated=bk.hasAttribute('data-ready-gate');var pend=null;function setReady(){if(ready)return;ready=true;if(window.__bk&&__bk.back)setTimeout(__bk.load,0);bk.classList.add('ready');document.querySelectorAll('[data-tb-book]').forEach(function(b){b.classList.remove('tb-wait');b.removeAttribute('aria-disabled');b.removeAttribute('aria-busy');b.removeAttribute('tabindex');if(b.hasAttribute('data-ready-label'))b.textContent=b.getAttribute('data-ready-label')});if(pend){var b=pend;pend=null;b.classList.remove('tb-loading');b.removeAttribute('aria-busy');open(null,true)}}
+function loaded(){var done=false,settle=null,lastHeight=0;function fin(){if(done)return;done=true;clearTimeout(settle);removeEventListener('message',onMsg);setReady()}function onMsg(e){var f=host.querySelector('iframe');if(!f||e.source!==f.contentWindow)return;var origin;try{origin=new URL(e.origin).hostname}catch(_){return}if(origin!=='bokun.io'&&!origin.endsWith('.bokun.io'))return;if(!gated){setTimeout(fin,250);return}if(typeof e.data!=='string'||e.data.indexOf('[iFrameSizer]')!==0)return;var fields=e.data.slice(13).split(':');if(fields[0]!==f.id)return;var height=Number(fields[1]),kind=fields[3];if(!['init','resize','mutationObserver','size','reset','resetPage','resizeParent','interval'].includes(kind))return;bk.setAttribute('data-calendar-height',String(height));if(height<1000){clearTimeout(settle);settle=null;lastHeight=0;return}if(height===lastHeight&&settle)return;lastHeight=height;clearTimeout(settle);settle=setTimeout(function(){bk.setAttribute('data-ready-evidence','calendar-size-stable');fin()},300)}addEventListener('message',onMsg);if(window.__bk&&__bk.last)onMsg(__bk.last);if(!gated)setTimeout(fin,1200);else setTimeout(function(){if(!done){bk.setAttribute('data-ready-evidence','timeout');fin()}},9000)}
 function bind(f){if(f.dataset.tbb)return;f.dataset.tbb=1;if(gated)loaded();else f.addEventListener('load',loaded,{once:true})}
-new MutationObserver(function(){host.querySelectorAll('iframe').forEach(bind)}).observe(host,{childList:true,subtree:true});
-function open(e,auto){if(e)e.preventDefault();if(!ready&&!auto){if(gated){if(typeof go==='function')go();return}var b=e&&e.target&&e.target.closest?e.target.closest('[data-tb-book]'):null;if(b&&!pend){pend=b;b.classList.add('tb-loading');b.setAttribute('aria-busy','true')}if(typeof go==='function')go();setTimeout(function(){if(pend){var p=pend;pend=null;p.classList.remove('tb-loading');p.removeAttribute('aria-busy');open(null,true)}},12000);return}last=document.activeElement;bk.classList.add('open');bk.setAttribute('aria-hidden','false');bk.inert=false;document.body.classList.add('tb-bk-lock');setTimeout(function(){var x=bk.querySelector('.tb-bk-x');x&&x.focus()},60);
+setTimeout(function(){host.querySelectorAll('iframe').forEach(bind)},0);
+function open(e,auto){if(e)e.preventDefault();if(!ready&&!auto){if(gated){if(typeof go==='function')go();return}var b=e&&e.target&&e.target.closest?e.target.closest('[data-tb-book]'):null;if(b&&!pend){pend=b;b.classList.add('tb-loading');b.setAttribute('aria-busy','true')}if(typeof go==='function')go();setTimeout(function(){if(pend){var p=pend;pend=null;p.classList.remove('tb-loading');p.removeAttribute('aria-busy');open(null,true)}},12000);return}if(window.__bk)__bk.load();last=document.activeElement;bk.classList.add('open');bk.setAttribute('aria-hidden','false');bk.inert=false;document.body.classList.add('tb-bk-lock');setTimeout(function(){var x=bk.querySelector('.tb-bk-x');x&&x.focus()},60);
  if(!ready)setTimeout(function(){if(!ready&&msg)msg.hidden=false},9000)}
 function close(){bk.classList.remove('open');bk.setAttribute('aria-hidden','true');bk.inert=true;document.body.classList.remove('tb-bk-lock');if(last&&last.focus)last.focus({preventScroll:true})}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-tb-book]');if(b)open(e)});
 bk.querySelector('.tb-bk-x').addEventListener('click',close);bk.querySelector('.tb-bk-back').addEventListener('click',close);
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&bk.classList.contains('open'))close()});
 (function(){var last='',n=0;setInterval(function(){var c=document.querySelector('.bokun-widgets-cart-wrapper');if(!c||c.classList.contains('tb-cart-ok'))return;var r=c.getBoundingClientRect(),k=Math.round(r.width)+'x'+Math.round(r.height)+'@'+Math.round(r.top);if(k===last){if(++n>=3)c.classList.add('tb-cart-ok')}else{last=k;n=0}},400)})();
-// The loader starts in the page head; start the calendar as soon as Bókun's code is there
-var t0=Date.now(),go=function(){},iv=setInterval(function(){if(host.hasAttribute('data-bokun-widget-loaded')||host.querySelector('iframe')){clearInterval(iv);return}if(Date.now()-t0>20000){clearInterval(iv);if(msg)msg.hidden=false;return}if(typeof window.initializeBokunWidgets==='function'){clearInterval(iv);try{window.initializeBokunWidgets()}catch(e){}}},25)})();</script>
+var go=function(){};if(msg)setTimeout(function(){if(!ready)msg.hidden=false},15000);
+// Cart and checkout code: when the guest reaches for the button, or right after the calendar if they've been here before
+document.querySelectorAll('[data-tb-book]').forEach(function(b){['pointerenter','touchstart','focus'].forEach(function(t){b.addEventListener(t,function(){if(ready)__bk.load()},{passive:true})})})})();</script>
 </body></html>
