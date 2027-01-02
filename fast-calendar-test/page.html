@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta name=robots content=noindex><title>Page race</title><pre id=o>RUNNING</pre><script>
+var q=new URLSearchParams(location.search),U=q.get('u').split(','),N=+q.get('n')||5,W=q.get('w')||1280,H=q.get('h')||992,R={},o=document.getElementById('o'),k=0;U.forEach(function(u){R[u]=[]});
+function med(a){a=a.slice().sort(function(x,y){return x-y});return a[a.length>>1]}
+function show(t){o.textContent=t+'\n'+U.map(function(u){return u+'  '+med(R[u])+'  '+R[u].join(' ')}).join('\n')}
+function next(){if(k>=U.length*N)return show('FINISHED');var r=Math.floor(k/U.length),u=U[(k+r)%U.length];k++;var f=document.createElement('iframe');f.style.cssText='border:0;width:'+W+'px;height:'+H+'px;position:fixed;left:0;top:0;z-index:-1';f.src=u+'?r='+Date.now();document.body.appendChild(f);var t=Date.now(),iv=setInterval(function(){var b=null;try{b=f.contentDocument.body.getAttribute('data-ready-ms')}catch(e){}if(b||Date.now()-t>15000){clearInterval(iv);R[u].push(b?+b:99999);show('RUNNING '+k);f.remove();setTimeout(next,700)}},50)}
+addEventListener('load',next)</script>
